@@ -12,11 +12,11 @@
 #forum tr td.forum {
   padding-left: 25px; /* LTR */
   background-position: 2px 2px; /* LTR */
-  background-image: url("../../misc/forum-default.png");
+  background-image: url(../../misc/forum-default.png);
   background-repeat: no-repeat;
 }
 #forum tr.new-topics td.forum {
-  background-image: url("../../misc/forum-new.png");
+  background-image: url(../../misc/forum-new.png);
 }
 #forum div.indent {
   margin-left: 20px;

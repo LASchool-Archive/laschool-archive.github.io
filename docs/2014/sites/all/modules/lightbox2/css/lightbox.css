@@ -77,7 +77,7 @@
 #prevLink, #nextLink {
   width: 49%;
   height: 100%;
-  background: transparent url("../images/blank.gif") no-repeat; /* Trick IE into showing hover */
+  background: transparent url(../images/blank.gif) no-repeat; /* Trick IE into showing hover */
   display: block;
 }
 
@@ -92,21 +92,21 @@
 }
 
 #prevLink:hover, #prevLink:visited:hover, #prevLink.force_show_nav, #framePrevLink {
-  background: url("../images/prev.gif") left 15% no-repeat;
+  background: url(../images/prev.gif) left 15% no-repeat;
 }
 
 #nextLink:hover, #nextLink:visited:hover, #nextLink.force_show_nav, #frameNextLink {
-  background: url("../images/next.gif") right 15% no-repeat;
+  background: url(../images/next.gif) right 15% no-repeat;
 }
 
 #prevLink:hover.force_show_nav, #prevLink:visited:hover.force_show_nav,
 #framePrevLink:hover, #framePrevLink:visited:hover {
-  background: url("../images/prev_hover.gif") left 15% no-repeat;
+  background: url(../images/prev_hover.gif) left 15% no-repeat;
 }
 
 #nextLink:hover.force_show_nav, #nextLink:visited:hover.force_show_nav,
 #frameNextLink:hover, #frameNextLink:visited:hover {
-  background: url("../images/next_hover.gif") right 15% no-repeat;
+  background: url(../images/next_hover.gif) right 15% no-repeat;
 }
 
 #framePrevLink, #frameNextLink {
@@ -173,7 +173,7 @@
 }
 
 #overlay_macff2 {
-  background: transparent url("../images/overlay.png") repeat;
+  background: transparent url(../images/overlay.png) repeat;
 }
 
 .clearfix:after {
@@ -199,7 +199,7 @@
 /* Image location mod */
 #bottomNavClose {
   display: block;
-  background: url("../images/close.gif") left no-repeat;
+  background: url(../images/close.gif) left no-repeat;
   margin-top: 33px;
   float: right;
   padding-top: 0.7em;
@@ -213,14 +213,14 @@
 
 #loadingLink {
   display: block;
-  background: url("../images/loading.gif") no-repeat;
+  background: url(../images/loading.gif) no-repeat;
   width: 32px;
   height: 32px;
 }
 
 #bottomNavZoom {
   display: none;
-  background: url("../images/expand.gif") no-repeat;
+  background: url(../images/expand.gif) no-repeat;
   width: 34px;
   height: 34px;
   position: relative;
@@ -230,7 +230,7 @@
 
 #bottomNavZoomOut {
   display: none;
-  background: url("../images/contract.gif") no-repeat;
+  background: url(../images/contract.gif) no-repeat;
   width: 34px;
   height: 34px;
   position: relative;
@@ -245,7 +245,7 @@
   margin-bottom: 1px;
   height: 20px;
   width: 20px;
-  background: url("../images/play.png") no-repeat;
+  background: url(../images/play.png) no-repeat;
 }
 
 #lightshowPause {
@@ -255,7 +255,7 @@
   margin-bottom: 1px;
   height: 20px;
   width: 20px;
-  background: url("../images/pause.png") no-repeat;
+  background: url(../images/pause.png) no-repeat;
 }
 
 .lightbox2-alt-layout-data #bottomNavClose,

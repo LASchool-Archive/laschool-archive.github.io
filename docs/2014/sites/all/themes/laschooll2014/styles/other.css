@@ -12,13 +12,13 @@
 }
 
 .poll .bar {
-  background: #fff url("../images/bg-bar-white.png") repeat-x 0 0;
+  background: #fff url(../images/bg-bar-white.png) repeat-x 0 0;
   border: solid #f0f0f0;
   border-width: 1px 1px 1px;
 }
 
 .poll .bar .foreground {
-  background: #71a7cc url("../images/bg-bar.png") repeat-x 0 0;
+  background: #71a7cc url(../images/bg-bar.png) repeat-x 0 0;
 }
 /*end of poll------------------------*/
 

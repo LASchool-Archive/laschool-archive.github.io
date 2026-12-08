@@ -1,11 +1,11 @@
-@import url("frame_style_schedule.css");
+@import url(frame_style_schedule.css);
 
 
 body {
  	font-family: Verdana, Arial, Helvetica, sans-serif;
 	background-position: top; 
 	font-size:14px;
-	background-image: url("../imag/bg-pattern.jpg") ;
+	background-image: url(../imag/bg-pattern.jpg) ;
 	background-repeat:repeat;
     background-color: #FFF;
     text-align: center;

@@ -57,6 +57,28 @@ ATTR_RE = re.compile(
 SRCSET_RE = re.compile(r"""(\b(?:srcset|data-srcset)\s*=\s*)(["'])(.*?)\2""", re.I | re.S)
 CSSURL_RE = re.compile(r"""url\(\s*(?:"([^"]*)"|'([^']*)'|([^)'"\s]*))\s*\)""", re.I)
 IMPORT_RE = re.compile(r"""(@import\s+)(["'])(.*?)\2""", re.I)
+CODE_EXT = re.compile(r"\.(js|css)$", re.I)
+BLANK_GIF = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+
+# Small CSS fixes for archived pages whose missing scripts left content hidden.
+ARCHIVE_FIXES = {
+    # The 2018 theme (Avada) shows a spinner until its slider script runs; that script was
+    # never archived, so show the first slide as a static banner instead.
+    "2018": """<style id="archive-fix">
+.fusion-slider-loading { display: none !important; }
+.tfs-slider, .tfs-slider .slides, .tfs-slider .slides > li:first-child,
+.tfs-slider .slides > li:first-child * { visibility: visible !important; opacity: 1 !important; }
+.tfs-slider .slides { list-style: none; margin: 0; padding: 0; }
+.tfs-slider .slides > li { display: none; position: relative; }
+.tfs-slider .slides > li:first-child { display: block !important; }
+.tfs-slider .background { background-size: cover; background-position: center; }
+.tfs-slider .slide-content-container {
+  position: absolute; inset: 0; padding: 0 8%; transform: none !important;
+  display: flex !important; align-items: center; justify-content: center; text-align: center;
+}
+</style>""",
+}
+
 TAG_RE = re.compile(r"<[A-Za-z][^>]*>", re.S)
 SCRIPT_RE = re.compile(r"(<script\b[^>]*>)(.*?)(</script\s*>)", re.I | re.S)
 BASE_RE = re.compile(r"""<base\s[^>]*href\s*=\s*["']?([^"'\s>]+)[^>]*>""", re.I)
@@ -69,9 +91,12 @@ def load():
         if not os.path.exists(mp):
             print(f"skip {key}: not downloaded", file=sys.stderr)
             continue
-        man = {n: r for n, r in json.load(open(mp)).items() if r.get("ok")}
+        full = json.load(open(mp))
+        man = {n: r for n, r in full.items() if r.get("ok")}
         eds[key] = {"host": host, "out": out, "man": man,
-                    "lower": {n.lower(): n for n in man}}
+                    "lower": {n.lower(): n for n in man},
+                    # Tried, but the archive holds no usable copy (e.g. only parking pages).
+                    "failed": {n for n, r in full.items() if not r.get("ok")}}
     return eds
 
 
@@ -175,6 +200,8 @@ def process_file(eds, res, key, n, rec, misses, write):
 
     def rewrite(url, kind="link"):
         u = html.unescape(url.strip()) if is_html else url.strip()
+        # WordPress sometimes encodes the query separator: style.css%3Fver=4.5
+        u = re.sub(r"(\.(?:js|css|png|jpe?g|gif|svg|woff2?|ttf|eot))%3F", r"\1?", u, flags=re.I)
         if not u or u.lower().startswith(SKIP_SCHEMES) or "web.archive.org" in u:
             return None
         if u.startswith("//"):
@@ -198,6 +225,15 @@ def process_file(eds, res, key, n, rec, misses, write):
             return urllib.parse.quote(rel, safe="/=_.-~") + frag
         if is_laschool(host):
             misses.add((key, absu, rec["timestamp"], kind))
+            # The year subdomains were downloaded completely, so a file missing there was never
+            # archived (or only as a parking page). Linking to the Wayback Machine for it just
+            # makes the page hang. The main domain's download may still be in progress.
+            owner = res.candidates(host, key)
+            dead = host != DOMAIN or any(nn in eds[k]["failed"] for k in owner)
+            if CODE_EXT.search(sp.path):
+                return "data:,"
+            if dead and kind == "asset":
+                return BLANK_GIF
             return f"https://web.archive.org/web/{rec['timestamp']}/{absu}" + frag
         if kind == "asset" or EXTERNAL_FETCH_EXT.search(sp.path):
             if not NO_FETCH_HOSTS.search(host) and EXTERNAL_FETCH_EXT.search(sp.path):
@@ -226,7 +262,8 @@ def process_file(eds, res, key, n, rec, misses, write):
     def cssurl_sub(m):
         val = next(g for g in m.groups() if g is not None)
         new = rewrite(val, "asset")
-        return f'url("{new}")' if new else m.group(0)
+        # Unquoted: the path is percent-encoded, and quotes would break style="..." attributes.
+        return f"url({new})" if new else m.group(0)
 
     def import_sub(m):
         new = rewrite(m.group(3), "asset")
@@ -251,6 +288,8 @@ def process_file(eds, res, key, n, rec, misses, write):
         text = "".join(out)
     else:
         text = IMPORT_RE.sub(import_sub, CSSURL_RE.sub(cssurl_sub, text))
+    if is_html and key in ARCHIVE_FIXES:
+        text = re.sub(r"</head>", lambda m: ARCHIVE_FIXES[key] + "\n</head>", text, count=1, flags=re.I)
     if write:
         with open(dst, "w", encoding=enc, errors="replace") as f:
             f.write(text)

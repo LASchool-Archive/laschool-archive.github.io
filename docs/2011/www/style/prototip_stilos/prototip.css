@@ -17,13 +17,13 @@
 	float: right;
 	width: 15px;
 	height: 15px;
-	background: transparent url("close.gif");
+	background: transparent url(close.gif);
 	display: block;
 	line-height: 0;
 	font-size: 0px;
 	border: 0; 
 	}
-.prototip .toolbar a.close:hover { background: transparent url("close_hover.gif"); }
+.prototip .toolbar a.close:hover { background: transparent url(close_hover.gif); }
 
 .iframeShim { 
 	position: absolute;
@@ -46,19 +46,19 @@
 
 .prototip .darktip { width: 250px; border: 5px solid #a1a1a1; }
 .prototip .darktip .toolbar { background: #606060; color: #fff; font: italic 17px Georgia, serif; }
-.prototip .darktip .toolbar a.close { background: url("close_hover.gif");}
-.prototip .darktip .toolbar a.close:hover { background: url("close.gif");}
+.prototip .darktip .toolbar a.close { background: url(close_hover.gif);}
+.prototip .darktip .toolbar a.close:hover { background: url(close.gif);}
 .prototip .darktip .title { padding: 5px;}
 .prototip .darktip .content { background: #808080; color: #fff; font: 11px Arial, Helvetica, sans-serif; padding: 5px; }
 
 .prototip .silver { width: 300px; border: 5px solid #cccccc; color: #fff; font: 11px Arial, Helvetica, sans-serif;}
 .prototip .silver .toolbar { background: #2e2e2e; color: #fff; font-weight: bold; }
-.prototip .silver .toolbar a.close:hover { background: url("close_hover_red.gif");}
+.prototip .silver .toolbar a.close:hover { background: url(close_hover_red.gif);}
 .prototip .silver .title { padding: 5px; }
 .prototip .silver .content { background: #fff; color: #666666; padding: 5px;}
 
 .protoClassic { width: 300px; border: 5px solid #8c939c; }
-.protoClassic .toolbar { background: #96b8e2 url("classic_toolbar.gif") top left repeat-y; font-weight: bold; color: #fff;}
-.protoClassic .toolbar a.close:hover { background: url("close_hover_red.gif");}
+.protoClassic .toolbar { background: #96b8e2 url(classic_toolbar.gif) top left repeat-y; font-weight: bold; color: #fff;}
+.protoClassic .toolbar a.close:hover { background: url(close_hover_red.gif);}
 .protoClassic .title { padding: 5px; }
 .protoClassic .content { background: #fff; color: #333333; font: 11px Arial, Helvetica, sans-serif; padding: 5px; }

@@ -42,6 +42,9 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .brand .span { color: var(--muted); font-size: 0.88rem; line-height: 1.35; }
 .bar {
   margin-top: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
   background: var(--coral);
   display: flex;
   justify-content: center;
@@ -57,12 +60,17 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
   border-left: 1px solid rgb(255 255 255 / 0.35);
 }
 .bar a:last-child { border-right: 1px solid rgb(255 255 255 / 0.35); }
-.bar a:hover { background: rgb(0 0 0 / 0.08); text-decoration: none; }
+.bar a:hover, .bar a[aria-current] { background: rgb(0 0 0 / 0.12); text-decoration: none; }
 .bar a:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 
 /* ---- Layout ---- */
 main { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
-.section { padding-top: 3.5rem; scroll-margin-top: 1rem; }
+.section { padding-top: 3.5rem; scroll-margin-top: 2rem; }
+
+/* Back link and year jumps on the people and photo pages */
+.crumb { max-width: 72rem; margin: 1rem auto 0; padding: 0 1.5rem; font-size: 0.9rem; }
+.years { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.1rem; margin: 1rem 0 0; font-size: 0.95rem; font-weight: 700; }
+.years a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: 0.25em; }
 h2 {
   font-size: 1.5rem;
   font-weight: 700;
@@ -77,7 +85,7 @@ h3 { font-size: 1.1rem; margin: 0; line-height: 1.35; }
 
 .intro { max-width: 46rem; margin: 1.5rem auto 1.5rem; text-align: center; font-size: 1.05rem; }
 .intro p { margin: 0 0 0.8rem; }
-.editions { scroll-margin-top: 1rem; }
+.editions { scroll-margin-top: 3.5rem; }
 
 /* ---- Figures ---- */
 .figures {
@@ -182,6 +190,7 @@ h3 + .small { margin-top: 0.2rem; }
 .countries span { color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* ---- People page ---- */
+.people { scroll-margin-top: 2.5rem; }
 .people .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .people h3 { margin-top: 1.25rem; }
 .people .count { color: var(--muted); font-weight: 400; margin-left: 0.3rem; }

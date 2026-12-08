@@ -7,18 +7,18 @@
 
 /* Container Background, also background of bottom-teaser and bottom-wrapper--------*/
 .top-shadow {
- /* background: transparent url("../images/top-shadow.png") no-repeat;*/
+ /* background: transparent url(../images/top-shadow.png) no-repeat;*/
   height: 17px;
   margin: 0 auto;
   width: 976px;
 }
 .middle-shadow {
-  /*background: transparent url("../images/middle-shadow.png") repeat-y;*/
+  /*background: transparent url(../images/middle-shadow.png) repeat-y;*/
   margin: 0 auto;
   width: 976px;
 }
 .bottom-shadow {
- /* background: transparent url("https://web.archive.org/web/20160919161746/http://2014.laschool4education.com/sites/all/themes/laschooll2014/images/bottom-shadow.png") no-repeat;*/
+ /* background: transparent url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7) no-repeat;*/
   height: 17px;
   margin: 0 auto;
   width: 976px;
@@ -26,11 +26,11 @@
 
 /* triplet wrapper,this is to create separator between column in triplet wrapper--------*/
 .triplet-wrapper.in2 .separator-fix {
- /* background: transparent url("../images/separator-fix-2.png") repeat-y center;*/
+ /* background: transparent url(../images/separator-fix-2.png) repeat-y center;*/
 }
 
 .triplet-wrapper.in3 .separator-fix {
-  /*background: transparent url("../images/separator-fix-3.png") repeat-y center;*/
+  /*background: transparent url(../images/separator-fix-3.png) repeat-y center;*/
 }
 /* end of triplet wrapper-----------------------*/
 
@@ -174,7 +174,7 @@
 	font-weight: bold;
 	padding: 5px;
 	border-radius: 0.2em 0.2em 0.2em 0.2em;
-	background-image: url("../images/bg-countdown.jpg");
+	background-image: url(../images/bg-countdown.jpg);
 	box-shadow: 1px 1px 1px rgba(4, 4, 4, 0.35);
 	color: #FFF;
 	font-family: 'Open Sans Condensed', sans-serif;
@@ -334,7 +334,7 @@ div.views-field-field-profile-hour-value{
 	width: 100px;
 	float: left;
 	list-style-type: disc;
-	background-image: url("../images/bullet.jpg");
+	background-image: url(../images/bullet.jpg);
 	background-repeat: no-repeat;
 	background-position: left 7px;
 	padding-left: 15px;
@@ -465,7 +465,7 @@ div.views-field-field-profile-hour-value{
 
 
 #content-bottom #block-views-Talks-block_17 h3{
-	background-image: url("../images/bullet.jpg");
+	background-image: url(../images/bullet.jpg);
 	background-position: left 7px;
 	background-repeat: no-repeat;
 	display: inline-block;
@@ -600,7 +600,7 @@ div.views-field-field-profile-hour-value{
 #content-bottom #block-views-Talks-block_12 h3,
 #content-bottom #block-views-Talks-block_11 h3,
 #content-bottom #block-views-Talks-block_10 h3{
-	background-image: url("../images/bullet.jpg");
+	background-image: url(../images/bullet.jpg);
 	background-position: left 7px;
 	background-repeat: no-repeat;
 	display: inline-block;

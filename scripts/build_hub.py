@@ -59,7 +59,7 @@ LOGO_SRC = ("2012", "sites/2012.laschool4education.com/files/sky_logo.png")
 IMG = re.compile(r"\.(jpe?g|png|gif|webp)$", re.I)
 SKIP_IMG = re.compile(
     r"(/themes/|/plugins/|wp-includes|/misc/|/modules/|/libjs|/imag/|/images/(bg|icon|btn|bullet)|"
-    r"sponsor|favicon|sprite|spacer|loader|loading|arrow|icon|button|logo|emoji|"
+    r"sponsor|banner|favicon|sprite|spacer|loader|loading|arrow|icon|button|logo|emoji|"
     r"/_external/[^/]*(facebook|twitter))",
     re.I,
 )
@@ -126,20 +126,26 @@ HEAD = """<!doctype html>
 """
 
 
-def masthead(root, nav=True):
-    bar = ""
-    if nav:
-        bar = """
-  <nav class="bar" aria-label="Sections">
-    <a href="#editions">Editions</a><a href="#history">History</a><a href="#participants">Participants</a><a href="#archive">About the archive</a>
-  </nav>"""
+def masthead(root, current="home"):
+    """Logo and name, then the coral menu bar, which stays at the top while scrolling."""
+    home = "" if current == "home" else f"{root}index.html"
+    items = [("Editions", f"{home}#editions"), ("History", f"{home}#history"),
+             ("Participants", f"{home}#participants"), ("People", f"{root}people.html"),
+             ("About the archive", f"{home}#archive")]
+    links = "".join(
+        f'<a href="{url}"{" aria-current=\"page\"" if label.lower() == current else ""}>{label}</a>'
+        for label, url in items)
+    back = ""
+    if current != "home":
+        back = f'\n<p class="crumb"><a href="{root}index.html">← Back to all editions</a></p>'
     return f"""<header class="masthead">
   <a href="{root}index.html" class="brand">
     <img src="{root}assets/logo.png" alt="" width="58" height="56">
     <span class="words"><span class="name">LASchool archive</span>
     <span class="span">Latin American School for Education, Cognitive and Neural Sciences · 2011–2018</span></span>
-  </a>{bar}
+  </a>
 </header>
+<nav class="bar" aria-label="Archive">{links}</nav>{back}
 """
 
 
@@ -169,7 +175,7 @@ def participants_section(st):
     <tbody>{"".join(rows)}</tbody>
   </table>
   </div>
-  <p class="small">{esc(st.get("caption", ""))} <a href="people.html" {NEW_TAB}>See everyone who took part{EXT}</a></p>
+  <p class="small">{esc(st.get("caption", ""))} <a href="people.html">See everyone who took part</a></p>
   {f'<h3>Where the students came from</h3><p class="small">{esc(st.get("countries_caption", ""))}</p><ul class="countries">{clist}</ul>' if clist else ""}
 </section>"""
 
@@ -202,9 +208,9 @@ def build_index(stats, st):
             url = href(out, "index.html")
             links = f'<a class="visit" href="{url}" {NEW_TAB}>Website{EXT}</a>'
             if st and st["years"].get(y, {}).get("students"):
-                links += f'<a href="people.html#y{y}" {NEW_TAB}>People{EXT}</a>'
+                links += f'<a href="people.html#y{y}">People</a>'
             if n_photos:
-                links += f'<a href="photos/{y}.html" {NEW_TAB} title="{n_photos} photo{"s" if n_photos != 1 else ""}">Photos{EXT}</a>'
+                links += f'<a href="photos/{y}.html" title="{n_photos} photo{"s" if n_photos != 1 else ""}">Photos</a>'
         else:
             links = '<span class="pending">Still being recovered</span>'
         cards.append(f"""
@@ -315,18 +321,18 @@ def build_people(rosters):
   </div>
 </section>""")
     nav = "".join(f'<a href="#y{e["year"]}">{e["year"]}</a>' for e in EDITIONS if e["year"] in rosters)
-    body = f"""{masthead("", nav=False)}
-<nav class="bar" aria-label="Years">{nav}</nav>
+    body = f"""{masthead("", current="people")}
 <main>
 <section class="intro">
   <p>Students and faculty of each school, as listed on that year's website.</p>
+  <nav class="years" aria-label="Jump to a year">{nav}</nav>
   <p class="small">Names, institutions and countries are copied from the archived pages, so some details
   may be incomplete or out of date. To correct an entry, please
   <a href="https://github.com/LASchool-Archive/laschool-archive.github.io/issues" {NEW_TAB}>open an issue</a>.</p>
 </section>
 {"".join(secs)}
 </main>
-<footer class="foot"><p><a href="index.html">LASchool archive</a></p></footer>
+<footer class="foot"><p><a href="index.html">← Back to all editions</a></p></footer>
 </body>
 </html>
 """
@@ -334,7 +340,7 @@ def build_people(rosters):
         f.write(HEAD.format(title="LASchool participants, 2011–2018", root="") + body)
 
 
-def build_gallery(e, photos):
+def build_gallery(e, photos, gallery_years):
     y, out = e["year"], e["out"]
     figs = "".join(
         f'<li><a href="../{href(folder, p["local"])}" {NEW_TAB}><img loading="lazy" src="../{href(folder, p["local"])}" alt=""></a></li>'
@@ -342,9 +348,12 @@ def build_gallery(e, photos):
     )
     lent = sum(1 for folder, _ in photos if folder != out)
     lent_note = (f" {lent} of them were found in the gallery of the 2015 website." if lent else "")
-    body = f"""{masthead("../", nav=False)}
+    others = "".join(
+        f'<a href="{g}.html"{" aria-current=\"page\"" if g == y else ""}>{g}</a>' for g in gallery_years)
+    body = f"""{masthead("../", current="photos")}
 <main>
 <section class="gallery-head">
+  <nav class="years" aria-label="Photos by year">{others}</nav>
   <p class="kicker">{e["nth"]} school</p>
   <h1><span class="year">{y}</span> {esc(e["place"])}, {esc(e["country"])}</h1>
   <p>Every photo recovered from the {y} school ({len(photos)} in total).{lent_note} Select a photo to open it at full size,
@@ -352,6 +361,7 @@ def build_gallery(e, photos):
 </section>
 <ul class="gallery">{figs}</ul>
 </main>
+<footer class="foot"><p><a href="../index.html">← Back to all editions</a></p></footer>
 </body>
 </html>
 """
@@ -365,13 +375,15 @@ def main():
     shutil.copyfile(os.path.join(RAW, LOGO_SRC[0], "files", LOGO_SRC[1]), os.path.join(SITE, "assets", "logo.png"))
     BORROWED.update(_borrowed_map())
     st = json.load(open(STATS)) if os.path.exists(STATS) else None
-    stats = {}
+    stats, photos = {}, {}
     for e in EDITIONS:
-        photos = photos_for(e["year"])
+        photos[e["year"]] = photos_for(e["year"])
         pages = sum(1 for r in manifest(e["raw"]).values() if r.get("ok") and "html" in r.get("mimetype", ""))
-        stats[e["year"]] = (pages, len(photos))
-        if photos:
-            build_gallery(e, photos)
+        stats[e["year"]] = (pages, len(photos[e["year"]]))
+    gallery_years = [y for y, ph in photos.items() if ph]
+    for e in EDITIONS:
+        if photos[e["year"]]:
+            build_gallery(e, photos[e["year"]], gallery_years)
     build_index(stats, st)
     rp = os.path.join(ROOT, "data", "rosters.json")
     if os.path.exists(rp):

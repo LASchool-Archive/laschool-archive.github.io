@@ -6,7 +6,7 @@
  * 
  */
 #header img {
-  /*behavior: url("https://web.archive.org/web/20160410165732/http://2012.laschool4education.com/path/from/root/to/sky/scripts/iepngfix.htc");*/
+  /*behavior: url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7);*/
 }
 /* @end */
 
@@ -48,7 +48,7 @@ ul.menu a {
  display: inline-block;
 }
 #navigation .expanded a {
-  background: url("../images/icn-arrow-down-light.png") no-repeat 96% 51%;
+  background: url(../images/icn-arrow-down-light.png) no-repeat 96% 51%;
 }
 
 /* @end */

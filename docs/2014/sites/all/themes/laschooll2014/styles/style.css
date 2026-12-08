@@ -40,14 +40,14 @@ body {
 	line-height: 1.5em;
 	margin: 0;
 	padding: 0;
-	background-image: url("../images/bg.jpg");
+	background-image: url(../images/bg.jpg);
 	background-repeat: repeat-x;
 	background-position: left top;
 	background-color: #F6F6F8;
 
 }
 #body_leti{
-	/*background-image: url("../images/BGhorizontal.png");
+	/*background-image: url(../images/BGhorizontal.png);
 	background-repeat: repeat-y;
 	background-position: 0px top;	/*max-width: 1445px;*/   /* width: 100%;*/*/
 	float: left;
@@ -56,7 +56,7 @@ body {
 	clear: both;
 
 	
-	background-image: url("../images/bg-right.jpg");
+	background-image: url(../images/bg-right.jpg);
 	background-repeat: no-repeat;
 	background-position: right top;
 }
@@ -66,7 +66,7 @@ body {
 	padding: 0;
 	width: 100%;
 	/*background-attachment: fixed;
-	background-image: url("../images/bgFull.png");
+	background-image: url(../images/bgFull.png);
 	background-repeat: no-repeat;
 	background-position: center top;*/
 	
@@ -255,7 +255,7 @@ a.active {
 
 
 #home-link a:hover{
-	background-image: url("../images/home-hover.png");
+	background-image: url(../images/home-hover.png);
 	background-repeat: no-repeat;
 	background-position: left -17px;
 	}
@@ -365,7 +365,7 @@ a.active {
 	font-size: 11px;
 	font-weight: normal;
 	margin-bottom: 5px;
-	background-image: url("../images/bullet-3.png");
+	background-image: url(../images/bullet-3.png);
 	background-repeat: no-repeat;
 	background-position: left center;
 	padding-left: 10px;
@@ -381,7 +381,7 @@ a.active {
 	font-size: 11px;
 	font-weight: normal;
 	margin-bottom: 5px;
-	background-image: url("../images/bullet-3.png");
+	background-image: url(../images/bullet-3.png);
 	background-repeat: no-repeat;
 	background-position: left center;
 	padding-left: 10px;
@@ -448,7 +448,7 @@ a.active {
 	width: 163px;
 	background-attachment: scroll;
 	background-color: #333333;
-	background-image: url("../images/contacts-bg.png");
+	background-image: url(../images/contacts-bg.png);
 	background-repeat: repeat-x;
 	background-position: 0 0;
 	margin-left: 0px;
@@ -475,7 +475,7 @@ a.active {
 	border-right: 1px solid #4D4D4D;
 	background-attachment: scroll;
 	background-color: transparent;
-	/*background-image: url("../images/contact_icons_sprite.png");
+	/*background-image: url(../images/contact_icons_sprite.png);
 	background-repeat: no-repeat;
 	background-position: 0 0;*/
 }
@@ -574,7 +574,7 @@ fieldset{
 	
 #block-views-faculty-block_2 .view-content{
 	border-radius: 0px 0px 6px 6px;
-	background-image: url("../images/callout_bg.png");
+	background-image: url(../images/callout_bg.png);
 	background-repeat: no-repeat;
 	background-position: left bottom;
 	}
@@ -582,7 +582,7 @@ fieldset{
 
  #block-countdown-0  .content{
 	border-radius: 0px 0px 6px 6px;
-	background-image: url("../images/callout_bg.png");
+	background-image: url(../images/callout_bg.png);
 	background-repeat: no-repeat;
 	background-position: left bottom;
 	padding-top: 15px;
@@ -682,7 +682,7 @@ fieldset{
 	margin-left: 0px;
 	padding-left: 0px;
 	margin-right: 5px;
-	background-image: url("../images/bullet.jpg");
+	background-image: url(../images/bullet.jpg);
 	background-repeat: no-repeat;
 	background-position: right center;
 	padding-right: 8px;
@@ -760,7 +760,7 @@ fieldset{
 	overflow: hidden;
 	background-attachment: scroll;
 	background-color: #262628;
-	background-image: url("https://web.archive.org/web/20160919161654/http://2014.laschool4education.com/sites/all/themes/misc/grippie.png");
+	background-image: url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7);
 	background-repeat: no-repeat;
 	background-position: center 2px;
 	border-top-width: 0;
@@ -855,7 +855,7 @@ fieldset{
 	color: transparent;
 	top: 225px;
 	left: 0px;
-	background-image: url("../images/gallery1.png");
+	background-image: url(../images/gallery1.png);
 	background-repeat: no-repeat;
 	background-position: center center;
 	height: 16px;
@@ -863,12 +863,12 @@ fieldset{
 	padding: 3px;
 }
 #block-views-slide_inicio-block_2 .views-slideshow-controls-bottom a:hover{
-	background-image: url("../images/gallery2.png");
+	background-image: url(../images/gallery2.png);
 	background-repeat: no-repeat;
 	background-position: center center;
 	}
 #block-views-slide_inicio-block_2 .views-slideshow-controls-bottom .activeSlide a{
-	background-image: url("../images/gallery2.png");
+	background-image: url(../images/gallery2.png);
 	background-repeat: no-repeat;
 	background-position: center center;
 }
@@ -939,7 +939,7 @@ fieldset{
 	}
 	
 #block-views-slide_inicio-block_3 .views-slideshow-controls-bottom a {
-    background-image: url("../images/gallery1.png");
+    background-image: url(../images/gallery1.png);
     background-position: center center;
     background-repeat: no-repeat;
     color: transparent;
@@ -951,12 +951,12 @@ fieldset{
     width: 17px;
 }
 #block-views-slide_inicio-block_3 .views-slideshow-controls-bottom a:hover{
-	background-image: url("../images/gallery2.png");
+	background-image: url(../images/gallery2.png);
 	background-repeat: no-repeat;
 	background-position: center center;
 	}
 #block-views-slide_inicio-block_3 .views-slideshow-controls-bottom .activeSlide a{
-	background-image: url("../images/gallery2.png");
+	background-image: url(../images/gallery2.png);
 	background-repeat: no-repeat;
 	background-position: center center;
 }
@@ -1078,7 +1078,7 @@ fieldset{
 }
 
 #body_leti #forum tr td.forum {
-	background-image: url("../forum-icon.png");
+	background-image: url(../forum-icon.png);
 	background-position: 6px 3px;
 	background-repeat: no-repeat;
 	padding-left: 30px;
@@ -1224,7 +1224,7 @@ table.sin-borde  td, table.sin-borde  th {
 	font-size: 11px;
 	font-weight: normal;
 	margin-bottom: 5px;
-	background-image: url("../images/bullet-3.png");
+	background-image: url(../images/bullet-3.png);
 	background-repeat: no-repeat;
 	background-position: left center;
 	padding-left: 10px;
@@ -1243,7 +1243,7 @@ table.sin-borde  td, table.sin-borde  th {
 	font-size: 11px;
 	font-weight: normal;
 	margin-bottom: 5px;
-	background-image: url("../images/bullet-3.png");
+	background-image: url(../images/bullet-3.png);
 	background-repeat: no-repeat;
 	background-position: left center;
 	padding-left: 10px;
@@ -1275,7 +1275,7 @@ table.sin-borde  td, table.sin-borde  th {
 	font-size: 11px;
 	font-weight: normal;
 	margin-bottom: 5px;
-	background-image: url("../images/bullet-3.png");
+	background-image: url(../images/bullet-3.png);
 	background-repeat: no-repeat;
 	background-position: left center;
 	padding-left: 10px;

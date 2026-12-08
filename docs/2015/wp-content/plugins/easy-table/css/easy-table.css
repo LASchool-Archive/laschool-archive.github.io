@@ -4,15 +4,15 @@ table.tablesorter thead tr .easy-table-header {
 	background-position: center right;
 }
 table.tablesorter thead tr .easy-table-header:hover{
-	background-image: url("https://web.archive.org/web/20180720103728/http://2015.laschool4education.com/wp-content/plugins/easy-table/images/bg.gif");
+	background-image: url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7);
 }
 table.tablesorter thead tr .headerSortUp,
 table.tablesorter thead tr .headerSortDown:hover{
-	background-image: url("https://web.archive.org/web/20180720103728/http://2015.laschool4education.com/wp-content/plugins/easy-table/images/asc.gif");
+	background-image: url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7);
 }
 table.tablesorter thead tr .headerSortDown,
 table.tablesorter thead tr .headerSortUp:hover {
-	background-image: url("https://web.archive.org/web/20180720103728/http://2015.laschool4education.com/wp-content/plugins/easy-table/images/desc.gif");
+	background-image: url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7);
 }
 
 @media (max-width: 767px) {

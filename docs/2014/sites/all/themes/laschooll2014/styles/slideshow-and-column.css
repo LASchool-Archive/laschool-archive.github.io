@@ -2,7 +2,7 @@
 
 /* slideshow -----------------*/
 #slideshow-wrapper {
-  background: transparent url("../images/slideshow-shadow.png") no-repeat;
+  background: transparent url(../images/slideshow-shadow.png) no-repeat;
   clear: both;
   height: 414px;
   margin: 0 auto;
@@ -43,7 +43,7 @@
 /* slideshow note and mission wrapper--------------*/
 
 #mission-and-slideshow-note {
-  background: transparent url("../images/slideshow-note.png") no-repeat bottom;
+  background: transparent url(../images/slideshow-note.png) no-repeat bottom;
   bottom: 0;
   float: left;
   left: 0;
@@ -130,7 +130,7 @@
 #bottom-teaser {
 	padding-bottom: 15px;
 	width: 100%;
-	background-image: url("../images/bg-footer.png");
+	background-image: url(../images/bg-footer.png);
 	background-repeat: repeat;
 	margin-top: 0;
 	margin-right: auto;
@@ -197,7 +197,7 @@
 
 /* bottom note---------*/
 .bottom-note {
-  background: transparent url("../images/bottom-note-separator.png") repeat-x top;
+  background: transparent url(../images/bottom-note-separator.png) repeat-x top;
   margin-top: 20px;
   padding-top: 20px;
 }

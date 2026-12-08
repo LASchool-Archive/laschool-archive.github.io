@@ -96,18 +96,18 @@ width: 976px;
 	padding: 1px 0 0;
 	width: 756px;
 	/*background: linear-gradient(to bottom, #383839, #1D1D1E) repeat scroll 0 0 transparent;*/
-	/*background-image: url("../images/menu-background.png");
+	/*background-image: url(../images/menu-background.png);
 	background-position: right top;
 	background-repeat: no-repeat;*/
 }
 #home-link{
 	width: 29px;
-	/*background-image: url("../images/menu-background-home.png");
+	/*background-image: url(../images/menu-background-home.png);
 	background-repeat: no-repeat;
 	background-position: left top;*/
 }
 #menu-left {
-	/*background: transparent url("../images/menu-background-left.png");*/
+	/*background: transparent url(../images/menu-background-left.png);*/
 	float: left;
 	height: 43px;
 	width: 5px;
@@ -115,7 +115,7 @@ width: 976px;
 }
 
 #menu-right {
-  background: transparent url("../images/menu-background-right.png");
+  background: transparent url(../images/menu-background-right.png);
   float: left;
   height: 43px;
   width: 7px;
@@ -143,11 +143,11 @@ width: 976px;
 }
 
 #nav li a:hover {
-  background: transparent url("../images/menu-background-hover.png") repeat-x;
+  background: transparent url(../images/menu-background-hover.png) repeat-x;
 }
 
 #nav li.active-trail a {
-  background: transparent url("../images/menu-background-hover.png") repeat-x;
+  background: transparent url(../images/menu-background-hover.png) repeat-x;
 }
 
 #nav ul li a {
@@ -169,7 +169,7 @@ width: 976px;
 }
 
 #menu-separator {
-  background: url("../images/menu-separator.png") no-repeat right;
+  background: url(../images/menu-separator.png) no-repeat right;
   float: left;
   height: 35px;
   padding-left: 0px;
@@ -224,11 +224,11 @@ width: 976px;
 }
 
 .menu-wrapper .block .item-list li:hover {
-  background: transparent url("../images/menu-background-hover.png") repeat-x;
+  background: transparent url(../images/menu-background-hover.png) repeat-x;
 }
 
 .menu-wrapper .block .item-list li.active-trail {
-  background: transparent url("../images/menu-background-hover.png") repeat-x;
+  background: transparent url(../images/menu-background-hover.png) repeat-x;
 }
 
 .menu-wrapper .block .more-link a {
@@ -256,7 +256,7 @@ width: 976px;
 }
 
 #search-box .form-submit {
-  background: transparent url("../images/search.png") no-repeat 0 0;
+  background: transparent url(../images/search.png) no-repeat 0 0;
   border-style: none;
   cursor: pointer;
   display: block;

@@ -68,7 +68,7 @@ this is a superfish menu, you can edit with your own stuff------------------*/
 	z-index: 99;
 	background-attachment: scroll;
 	background-color: transparent;
-	background-image: url("../images/menu-drop-bg.png");
+	background-image: url(../images/menu-drop-bg.png);
 	background-repeat: no-repeat;
 	background-position: 20% 0;  
   
@@ -112,7 +112,7 @@ this is a superfish menu, you can edit with your own stuff------------------*/
 }
 
 #superfish .menu li ul .sf-with-ul {
-  background: transparent url("../images/arrow.png") no-repeat 96.5% 45% !important;
+  background: transparent url(../images/arrow.png) no-repeat 96.5% 45% !important;
 }
 
 #superfish .menu a,
@@ -174,11 +174,11 @@ this is a superfish menu, you can edit with your own stuff------------------*/
 }
 
 #superfish .menu li:hover {
-  background: transparent url("../images/menu-background-hover.png") repeat-x;
+  background: transparent url(../images/menu-background-hover.png) repeat-x;
 }
 
 #superfish .menu li.active-trail {
-  background: transparent url("../images/menu-background-hover.png") repeat-x;
+  background: transparent url(../images/menu-background-hover.png) repeat-x;
 }
 
 #superfish .menu li.active-trail li {

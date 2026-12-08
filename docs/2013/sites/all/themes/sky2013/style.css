@@ -44,7 +44,7 @@ div.views-field-field-demologo-fid{
 }
 
 body {
-  background: #314C74 url("images/bg-body.png") repeat-x left top;
+  background: #314C74 url(images/bg-body.png) repeat-x left top;
   font-size: 12px; /* Don't modify the font size here */
   line-height: 1.6;
   font-family: "Lucida Grande", "Lucida Sans Unicode", Verdana, Helvetica, Arial, sans-serif;
@@ -62,7 +62,7 @@ body {
 /* @group Header */
 #header {
 /*
-  background: #3A4E6A url("images/bg-header-custom.png") repeat-x top left;
+  background: #3A4E6A url(images/bg-header-custom.png) repeat-x top left;
 */
 background: rgb(34,91,17); /* Old browsers */
 background: -moz-linear-gradient(top, rgba(34,91,17,1) 0%, rgba(38,140,26,1) 48%, rgba(38,140,26,1) 100%); /* FF3.6+ */
@@ -238,7 +238,7 @@ table caption {
 /* @end */
 /* @group thead, th */
 th, thead th {
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
   color: #555;
   text-shadow: #fff 1px 1px 1px;
   border: none;
@@ -310,7 +310,7 @@ dl {
   padding: 0;
 }
 dt {
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
   color: #555555;
   border-bottom: 1px solid #ddd;
   font-weight: bold;
@@ -386,7 +386,7 @@ img {
 blockquote, cite {
   clear: both;
   display: block;
-  background: url("images/bg-cite.png") no-repeat;
+  background: url(images/bg-cite.png) no-repeat;
   color: #888;
   font-style: italic;
   padding: 10px 0 0 45px;
@@ -410,7 +410,7 @@ acronym:hover, abbr:hover {
  * the default background state of the links
  */
 #navigation {
-  background: #fff url("images/bg-shade-light.png") repeat-x bottom left;
+  background: #fff url(images/bg-shade-light.png) repeat-x bottom left;
   border-bottom: solid 1px #ddd;
   height: 2.75em;
 }
@@ -459,7 +459,7 @@ acronym:hover, abbr:hover {
 #navigation a,
 #navigation a:visited {
 /*
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
 */
   border: none;
   color: #555;
@@ -482,12 +482,12 @@ acronym:hover, abbr:hover {
   text-shadow: none;
 }
 #navigation .expanded a {
-  background: transparent url("images/icn-arrow-down-light.png") no-repeat 96% 51%;
+  background: transparent url(images/icn-arrow-down-light.png) no-repeat 96% 51%;
 }
 /* First level expandable active & hover state */
 #navigation .sfHover a,
 #navigation .sfHover a:hover {
-  background: #fff url("images/bg-shade-light-flip.png") repeat-x;
+  background: #fff url(images/bg-shade-light-flip.png) repeat-x;
   color: #777;
 }
 /* First level regular link active */
@@ -498,7 +498,7 @@ acronym:hover, abbr:hover {
 /* @end */
 /* @group Level 2 + */
 #navigation ul ul {
-  background: #fff url("images/bg-shade-white-lrg.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-white-lrg.png) repeat-x 0 100%;
   border: solid 1px #ddd;
   border-top: 0;
   width: 15em;
@@ -546,7 +546,7 @@ acronym:hover, abbr:hover {
 }
 /* indicate menu has children with right arrow bg image */
 #navigation ul ul li.expanded {
-  background: transparent url("images/icn-arrow-right-light.png") no-repeat 96.5% 50%;
+  background: transparent url(images/icn-arrow-right-light.png) no-repeat 96.5% 50%;
 }
 /* make sure children of expanded menus don't inherit indicator */
 #navigation ul li.expanded li.leaf {
@@ -555,7 +555,7 @@ acronym:hover, abbr:hover {
 /* hover state for all submenu links */
 #navigation ul ul li a:hover,
 #navigation ul ul li a:visited:hover {
-  background: #B3B3B3 url("images/bg-shade-medium.png") repeat-x 0 100%!important;
+  background: #B3B3B3 url(images/bg-shade-medium.png) repeat-x 0 100%!important;
   color: #fff!important;
 }
 /* active submenu link */
@@ -580,7 +580,7 @@ acronym:hover, abbr:hover {
 
 /* @group Mission */
 .mission {
-  background: #fff url("images/bg-shade-white-lrg.png") repeat-x bottom left;
+  background: #fff url(images/bg-shade-white-lrg.png) repeat-x bottom left;
   border: 1px solid #eee;
   color: #000;
   margin: 5px 0 15px 0;
@@ -649,7 +649,7 @@ acronym:hover, abbr:hover {
   background: #fff;
 }
 #tabs-primary ul li a {
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
   color: #555555;
   margin: 0;
   padding: 0;
@@ -667,18 +667,18 @@ acronym:hover, abbr:hover {
   text-shadow: #fff 1px 1px 1px;
 }
 #tabs-primary ul li a:hover {
-  background: #b3b3b3 url("images/bg-shade-medium.png") repeat-x 0 100%;
+  background: #b3b3b3 url(images/bg-shade-medium.png) repeat-x 0 100%;
   color: #fff;
   text-shadow: #555 1px 1px 1px;
   border-color: #999;
 }
 #tabs-primary ul li.active {
-  background: #858585 url("images/bg-shade-dark.png") repeat-x 0 100%;
+  background: #858585 url(images/bg-shade-dark.png) repeat-x 0 100%;
   color: #fff;
 }
 #tabs-primary ul li.active a,
 #tabs-primary ul li.active a:hover {
-  background: #858585 url("images/bg-shade-dark.png") repeat-x 0 100%;
+  background: #858585 url(images/bg-shade-dark.png) repeat-x 0 100%;
   color: #fff;
   line-height: 1.9;
   margin-top: -0.6em;
@@ -689,7 +689,7 @@ acronym:hover, abbr:hover {
 /* @end */
 /* @group Secondary */
 #tabs-secondary {
-  background: #858585 url("images/bg-shade-dark-flip.png") repeat-x 0 0%;
+  background: #858585 url(images/bg-shade-dark-flip.png) repeat-x 0 0%;
   color: #fff;
   float: left;
   position: relative;
@@ -722,7 +722,7 @@ acronym:hover, abbr:hover {
 }
 #tabs-secondary ul li a:hover,
 #tabs-secondary ul li.active a {
-  background: #b3b3b3 url("images/bg-shade-medium.png") repeat-x 0 100%;
+  background: #b3b3b3 url(images/bg-shade-medium.png) repeat-x 0 100%;
   color: #fff;
   text-shadow: #555 1px 1px 1px;
   border-color: #999;
@@ -736,7 +736,7 @@ div.pager {
 }
 .pager-inner {
   padding: 0 0.5em;
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
   -webkit-border-radius: 0.333em;
   -moz-border-radius: 0.333em;
   border-radius: 0.333em;
@@ -764,7 +764,7 @@ ul.pager li a {
 }
 ul.pager li a:hover,
 ul.pager li a:visited:hover {
-  background: #B3B3B3 url("images/bg-shade-medium.png") repeat-x 0 100%;
+  background: #B3B3B3 url(images/bg-shade-medium.png) repeat-x 0 100%;
   color: #fff;
 }
 ul.pager li span {
@@ -776,7 +776,7 @@ ul.pager li.pager-current {
   font-weight: bold;
 }
 ul.pager li.pager-current span  {
-  background: #858585 url("images/bg-shade-dark.png") repeat-x 0 100%;
+  background: #858585 url(images/bg-shade-dark.png) repeat-x 0 100%;
   color: #fff;
 }
 .block div.pager-inner,
@@ -888,7 +888,7 @@ ul.menu ul ul ul a {padding-left: 6.25em;}
 /* @group Background Images */
 ul.menu .expanded a span,
 ul.menu .collapsed a span {
-  background: url("images/sprites-sky.png") no-repeat;
+  background: url(images/sprites-sky.png) no-repeat;
   width: 16px;
   height: 16px;
   margin-right: 3px;
@@ -934,7 +934,7 @@ ul.menu .collapsed .leaf a span {
   color: #555;
 }
 .more-link span.icon {
-  background: transparent url("images/sprites-sky.png") no-repeat 0 -1023px;
+  background: transparent url(images/sprites-sky.png) no-repeat 0 -1023px;
   height: 16px;
   width: 16px;
   float: right;
@@ -953,7 +953,7 @@ ul.menu .collapsed .leaf a span {
   margin: 1em 0 2em 0;
 }
 .block h3.title {
-  background: #fff url("images/bg-shade-light.png") repeat-x bottom left;
+  background: #fff url(images/bg-shade-light.png) repeat-x bottom left;
   color: #777;
   display: block;
   font-weight: 700;
@@ -1003,12 +1003,12 @@ ul.menu .collapsed .leaf a span {
   margin-bottom: 1em;
 }
 .poll .bar {
-  background: #fff url("images/bg-shade-light.png") repeat-x bottom left;
+  background: #fff url(images/bg-shade-light.png) repeat-x bottom left;
   color: #777;
   height: 1.5em;
 }
 .poll .bar .foreground {
-  background: #858585 url("images/bg-shade-dark.png") repeat-x bottom left;
+  background: #858585 url(images/bg-shade-dark.png) repeat-x bottom left;
   color: #fff;
   height: 1.5em;
 }
@@ -1064,7 +1064,7 @@ ul.menu .collapsed .leaf a span {
 .node-teaser .meta,
 .with-photo .meta {
   float: left;
-  background: #fff url("images/bg-shade-white-lrg.png") repeat-x left bottom;
+  background: #fff url(images/bg-shade-white-lrg.png) repeat-x left bottom;
   border: solid 1px #ddd;
   clear: both;
   padding: 1em;
@@ -1102,7 +1102,7 @@ ul.menu .collapsed .leaf a span {
   margin-top: 0.25em;
 }
 .node .terms .icon {
-  background: url("images/sprites-16.png") no-repeat -169px -1224px;
+  background: url(images/sprites-16.png) no-repeat -169px -1224px;
   width: 16px;
   height: 16px;
   display: block;
@@ -1161,7 +1161,7 @@ ul.menu .collapsed .leaf a span {
 /* @group Links */
 .book-navigation .page-links {
   border: none;
-  background: #fff url("images/bg-shade-light.png") repeat-x bottom left;
+  background: #fff url(images/bg-shade-light.png) repeat-x bottom left;
 }
 .book-navigation .page-links a {
   color: #555;
@@ -1190,7 +1190,7 @@ dl.node-type-list dt a:before {
   clear: both;
 }
 .node .links li {
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
   margin: 0;
   padding: 0;
   outline: 0;
@@ -1210,7 +1210,7 @@ dl.node-type-list dt a:before {
   margin: 0.25em 0.5em 0 0;
 }
 .node .links li:hover {
-  background: #b3b3b3 url("images/bg-shade-medium.png") repeat-x 0 100%;
+  background: #b3b3b3 url(images/bg-shade-medium.png) repeat-x 0 100%;
   border-color: #999;
   color: #333;
   text-shadow: #ddd 1px 1px 1px;
@@ -1290,7 +1290,7 @@ dl.node-type-list dt a:before {
 .comment ul.links {
   float: left;
   border-top: solid 1px #ddd;
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
   line-height: 24px;
   height: 24px;
   padding: 0;
@@ -1301,7 +1301,7 @@ dl.node-type-list dt a:before {
   text-align: right;
 }
 .comment .links li {
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%;
   margin: 0!important;
   outline: 0;
   text-decoration: none;
@@ -1313,7 +1313,7 @@ dl.node-type-list dt a:before {
   display: inline-block;
 }
 .comment .links li:hover {
-  background: #b3b3b3 url("images/bg-shade-medium.png") repeat-x 0 100%;
+  background: #b3b3b3 url(images/bg-shade-medium.png) repeat-x 0 100%;
   color: #333;
   text-shadow: #ddd 1px 1px 1px;
 }
@@ -1344,7 +1344,7 @@ dl.node-type-list dt a:before {
 /* @group Feed Aggregator */
 /* @group Source */
 .feed-source {
-  background: #fff url("images/bg-shade-white-lrg.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-white-lrg.png) repeat-x 0 100%;
   margin: 1em 0;
   padding: 2em;
   border: solid 1px #ddd;
@@ -1390,7 +1390,7 @@ dl.node-type-list dt a:before {
  * Applying required fieldset styles here.
  */
 fieldset {
-  background: #fff url("images/bg-shade-white-lrg.png") repeat-x bottom left;
+  background: #fff url(images/bg-shade-white-lrg.png) repeat-x bottom left;
   border: solid 1px #cdcdcd;
   padding: 0;
   margin: 1.3em 0;
@@ -1455,7 +1455,7 @@ fieldset legend a:visited {
   text-decoration: none;
 }
 html.js fieldset.collapsible legend a {
-  background: transparent url("images/sprites-sky.png") no-repeat;
+  background: transparent url(images/sprites-sky.png) no-repeat;
   padding: 0 0 0 1.5em;
 }
 /* Expanded Legend */
@@ -1660,7 +1660,7 @@ li.openid-link a {
 /* @end */
 /* @group System Messages */
 div.messages {
-  background: #fff url("images/bg-shade-white-lrg.png") repeat-x 0 100%;
+  background: #fff url(images/bg-shade-white-lrg.png) repeat-x 0 100%;
   border: 1px solid #ddd;
   margin: 1em 0;
   padding: 1em 1em 2em 1em;
@@ -1676,7 +1676,7 @@ div.warning {
   padding-left: 4em;
 }
 .messages .icon {
-  background: url("images/sprites-32.png") no-repeat 0 0;
+  background: url(images/sprites-32.png) no-repeat 0 0;
   position: absolute;
   width: 32px;
   height: 32px;
@@ -1766,7 +1766,7 @@ div.vertical-tabs-div {
   border-right: 0!important;
 }
 .vertical-tabs ul.vertical-tabs-list li {
-  background: #fff url("images/bg-shade-light.png") repeat-x 0 100%!important;
+  background: #fff url(images/bg-shade-light.png) repeat-x 0 100%!important;
   border-bottom: 1px solid #ddd!important;
   border-right: 1px solid #ddd!important;
   text-shadow: #fff 1px 1px 1px;
@@ -1780,7 +1780,7 @@ div.vertical-tabs-div {
   color: #555;
 }
 .vertical-tabs ul.vertical-tabs-list li.selected {
-  background: #858585 url("images/bg-shade-dark.png") repeat-x 0 100%!important;
+  background: #858585 url(images/bg-shade-dark.png) repeat-x 0 100%!important;
   border-right: none!important;
   color: #fff;
 }
