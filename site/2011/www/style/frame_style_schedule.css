@@ -1,0 +1,147 @@
+
+ /* schedule style */
+ table.activity-week {
+		background-color: #FFF4A4;
+		border-top: 10px solid #F3DA1C;
+		margin:0 0 50px 0;
+		padding: 5px;
+		font-size: 14px;
+		font-family: helvetica;
+	}
+	table.activity-week td{
+		vertical-align: top;
+		text-align: center;
+	}
+	table.activity-week tr{
+		margin: 0 ;
+	}
+	span.activity-week-topic {
+		font-size:30px;
+	}
+	td.activity-day {
+		border:1px dashed;
+		font-size:12px;
+		padding: 2px;
+		vertical-align:top;
+		width:20%;
+		margin:2px 0 2px 0;
+		
+	}
+	td.activity-day p{
+		margin: 0;
+		padding: 0;
+		text-align: center;
+	}
+	p.activity-day-date {
+	}
+	p.activity-day-topic {
+		font-weight: bold;
+		font-size: 14px;
+	} 
+	td.activity {
+		vertical-align: top;
+		background: white;
+		padding:0 5px;
+		border-style:solid;
+		border-width:5px 1px 1px;
+	}
+	td.activity p{
+		margin: 0;
+		padding: 0;
+	}
+	td.activity li{
+		list-style-image:none;
+		list-style-position:outside;
+		list-style-type:none;
+		margin:0;
+	}
+	td.activity p.activity-title {
+		font-weight:bold;
+	}
+	td.activity p.activity-kind {
+		font-size: 10px;
+		text-align: center;
+		text-transform: uppercase;
+		margin-bottom:10px;
+		color:#555555;
+	}
+	
+	td.activity ul {
+		margin:5px 0;
+	}
+	td.activity-kind-1 {
+		border-color: #800000;
+	}
+	td.activity-kind-2 {
+		border-color: #777777;
+	}
+	td.activity-kind-3 {
+		border-color: #FF0000;
+	}
+	td.activity-kind-4 {
+		border-color: #00FF00;
+	}
+	td.activity-kind-5 {
+		border-color: #FF9A00;
+	}
+	td.activity-kind-6 {
+		border-color: #FF9ACC;
+	}
+	td.activity-kind-7 {
+		border-color: #00FFFF;
+	}
+	td.activity-kind-8 {
+		border-color: #FF00FF;
+	}
+	td.activity-kind-9 {
+		border-color: #000080;
+	}
+	td.activity-kind-10 {
+		border-color: #3265FF;
+	}
+	
+	.activity-day-admin 
+	{
+		border-bottom: 1px dashed;
+		padding: 5px;
+		margin-bottom:5px;
+		text-align:left;
+		padding-left:30px;
+		padding-bottom:15px; 
+	}
+	td.time-ruler {
+		border: 1px dashed;
+		font-size: 12px;
+		text-align: center; 
+		padding: 3px;
+		vertical-align:middle;
+	} 
+	
+	tr.time-ruler{
+		height: 35px;
+	
+	}
+
+.type_activity_case { text-transform:uppercase; color:#333333;}
+
+.block-activity-kind-neutro { background-color:#ffffff; border: none;border-left: 1px solid  #000000; border-right:   1px solid #000000;margin:0 5px 0  5px;}
+.block-ini-activity-kind-neutro { background-color:#ffffff; border: none; border-top:3px solid #000000;border-left: 1px solid #000000; border-right:   1px solid #000000; margin:2px 2px  0 2px;}
+
+
+.block-activity-kind-lunch { background-color:#ffffff; border: none;border-left: 1px solid  #FF0000; border-right:   1px solid #FF0000;margin:0 5px 0  5px;}
+.block-ini-activity-kind-lunch { background-color:#ffffff; border: none; border-top:3px solid #FF0000;border-left: 1px solid #FF0000; border-right:   1px solid #FF0000; margin:2px 2px  0 2px;}
+
+
+.block-activity-kind-breakfast { background-color:#ffffff; border: none;border-left: 1px solid  #00FF00; border-right:   1px solid #00FF00;margin:0 5px 0  5px;}
+.block-ini-activity-kind-breakfast { background-color:#ffffff; border: none; border-top:3px solid #00FF00;border-left: 1px solid #00FF00; border-right:   1px solid #00FF00; margin:2px 2px  0 2px;}
+
+
+.block-activity-kind-practice { background-color:#ffffff; border: none;border-left: 1px solid  #FF9A00; border-right:   1px solid #FF9A00;margin:0 5px 0  5px;}
+.block-ini-activity-kind-practice { background-color:#ffffff; border: none; border-top:3px solid #FF9A00;border-left: 1px solid #FF9A00; border-right:   1px solid #FF9A00; margin:2px 2px  0 2px;   }
+
+
+.block-activity-kind-special_lunch { background-color:#ffffff; border: none;border-left: 1px solid  #AB00FF; border-right:   1px solid #AB00FF;margin:0 5px 0  5px;}
+.block-ini-activity-kind-special_lunch { background-color:#ffffff; border: none; border-top:3px solid #AB00FF;border-left: 1px solid #AB00FF; border-right:   1px solid #AB00FF; margin:2px 2px  0 2px;}
+
+.block-activity-kind-special_club { background-color:#ffffff; border: none;border-left: 1px solid  #B600EF; border-right:   1px solid #B600EF;margin:0 5px 0  5px;}
+.block-ini-activity-kind-special_club, .block-ini-activity-kind-club { background-color:#ffffff; border: none; border-top:3px solid #B600EF;border-left: 1px solid #B600EF; border-right:   1px solid #B600EF; margin:2px 2px  0 2px;}

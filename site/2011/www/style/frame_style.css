@@ -1,0 +1,352 @@
+@import url("frame_style_schedule.css");
+
+
+body {
+ 	font-family: Verdana, Arial, Helvetica, sans-serif;
+	background-position: top; 
+	font-size:14px;
+	background-image: url("../imag/bg-pattern.jpg") ;
+	background-repeat:repeat;
+    background-color: #FFF;
+    text-align: center;
+    color: black;  	
+}
+ 
+/* links */
+a {
+	text-decoration: none;
+	color: #2E8BBB;
+}
+a:hover {
+	text-decoration: none;
+	color: #3E4447;
+	cursor: pointer;
+}
+img {
+	border: 1px solid #969696;
+	padding: 1px; 
+	background-color: #fff;
+}
+a img {
+	border: 1px solid #969696;
+	padding: 1px;
+	background-color: #fff;
+}
+
+/* structure */
+
+#container {
+	width: 1004px;
+	margin: 0 auto;
+	text-align: left;
+	position: relative;
+	border-width: 0 2px;
+	background-color: #fff;
+}
+
+#container p, #container li , #contenido_inter p{
+	font-size: 12px;
+}
+
+#header {
+	background-color: #fff;
+	margin-bottom: 15px;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    text-align: center;
+}
+
+#header div.login_info {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	font-size: 12px;
+}
+
+#content {
+	margin: 20px 0;
+	overflow: hidden;
+	height: 100%;
+	padding: 0 12px 0 12px;
+	position: relative;
+}
+
+#content h2{
+	color:#83BDC0;
+	font-size:18px;
+	margin:0;
+	text-transform:uppercase;
+}
+
+#content h3, #content h4{
+	color: #268E59;
+	font-size: 14px;
+	font-weight: bold;
+	margin:0;
+	text-transform: uppercase;
+}
+
+
+#content h1{
+	color:#2E8BBB;
+	font-size:20px;
+	margin:5px 0;
+	text-transform:uppercase;
+}
+
+#content p.intro {
+	text-align: justify;
+}
+
+
+/* header */
+#header img{
+	border: none;
+	background: none;
+    padding: 0;
+    height: 200px;
+}
+#header p{
+	margin: 0; 
+	text-transform: uppercase;
+	font-size: 11px;
+	margin: 0 0 20px 0;
+	line-height: 0px;
+} 
+
+/* #sectionsMenu */
+#sectionsMenu {
+	background: #C54F4F;
+	clear:both;
+	height:38px;
+	padding:10px 0;
+}
+#sectionsMenu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0 40px;
+    overflow: hidden;
+    height: 38px;
+    line-height: 33px;
+    font-size: 12px;
+    font-weight: bold;
+}
+#sectionsMenu li {
+    list-style: none;
+    margin: 0;
+    float: left;
+    display: inline; /* IE6 double margin bug fix */
+    padding: 3px 0 0 0;
+}
+#sectionsMenu li a {
+	border-left:2px solid #FFFFFF;
+	color:white;
+	display:block;
+	outline-color:-moz-use-text-color;
+	outline-style:none;
+	outline-width:medium;
+	padding:0 10px;
+	text-transform:uppercase;
+}
+#sectionsMenu li.first a {
+    border-left: none;
+}
+#sectionsMenu li.last a {
+    border-right: none;
+}
+#sectionsMenu li a:hover,
+#sectionsMenu li a:focus {color: #F2DA1C;}
+
+/* #sectionsSubMenu */
+#sectionsSubMenu {
+	background: #DA8E8E;
+	clear:both;
+	height:35px;
+	padding:3px 0 3px 0;
+	border-top: 1px solid #7B2929; 
+	border-bottom: 1px solid #7B2929; 
+}
+#sectionsSubMenu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0 50px;
+    overflow: hidden;
+    height: 35px;
+    line-height: 24px;
+    font-size: 10px;
+    font-weight: bold;
+}
+#sectionsSubMenu li {
+    list-style: none;
+    margin: 0;
+    float: left;
+    display: inline; /* IE6 double margin bug fix */
+    padding: 3px 0 0 0;
+}
+#sectionsSubMenu li a {
+	border-left:1px solid #FFFFFF;
+	color:white;
+	font-size:10px;
+	display:block;
+	outline-color:-moz-use-text-color;
+	outline-style:none;
+	outline-width:medium;
+	padding:0 10px;
+	text-transform:uppercase;
+}
+#sectionsSubMenu li.first a {
+    border-left: none;
+}
+#sectionsSubMenu li.last a {
+    border-right: none;
+}
+#sectionsSubMenu li a:hover,
+#sectionsSubMenu li a:focus {color: #F2DA1C;}
+
+/* footer */
+#footer {
+	text-align: center;
+	padding: 15px 0;
+	background: #C54F4F;
+}
+#footer p {
+	margin: 0;
+	font-size: 13px;
+	font-weight: bold;
+	color: #fff;
+}
+
+#footer a {
+	color: #F2DA1C;
+}
+
+/* Sponsors */
+div.sponsor {
+	width: 24%;
+	float: left;
+	text-align: center;
+}
+div.sponsor img{
+	border: none;
+	width: 200px;
+}
+
+/* professor*/
+div.professor {
+	background: #AEF5C0 none repeat scroll 0 0;
+	border-top: 10px solid #2F925D;
+	padding: 10px;
+	margin: 20px 5px 0 5px;
+	font-size: 12px;
+	overflow: auto; 
+	width:98%;
+}
+div.professor div.professor-info {
+	float: left;
+	width: 450px;
+}
+div.professor div.professor-info h3 {
+	margin: 0;
+	font-size: 25px;
+}
+div.professor div.professor-info p{
+	margin: 0;
+}
+div.professor div.professor-info img {
+	float: left;
+	margin-right: 10px;
+}
+div.professor p.professor-bio {
+	margin:0;
+	text-align:justify;
+	width: 500px;
+	float: right;
+}
+div.professor div.attachment-box {
+	width: 400px;
+}
+div.professor div.attachment-box ul {
+	background: white;
+	color:black;
+	height:65px;
+	margin:0;
+	overflow:auto;
+}
+div.professor div.attachment-box p.attachments {
+	margin: 10px 0 0 0;
+}
+
+p.professor-index {}
+p.professor-index a {
+	display: inline-table;
+	padding: 0 10px;
+	font-weight: bold;
+}
+a.back-to-top {
+	margin-left: 5px;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+/* messages */
+div.message_new{
+	border: 1px solid rgb(189, 211, 255);
+	padding: 5px;
+	padding-top:10px;
+	background: # none repeat scroll 0% 0%;
+	background-color:#FFFF99;
+	overflow:scroll;
+	height:120px;
+}
+ 
+
+
+div.message {
+	border: 1px solid rgb(189, 211, 255);
+	padding: 5px;
+	background: rgb(75, 103, 160) none repeat scroll 0% 0%;
+	color: white;
+}
+
+div.message a {
+	color: #ffaacc;
+}
+
+div.error_message {
+	background-color: #FF8D8D;
+	border-color: red;
+	color: black;
+} 
+
+/*student*/
+  table.students {
+    background-color: #FFF4A4;
+    border-top: 10px solid #F3DA1C;
+    margin:0 0 50px 0;
+    padding: 5px; 
+    width: 100%;
+  }
+  table.students td{
+    vertical-align: top;
+	padding: 4px;	 
+    margin: 0; 
+    border-bottom: solid 1px  #F3DA1C;
+  }
+  table.students td.affiliation{
+    padding: 0 10px;
+    width: 65%;
+  }
+  table.students tr.head td{
+    font-weight: bold; 
+  }
+  
+  table.students td img {
+  border:0px;
+  padding: 0px; 
+  }
+ 
+ .caja_mensaje{
+ color:#C54F4F; font-weight:bold;
+  font-size:110%; text-align:center; border:1px solid #C54F4F; 
+  padding: 15px 8px 15px 8px; margin: 10px 0 10px 0;}

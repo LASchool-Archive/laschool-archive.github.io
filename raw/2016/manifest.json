@@ -1,0 +1,338 @@
+{
+ "2016.laschool4education.com/": {
+  "ok": true,
+  "timestamp": "20200122031951",
+  "original": "http://2016.laschool4education.com:80/",
+  "mimetype": "text/html",
+  "local": "index.html",
+  "size": 12982
+ },
+ "2016.laschool4education.com/?page_id=114": {
+  "ok": true,
+  "timestamp": "20170813125037",
+  "original": "http://2016.laschool4education.com:80/?page_id=114",
+  "mimetype": "text/html",
+  "local": "index__page_id=114_46a73d.html",
+  "size": 13007
+ },
+ "2016.laschool4education.com/?page_id=104": {
+  "ok": true,
+  "timestamp": "20190721063150",
+  "original": "http://2016.laschool4education.com/?page_id=104",
+  "mimetype": "text/html",
+  "local": "index__page_id=104_0ec0f1.html",
+  "size": 19946
+ },
+ "2016.laschool4education.com/?feed=rss2": {
+  "ok": true,
+  "timestamp": "20180324031137",
+  "original": "http://2016.laschool4education.com/?feed=rss2",
+  "mimetype": "application/xml",
+  "local": "index__feed=rss2_d784cd.html",
+  "size": 1840
+ },
+ "2016.laschool4education.com/?page_id=12": {
+  "ok": true,
+  "timestamp": "20150820164633",
+  "original": "http://2016.laschool4education.com:80/?page_id=12",
+  "mimetype": "text/html",
+  "local": "index__page_id=12_d2368c.html",
+  "size": 13691
+ },
+ "2016.laschool4education.com/?page_id=141": {
+  "ok": true,
+  "timestamp": "20190721072038",
+  "original": "http://2016.laschool4education.com/?page_id=141",
+  "mimetype": "text/html",
+  "local": "index__page_id=141_96cb61.html",
+  "size": 16137
+ },
+ "2016.laschool4education.com/?page_id=126": {
+  "ok": true,
+  "timestamp": "20190721070453",
+  "original": "http://2016.laschool4education.com/?page_id=126",
+  "mimetype": "text/html",
+  "local": "index__page_id=126_8a21cc.html",
+  "size": 13262
+ },
+ "2016.laschool4education.com/?page_id=459": {
+  "ok": true,
+  "timestamp": "20170813125117",
+  "original": "http://2016.laschool4education.com:80/?page_id=459",
+  "mimetype": "text/html",
+  "local": "index__page_id=459_322f24.html",
+  "size": 36322
+ },
+ "2016.laschool4education.com/?page_id=619": {
+  "ok": true,
+  "timestamp": "20190721063510",
+  "original": "http://2016.laschool4education.com/?page_id=619",
+  "mimetype": "text/html",
+  "local": "index__page_id=619_a79bdc.html",
+  "size": 49948
+ },
+ "2016.laschool4education.com/?page_id=62": {
+  "ok": true,
+  "timestamp": "20170813125127",
+  "original": "http://2016.laschool4education.com:80/?page_id=62",
+  "mimetype": "text/html",
+  "local": "index__page_id=62_2f07b9.html",
+  "size": 13209
+ },
+ "2016.laschool4education.com/?page_id=86": {
+  "ok": true,
+  "timestamp": "20181129193528",
+  "original": "http://2016.laschool4education.com:80/?page_id=86",
+  "mimetype": "text/html",
+  "local": "index__page_id=86_7bf993.html",
+  "size": 14844
+ },
+ "2016.laschool4education.com/?page_id=67": {
+  "ok": true,
+  "timestamp": "20190721071429",
+  "original": "http://2016.laschool4education.com/?page_id=67",
+  "mimetype": "text/html",
+  "local": "index__page_id=67_3d3a30.html",
+  "size": 17889
+ },
+ "2016.laschool4education.com/?rest_route=/": {
+  "ok": true,
+  "timestamp": "20160424014847",
+  "original": "http://2016.laschool4education.com:80/?rest_route=/",
+  "mimetype": "application/json",
+  "local": "index__rest_route=__52f033.html",
+  "size": 1077
+ },
+ "2016.laschool4education.com/wp-content/plugins/contact-form-7/includes/js/jquery.form.min.js": {
+  "ok": false,
+  "tried": 1
+ },
+ "2016.laschool4education.com/index.php?rest_route=/": {
+  "ok": true,
+  "timestamp": "20170813125137",
+  "original": "http://2016.laschool4education.com:80/index.php?rest_route=/",
+  "mimetype": "application/json",
+  "local": "index__rest_route=__52f033.php",
+  "size": 53082
+ },
+ "2016.laschool4education.com/wp-content/plugins/contact-form-7/includes/js/scripts.js": {
+  "ok": false,
+  "tried": 1
+ },
+ "2016.laschool4education.com/wp-content/plugins/oauth-twitter-sidebar-widget/oauth_twitter_widget.css": {
+  "ok": true,
+  "timestamp": "20160416201930",
+  "original": "http://2016.laschool4education.com/wp-content/plugins/oauth-twitter-sidebar-widget/oauth_twitter_widget.css",
+  "mimetype": "text/css",
+  "local": "wp-content/plugins/oauth-twitter-sidebar-widget/oauth_twitter_widget.css",
+  "size": 469
+ },
+ "2016.laschool4education.com/wp-content/plugins/easy-twitter-feed-widget/lib/js/widget-easy-twitter-feed-widget.js": {
+  "ok": true,
+  "timestamp": "20160416211429",
+  "original": "http://2016.laschool4education.com/wp-content/plugins/easy-twitter-feed-widget/lib/js/widget-easy-twitter-feed-widget.js?ver=1.0",
+  "mimetype": "application/javascript",
+  "local": "wp-content/plugins/easy-twitter-feed-widget/lib/js/widget-easy-twitter-feed-widget.js",
+  "size": 472
+ },
+ "2016.laschool4education.com/wp-content/plugins/easy-twitter-feed-widget/easy-twitter-feed-widget.css": {
+  "ok": true,
+  "timestamp": "20160531235622",
+  "original": "http://2016.laschool4education.com/wp-content/plugins/easy-twitter-feed-widget/easy-twitter-feed-widget.css?ver=4.5.1",
+  "mimetype": "text/css",
+  "local": "wp-content/plugins/easy-twitter-feed-widget/easy-twitter-feed-widget.css",
+  "size": 809
+ },
+ "2016.laschool4education.com/wp-content/plugins/siteorigin-panels/css/front.css": {
+  "ok": false,
+  "tried": 1
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.ttf": {
+  "ok": true,
+  "timestamp": "20160408151933",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.ttf?v=4.3.0",
+  "mimetype": "application/octet-stream",
+  "local": "wp-content/themes/flat/assets/fonts/fontawesome-webfont.ttf",
+  "size": 122092
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/css/flat.min.css": {
+  "ok": true,
+  "timestamp": "20160416193241",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/css/flat.min.css?ver=1.7.2",
+  "mimetype": "text/css",
+  "local": "wp-content/themes/flat/assets/css/flat.min.css",
+  "size": 163367
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.svg": {
+  "ok": true,
+  "timestamp": "20160408102020",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.svg?v=4.3.0",
+  "mimetype": "image/svg+xml",
+  "local": "wp-content/themes/flat/assets/fonts/fontawesome-webfont.svg",
+  "size": 313398
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.eot": {
+  "ok": true,
+  "timestamp": "20160609232555",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.eot",
+  "mimetype": "application/octet-stream",
+  "local": "wp-content/themes/flat/assets/fonts/fontawesome-webfont.eot",
+  "size": 60767
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.woff2": {
+  "ok": true,
+  "timestamp": "20160609232600",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.woff2?v=4.3.0",
+  "mimetype": "application/octet-stream",
+  "local": "wp-content/themes/flat/assets/fonts/fontawesome-webfont.woff2",
+  "size": 56780
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.woff": {
+  "ok": true,
+  "timestamp": "20160408062107",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/fonts/fontawesome-webfont.woff?v=4.3.0",
+  "mimetype": "application/octet-stream",
+  "local": "wp-content/themes/flat/assets/fonts/fontawesome-webfont.woff",
+  "size": 71508
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/js/flat.min.js": {
+  "ok": true,
+  "timestamp": "20160416193025",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/js/flat.min.js?ver=1.7.2",
+  "mimetype": "application/javascript",
+  "local": "wp-content/themes/flat/assets/js/flat.min.js",
+  "size": 35945
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/img/default-background.jpg": {
+  "ok": true,
+  "timestamp": "20160416211421",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/img/default-background.jpg",
+  "mimetype": "image/jpg",
+  "local": "wp-content/themes/flat/assets/img/default-background.jpg",
+  "size": 9116
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/assets/js/html5shiv.min.js": {
+  "ok": true,
+  "timestamp": "20160416211418",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/assets/js/html5shiv.min.js?ver=3.7.2",
+  "mimetype": "application/javascript",
+  "local": "wp-content/themes/flat/assets/js/html5shiv.min.js",
+  "size": 2636
+ },
+ "2016.laschool4education.com/wp-content/uploads/2015/06/favicon.png": {
+  "ok": true,
+  "timestamp": "20160326171652",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2015/06/favicon.png",
+  "mimetype": "image/png",
+  "local": "wp-content/uploads/2015/06/favicon.png",
+  "size": 1992
+ },
+ "2016.laschool4education.com/wp-content/uploads/2015/07/2014-300x164.png": {
+  "ok": true,
+  "timestamp": "20160810191244",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2015/07/2014-300x164.png",
+  "mimetype": "image/png",
+  "local": "wp-content/uploads/2015/07/2014-300x164.png",
+  "size": 60125
+ },
+ "2016.laschool4education.com/wp-content/uploads/2015/07/2015-300x164.png": {
+  "ok": true,
+  "timestamp": "20160810192505",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2015/07/2015-300x164.png",
+  "mimetype": "image/png",
+  "local": "wp-content/uploads/2015/07/2015-300x164.png",
+  "size": 81035
+ },
+ "2016.laschool4education.com/wp-content/uploads/2015/07/rect6425.png": {
+  "ok": true,
+  "timestamp": "20160416201940",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2015/07/rect6425.png",
+  "mimetype": "image/png",
+  "local": "wp-content/uploads/2015/07/rect6425.png",
+  "size": 57204
+ },
+ "2016.laschool4education.com/wp-content/themes/flat/style.css": {
+  "ok": true,
+  "timestamp": "20180324025242",
+  "original": "http://2016.laschool4education.com/wp-content/themes/flat/style.css?ver=4.8.5",
+  "mimetype": "text/css",
+  "local": "wp-content/themes/flat/style.css",
+  "size": 820
+ },
+ "2016.laschool4education.com/wp-content/uploads/2015/11/nespor.jpg": {
+  "ok": true,
+  "timestamp": "20160809231753",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2015/11/nespor.jpg",
+  "mimetype": "image/jpg",
+  "local": "wp-content/uploads/2015/11/nespor.jpg",
+  "size": 28865
+ },
+ "2016.laschool4education.com/wp-content/uploads/2015/11/sigman.jpg": {
+  "ok": true,
+  "timestamp": "20160810021256",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2015/11/sigman.jpg",
+  "mimetype": "image/jpg",
+  "local": "wp-content/uploads/2015/11/sigman.jpg",
+  "size": 24803
+ },
+ "2016.laschool4education.com/wp-content/uploads/2015/11/tanner.jpg": {
+  "ok": true,
+  "timestamp": "20160810053129",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2015/11/tanner.jpg",
+  "mimetype": "image/jpg",
+  "local": "wp-content/uploads/2015/11/tanner.jpg",
+  "size": 17784
+ },
+ "2016.laschool4education.com/wp-content/uploads/2016/02/blikstein.jpg": {
+  "ok": true,
+  "timestamp": "20160809230033",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2016/02/blikstein.jpg",
+  "mimetype": "image/jpg",
+  "local": "wp-content/uploads/2016/02/blikstein.jpg",
+  "size": 46564
+ },
+ "2016.laschool4education.com/wp-content/uploads/2016/02/lim.jpg": {
+  "ok": true,
+  "timestamp": "20160810011052",
+  "original": "http://2016.laschool4education.com/wp-content/uploads/2016/02/lim.jpg",
+  "mimetype": "image/jpg",
+  "local": "wp-content/uploads/2016/02/lim.jpg",
+  "size": 17483
+ },
+ "2016.laschool4education.com/wp-includes/js/jquery/jquery-migrate.min.js": {
+  "ok": true,
+  "timestamp": "20180324025356",
+  "original": "http://2016.laschool4education.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1",
+  "mimetype": "application/javascript",
+  "local": "wp-includes/js/jquery/jquery-migrate.min.js",
+  "size": 10056
+ },
+ "2016.laschool4education.com/wp-includes/js/jquery/jquery.js": {
+  "ok": true,
+  "timestamp": "20180324033459",
+  "original": "http://2016.laschool4education.com/wp-includes/js/jquery/jquery.js?ver=1.12.4",
+  "mimetype": "application/javascript",
+  "local": "wp-includes/js/jquery/jquery.js",
+  "size": 97184
+ },
+ "2016.laschool4education.com/wp-includes/wlwmanifest.xml": {
+  "ok": true,
+  "timestamp": "20170813125156",
+  "original": "http://2016.laschool4education.com:80/wp-includes/wlwmanifest.xml",
+  "mimetype": "application/xml",
+  "local": "wp-includes/wlwmanifest.xml",
+  "size": 1045
+ },
+ "2016.laschool4education.com/wp-includes/js/wp-emoji-release.min.js": {
+  "ok": false,
+  "tried": 2
+ },
+ "2016.laschool4education.com/wp-includes/js/wp-embed.min.js": {
+  "ok": true,
+  "timestamp": "20180324025529",
+  "original": "http://2016.laschool4education.com/wp-includes/js/wp-embed.min.js?ver=4.8.5",
+  "mimetype": "application/javascript",
+  "local": "wp-includes/js/wp-embed.min.js",
+  "size": 1398
+ }
+}
