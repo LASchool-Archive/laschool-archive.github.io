@@ -15,29 +15,22 @@ STATS = os.path.join(ROOT, "data", "hub_stats.json")
 # Facts below are taken from the recovered pages of each edition.
 EDITIONS = [
     dict(year="2011", nth="1st", place="San Pedro de Atacama", country="Chile", dates="7–18 March 2011",
-         host="Centro de Investigación Avanzada en Educación, Universidad de Chile",
-         logo="www/imag/logo.jpg", logo_bg="#ffffff"),
+         host="Centro de Investigación Avanzada en Educación, Universidad de Chile"),
     dict(year="2012", nth="2nd", place="El Calafate, Patagonia", country="Argentina", dates="5–16 March 2012",
-         host="Laboratorio de Neurociencia Integrativa, Universidad de Buenos Aires",
-         logo="sites/2012.laschool4education.com/files/sky_logo.png", logo_bg="#c01818"),
+         host="Laboratorio de Neurociencia Integrativa, Universidad de Buenos Aires"),
     dict(year="2013", nth="3rd", place="Itacaré, Bahia", country="Brazil", dates="4–15 March 2013",
          host="Brain Institute of the Federal University of Rio Grande do Norte and the Brazilian Society "
-              "for Neuroscience and Behavior",
-         logo="sites/2013.laschool4education.com/files/sky_logo.png", logo_bg="#2b8a30"),
+              "for Neuroscience and Behavior"),
     dict(year="2014", nth="4th", place="Punta del Este", country="Uruguay", dates="10–22 March 2014",
          host="Centro de Investigación Básica en Psicología, Facultad de Ciencias and Núcleo Interdisciplinario "
-              "en Ciencias Cognitivas, Universidad de la República",
-         logo="sites/all/themes/laschooll2014/logo.png", logo_bg="#259b6b"),
+              "en Ciencias Cognitivas, Universidad de la República"),
     dict(year="2015", nth="5th", place="San Pedro de Atacama", country="Chile", dates="9–19 March 2015",
-         host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
-         logo="_external/192.185.168.249/~laschool/wp-content/uploads/2014/10/logo1.png", logo_bg="#000000"),
-    dict(year="2016", nth="6th", place="Near Buenos Aires", country="Argentina",
+         host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile"),
+    dict(year="2016", nth="6th", place="Buenos Aires", country="Argentina", region="Estancia outside the city",
          dates="7–18 March 2016",
-         host="Neuroscience Laboratory, Universidad Torcuato Di Tella",
-         logo="wp-content/uploads/2015/07/rect6425.png", logo_bg="#333333"),
+         host="Neuroscience Laboratory, Universidad Torcuato Di Tella"),
     dict(year="2018", nth="7th", place="Termas El Corazón", country="Chile", dates="17–22 June 2018",
-         host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
-         logo="wp-content/uploads/2017/09/laschool_logo.png", logo_bg="#ffffff"),
+         host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile"),
 ]
 for e in EDITIONS:
     e.setdefault("raw", e["year"])
@@ -203,12 +196,8 @@ def build_index(stats, st):
         y, out = e["year"], e["out"]
         built = os.path.exists(os.path.join(SITE, out, "index.html"))
         n_pages, n_photos = stats[y]
-        # Each card shows the logo that year's website used.
-        if os.path.exists(os.path.join(SITE, out, e["logo"])):
-            cover = f'<img src="{href(out, e["logo"])}" alt="Logo of the {y} website" loading="lazy">'
-        else:
-            # The logo was never archived (2018); show the series logo instead.
-            cover = '<img src="assets/logo.png" alt="LASchool logo">'
+        city, _, region = e["place"].partition(", ")
+        region = e.get("region", region)
         if built:
             url = href(out, "index.html")
             links = f'<a class="visit" href="{url}" {NEW_TAB}>Website{EXT}</a>'
@@ -216,19 +205,15 @@ def build_index(stats, st):
                 links += f'<a href="people.html#y{y}" {NEW_TAB}>People{EXT}</a>'
             if n_photos:
                 links += f'<a href="photos/{y}.html" {NEW_TAB} title="{n_photos} photo{"s" if n_photos != 1 else ""}">Photos{EXT}</a>'
-            media = f'<a class="media" style="background:{e["logo_bg"]}" href="{url}" {NEW_TAB} tabindex="-1">{cover}</a>'
         else:
             links = '<span class="pending">Still being recovered</span>'
-            media = f'<div class="media" style="background:{e["logo_bg"]}">{cover}</div>'
         cards.append(f"""
     <li class="card">
-      {media}
-      <div class="body">
-        <h3><span class="year">{y}</span><span class="kicker">{e["nth"]} school</span></h3>
-        <p class="place">{esc(e["place"])}, {esc(e["country"])}</p>
-        <p class="dates">{esc(e["dates"])}</p>
-        <p class="links">{links}</p>
-      </div>
+      <p class="kicker">{y} · {e["nth"]} school</p>
+      <h3 class="city">{esc(city)}</h3>
+      <p class="country">{esc(e["country"])}{f'<span class="region">{esc(region)}</span>' if region else ""}</p>
+      <p class="dates">{esc(e["dates"])}</p>
+      <p class="links">{links}</p>
     </li>""")
 
     def early(out, text):

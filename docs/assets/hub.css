@@ -30,7 +30,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  max-width: 64rem;
+  max-width: 72rem;
   margin: 0 auto;
   padding: 0 1.5rem;
   color: var(--ink);
@@ -61,7 +61,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .bar a:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 
 /* ---- Layout ---- */
-main { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem; }
+main { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
 .section { padding-top: 3.5rem; scroll-margin-top: 1rem; }
 h2 {
   font-size: 1.5rem;
@@ -95,42 +95,43 @@ h3 { font-size: 1.1rem; margin: 0; line-height: 1.35; }
 }
 .figures strong { display: block; color: var(--ink); font-size: 2rem; line-height: 1.2; font-weight: 300; }
 
-/* ---- Edition cards: four per row, each with its website's logo ---- */
+/* ---- Edition cards: four per row, city and country first ---- */
 .cards {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.5rem 1.25rem;
+  gap: 1.25rem;
 }
-.card { display: flex; flex-direction: column; }
-.media {
+.card {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  aspect-ratio: 16 / 10;
-  padding: 0.9rem;
-  background: var(--tint);
+  flex-direction: column;
+  padding: 1rem 1rem 1.1rem;
   border: 1px solid var(--rule);
-  overflow: hidden;
+  border-top: 3px solid var(--coral);
+  background: var(--paper);
 }
-.media img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.media img.fallback { width: 30%; opacity: 0.3; filter: grayscale(1); }
-a.media:hover { border-color: var(--coral); }
-.body { padding-top: 0.6rem; }
-.card h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; font-size: 1.25rem; }
-.year { font-weight: 700; }
 .kicker {
-  font-size: 0.7rem;
+  margin: 0;
+  font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--coral);
 }
-.place { margin: 0.1rem 0 0; font-size: 0.95rem; line-height: 1.35; }
-.dates { margin: 0.1rem 0 0; color: var(--muted); font-size: 0.85rem; }
-.links { margin: 0.45rem 0 0; display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; font-size: 0.9rem; }
+.card .city { margin: 0.5rem 0 0; font-size: 1.45rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+.card .country { margin: 0.2rem 0 0; font-size: 1.05rem; }
+.card .region { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 0.1rem; }
+.dates { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.85rem; }
+.links {
+  margin: auto 0 0;
+  padding-top: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.7rem;
+  font-size: 0.85rem;
+}
 .visit { font-weight: 700; }
 .pending { color: var(--muted); font-size: 0.85rem; font-style: italic; }
 

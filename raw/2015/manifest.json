@@ -1376,8 +1376,12 @@
   "size": 27254
  },
  "2015.laschool4education.com/student2015post/felipe-beijamini/": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20151013054849",
+  "original": "http://2015.laschool4education.com:80/student2015post/felipe-beijamini/",
+  "mimetype": "text/html",
+  "local": "student2015post/felipe-beijamini/index.html",
+  "size": 27273
  },
  "2015.laschool4education.com/student2015post/felipe-beijamini/index.html": {
   "ok": true,
@@ -1388,8 +1392,12 @@
   "size": 23729
  },
  "2015.laschool4education.com/student2015post/florencia-mareovich/": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20151013054724",
+  "original": "http://2015.laschool4education.com:80/student2015post/florencia-mareovich/",
+  "mimetype": "text/html",
+  "local": "student2015post/florencia-mareovich/index.html",
+  "size": 27277
  },
  "2015.laschool4education.com/student2015post/florencia-mareovich/index.html": {
   "ok": true,
@@ -1400,8 +1408,12 @@
   "size": 23726
  },
  "2015.laschool4education.com/student2015post/francisco-abelardo-robles-aguirre/": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20151013055142",
+  "original": "http://2015.laschool4education.com:80/student2015post/francisco-abelardo-robles-aguirre/",
+  "mimetype": "text/html",
+  "local": "student2015post/francisco-abelardo-robles-aguirre/index.html",
+  "size": 27362
  },
  "2015.laschool4education.com/student2015post/francisco-abelardo-robles-aguirre/index.html": {
   "ok": true,
@@ -1420,12 +1432,20 @@
   "size": 23852
  },
  "2015.laschool4education.com/student2015post/gabriela-mariel-zunino/": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20151013053556",
+  "original": "http://2015.laschool4education.com:80/student2015post/gabriela-mariel-zunino/",
+  "mimetype": "text/html",
+  "local": "student2015post/gabriela-mariel-zunino/index.html",
+  "size": 27418
  },
  "2015.laschool4education.com/student2015post/helena-gonzalez/": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20151013055002",
+  "original": "http://2015.laschool4education.com:80/student2015post/helena-gonzalez/",
+  "mimetype": "text/html",
+  "local": "student2015post/helena-gonzalez/index.html",
+  "size": 27366
  },
  "2015.laschool4education.com/student2015post/julia-anne-leonard/": {
   "ok": true,
@@ -1436,8 +1456,12 @@
   "size": 27247
  },
  "2015.laschool4education.com/student2015post/karen-moreira/": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20151013054742",
+  "original": "http://2015.laschool4education.com:80/student2015post/karen-moreira/",
+  "mimetype": "text/html",
+  "local": "student2015post/karen-moreira/index.html",
+  "size": 27206
  },
  "2015.laschool4education.com/student2015post/katarina-begus/": {
   "ok": true,
@@ -1472,8 +1496,12 @@
   "size": 24269
  },
  "2015.laschool4education.com/student2015post/luca-filippin/": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20151013055007",
+  "original": "http://2015.laschool4education.com:80/student2015post/luca-filippin/",
+  "mimetype": "text/html",
+  "local": "student2015post/luca-filippin/index.html",
+  "size": 27358
  },
  "2015.laschool4education.com/student2015post/magdalena-gonzalez-olivera/": {
   "ok": true,

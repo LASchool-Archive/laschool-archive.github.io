@@ -1264,8 +1264,12 @@
   "size": 8146
  },
  "2013.laschool4education.com/sites/all/modules/elements/LICENSE.txt": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20160725060259",
+  "original": "http://2013.laschool4education.com:80/sites/all/modules/elements/LICENSE.txt",
+  "mimetype": "application/octet-stream",
+  "local": "sites/all/modules/elements/LICENSE.txt",
+  "size": 14940
  },
  "2013.laschool4education.com/sites/all/modules/elements/README.txt": {
   "ok": true,
@@ -1284,8 +1288,12 @@
   "size": 1846
  },
  "2013.laschool4education.com/sites/all/modules/elements/?C=N;O=D": {
-  "ok": false,
-  "tried": 1
+  "ok": true,
+  "timestamp": "20160725060236",
+  "original": "http://2013.laschool4education.com:80/sites/all/modules/elements/?C=N;O=D",
+  "mimetype": "text/html",
+  "local": "sites/all/modules/elements/index__C=N_O=D_c05281.html",
+  "size": 1846
  },
  "2013.laschool4education.com/sites/all/modules/elements/?C=S;O=A": {
   "ok": true,
