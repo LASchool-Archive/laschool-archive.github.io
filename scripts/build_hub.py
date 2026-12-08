@@ -30,14 +30,14 @@ EDITIONS = [
          logo="sites/all/themes/laschooll2014/logo.png", logo_bg="#259b6b"),
     dict(year="2015", nth="5th", place="San Pedro de Atacama", country="Chile", dates="9–19 March 2015",
          host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
-         logo="_external/192.185.168.249/~laschool/wp-content/uploads/2014/10/logo1.png", logo_bg="#f4f4f4"),
+         logo="_external/192.185.168.249/~laschool/wp-content/uploads/2014/10/logo1.png", logo_bg="#000000"),
     dict(year="2016", nth="6th", place="Near Buenos Aires", country="Argentina",
          dates="7–18 March 2016",
          host="Neuroscience Laboratory, Universidad Torcuato Di Tella",
          logo="wp-content/uploads/2015/07/rect6425.png", logo_bg="#333333"),
     dict(year="2018", nth="7th", place="Termas El Corazón", country="Chile", dates="17–22 June 2018",
          host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
-         logo="wp-content/uploads/2017/09/laschool_logo.png", logo_bg="#f4f4f4"),
+         logo="wp-content/uploads/2017/09/laschool_logo.png", logo_bg="#ffffff"),
 ]
 for e in EDITIONS:
     e.setdefault("raw", e["year"])
@@ -207,7 +207,8 @@ def build_index(stats, st):
         if os.path.exists(os.path.join(SITE, out, e["logo"])):
             cover = f'<img src="{href(out, e["logo"])}" alt="Logo of the {y} website" loading="lazy">'
         else:
-            cover = '<img src="assets/logo.png" alt="" class="fallback">'
+            # The logo was never archived (2018); show the series logo instead.
+            cover = '<img src="assets/logo.png" alt="LASchool logo">'
         if built:
             url = href(out, "index.html")
             links = f'<a class="visit" href="{url}" {NEW_TAB}>Website{EXT}</a>'
