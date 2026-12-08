@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Turn the raw Wayback downloads (raw/<edition>/) into a static site (site/<dir>/).
+"""Turn the raw Wayback downloads (raw/<edition>/) into a static site (docs/<dir>/).
 
 Every link in HTML/CSS is resolved against the page's original URL and, if
-we recovered the target, rewritten to a relative path inside site/.  Missing
+we recovered the target, rewritten to a relative path inside docs/.  Missing
 targets on laschool hosts point to the Wayback Machine instead.
 
 Usage:
@@ -23,7 +23,7 @@ from fetch_wayback import BAD_CONTENT, STATIC_EXT, decode_body, http_get, local_
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "raw")
-SITE = os.path.join(ROOT, "site")
+SITE = os.path.join(ROOT, "docs")
 DOMAIN = "laschool4education.com"
 
 # raw folder -> (host, output folder)

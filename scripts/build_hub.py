@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the landing page (site/index.html) and per-edition photo galleries (site/photos/)."""
+"""Build the landing page (docs/index.html) and per-edition photo galleries (docs/photos/)."""
 import html
 import json
 import os
@@ -8,7 +8,7 @@ import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "raw")
-SITE = os.path.join(ROOT, "site")
+SITE = os.path.join(ROOT, "docs")
 
 # year, raw folder, site folder, place, country, dates, lat, lon
 EDITIONS = [

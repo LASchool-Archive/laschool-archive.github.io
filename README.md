@@ -29,7 +29,7 @@ send them to one of the organizers.
 
 ```sh
 ./scripts/fetch_all.sh            # download every capture into raw/<edition>/ (slow: archive.org rate limits)
-python3 scripts/build_site.py --fetch-missing   # rewrite links into site/<edition>/, recover referenced files
+python3 scripts/build_site.py --fetch-missing   # rewrite links into docs/<edition>/, recover referenced files
 python3 scripts/build_hub.py      # landing page and photo galleries
 ```
 
