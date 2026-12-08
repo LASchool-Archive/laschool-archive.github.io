@@ -406,6 +406,20 @@
     "Switzerland",
     "United States"
    ]
+  },
+  "2010": {
+   "students": 0,
+   "students_returning_alumni_flagged": 0,
+   "faculty": 0,
+   "organizers": 0,
+   "students_with_country": 0,
+   "student_country_basis": {},
+   "student_countries_count": 0,
+   "student_countries": [],
+   "student_countries_strict_count": 0,
+   "student_countries_strict": [],
+   "faculty_with_country": 0,
+   "faculty_countries_known": []
   }
  },
  "overall": {
@@ -416,7 +430,8 @@
    "2014",
    "2015",
    "2016",
-   "2018"
+   "2018",
+   "2010"
   ],
   "student_entries": 345,
   "unique_students": 282,
@@ -432,7 +447,7 @@
     ]
    },
    {
-    "name": "Cecilia Ines Calero",
+    "name": "Cecilia Inés Calero",
     "editions": [
      "2012",
      "2013",
@@ -537,7 +552,7 @@
     ]
    },
    {
-    "name": "Ana Fló",
+    "name": "Ana Flo",
     "editions": [
      "2014",
      "2018"
@@ -614,7 +629,7 @@
     ]
    },
    {
-    "name": "Fabricio Pamplona",
+    "name": "Fabrício Pamplona",
     "editions": [
      "2011",
      "2012"
@@ -765,7 +780,7 @@
   "unique_faculty": 127,
   "unique_people_students_faculty_organizers": 409,
   "people_both_student_and_faculty": [
-   "Cecilia Ines Calero",
+   "Cecilia Inés Calero",
    "Derek Lomas",
    "Juan Valle Lisboa",
    "Pierre Pica"
@@ -862,7 +877,7 @@
     "Angel Javier Tabullo",
     "Angel Tabullo"
    ],
-   "Cecilia Ines Calero": [
+   "Cecilia Inés Calero": [
     "Cecilia Calero",
     "Cecilia I. Calero",
     "Cecilia Ines Calero",
@@ -907,7 +922,7 @@
     "Roberta Golinkoff",
     "Roberta Michnick Golinkoff"
    ],
-   "Ana Fló": [
+   "Ana Flo": [
     "Ana Flo",
     "Ana Fló"
    ],
@@ -927,7 +942,7 @@
     "Elisabeth Spelke",
     "Elizabeth Spelke"
    ],
-   "Fabricio Pamplona": [
+   "Fabrício Pamplona": [
     "Fabricio Pamplona",
     "Fabrício Pamplona"
    ],
@@ -969,7 +984,7 @@
     "Nora Newcombe",
     "Nora S. Newcombe"
    ],
-   "Sebastián Lipina": [
+   "Sebastian Lipina": [
     "Sebastian Lipina",
     "Sebastián Lipina"
    ],
@@ -1074,6 +1089,12 @@
    "unique_faculty": 117
   },
   "2011-2018": {
+   "student_entries": 345,
+   "unique_students": 282,
+   "faculty_entries": 244,
+   "unique_faculty": 127
+  },
+  "2011-2010": {
    "student_entries": 345,
    "unique_students": 282,
    "faculty_entries": 244,

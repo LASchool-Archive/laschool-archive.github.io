@@ -47,6 +47,12 @@
    "faculty": 24,
    "student_countries": 14,
    "note": "Country of each student's institution"
+  },
+  "2010": {
+   "students": 0,
+   "faculty": 0,
+   "student_countries": null,
+   "note": ""
   }
  },
  "countries": [

@@ -3529,9 +3529,9 @@
    "2015.laschool4education.com/student2015post/darko-odic/",
    "2015.laschool4education.com/student2015post/diana-arias-ernst/",
    "2015.laschool4education.com/student2015post/emily-r-fyfe/",
-   "2015.laschool4education.com/student2015post/felipe-beijamini/index.html",
-   "2015.laschool4education.com/student2015post/florencia-mareovich/index.html",
-   "2015.laschool4education.com/student2015post/francisco-abelardo-robles-aguirre/index.html",
+   "2015.laschool4education.com/student2015post/felipe-beijamini/",
+   "2015.laschool4education.com/student2015post/florencia-mareovich/",
+   "2015.laschool4education.com/student2015post/francisco-abelardo-robles-aguirre/",
    "2015.laschool4education.com/student2015post/gabriela-mariel-zunino/index.html",
    "2015.laschool4education.com/student2015post/leonardo-da-silva-barbosa/",
    "2015.laschool4education.com/student2015post/marlieke-van-kesteren/",
@@ -4755,5 +4755,12 @@
    "2018.laschool4education.com/organizers-2/"
   ],
   "notes": "Students: students-2018/ (41; 21 marked 'ALUMNI' = attended an earlier edition). Country derived from affiliation text (most entries end with a country). Faculty: faculty-2/ ('Faculty Members', posted 2018-04-09) (24). The 2018 site's faculty/ and students-2/ pages are 2016 copies and are ignored. Organizers: organizers-2/ lists only institutions (logos), no names."
+ },
+ "2010": {
+  "students": [],
+  "faculty": [],
+  "organizers": [],
+  "sources": [],
+  "notes": "root-2010 present but not parsed (no roster pages identified)."
  }
 }

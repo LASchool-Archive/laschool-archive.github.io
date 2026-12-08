@@ -62,6 +62,12 @@ BLANK_GIF = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABA
 
 # Small CSS fixes for archived pages whose missing scripts left content hidden.
 ARCHIVE_FIXES = {
+    # The 2010 site's stylesheet and logo were only captured later as spam pages.
+    "root-2010": """<style id="archive-fix">
+body { max-width: 52rem; margin: 2rem auto; padding: 0 1.5rem; font: 16px/1.6 Arial, Helvetica, sans-serif; color: #222; }
+img[src^="data:"], img[src*="web.archive.org"] { display: none; }
+a { color: #1f6fa8; }
+</style>""",
     # The 2018 theme (Avada) shows a spinner until its slider script runs; that script was
     # never archived, so show the first slide as a static banner instead.
     "2018": """<style id="archive-fix">
@@ -78,6 +84,13 @@ ARCHIVE_FIXES = {
 }
 </style>""",
 }
+
+SHARED_DRUPAL = [
+    ("/sites/default/files/", "/sites/2012.laschool4education.com/files/"),
+    ("/sites/all/", "/sites/all/"),
+    ("/misc/", "/misc/"),
+    ("/modules/", "/modules/"),
+]
 
 TAG_RE = re.compile(r"<[A-Za-z][^>]*>", re.S)
 SCRIPT_RE = re.compile(r"(<script\b[^>]*>)(.*?)(</script\s*>)", re.I | re.S)
@@ -141,6 +154,19 @@ class Resolver:
         return [k] if k else []
 
     def find(self, n, ctx):
+        host = n.split("/")[0]
+        hit = self._find(n, ctx)
+        if hit or host != DOMAIN:
+            return hit
+        # The main domain and 2012.laschool4education.com were one Drupal install; the main
+        # domain's theme files were never archived, but the 2012 copies are identical.
+        path = n[len(host):]
+        for prefix, repl in SHARED_DRUPAL:
+            if path.startswith(prefix):
+                return self._find("2012." + DOMAIN + repl + path[len(prefix):], ctx)
+        return None
+
+    def _find(self, n, ctx):
         host = n.split("/")[0]
         for key in self.candidates(host, ctx):
             e = self.eds[key]

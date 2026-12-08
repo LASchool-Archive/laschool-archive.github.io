@@ -1,0 +1,362 @@
+{
+ "laschool4education.com/": {
+  "ok": true,
+  "timestamp": "20111214020956",
+  "original": "http://www.laschool4education.com:80/",
+  "mimetype": "text/html",
+  "local": "index.html",
+  "size": 10739
+ },
+ "laschool4education.com/?page=2011+Atacama+School": {
+  "ok": true,
+  "timestamp": "20110609183754",
+  "original": "http://www.laschool4education.com:80/?page=2011+Atacama+School",
+  "mimetype": "text/html",
+  "local": "index__page=2011_Atacama_School_7c534e.html",
+  "size": 7509
+ },
+ "laschool4education.com/?page=articles": {
+  "ok": true,
+  "timestamp": "20110609183759",
+  "original": "http://www.laschool4education.com:80/?page=articles",
+  "mimetype": "text/html",
+  "local": "index__page=articles_54be4f.html",
+  "size": 8827
+ },
+ "laschool4education.com/?page=demonstrations": {
+  "ok": true,
+  "timestamp": "20110609183804",
+  "original": "http://www.laschool4education.com:80/?page=demonstrations",
+  "mimetype": "text/html",
+  "local": "index__page=demonstrations_eaf411.html",
+  "size": 7825
+ },
+ "laschool4education.com/?page=faculty": {
+  "ok": true,
+  "timestamp": "20110609183809",
+  "original": "http://www.laschool4education.com:80/?page=faculty",
+  "mimetype": "text/html",
+  "local": "index__page=faculty_76dcb7.html",
+  "size": 76382
+ },
+ "laschool4education.com/?page=home": {
+  "ok": true,
+  "timestamp": "20110609183814",
+  "original": "http://www.laschool4education.com:80/?page=home",
+  "mimetype": "text/html",
+  "local": "index__page=home_9ba354.html",
+  "size": 8093
+ },
+ "laschool4education.com/?page=schedule": {
+  "ok": true,
+  "timestamp": "20110609183820",
+  "original": "http://www.laschool4education.com:80/?page=schedule",
+  "mimetype": "text/html",
+  "local": "index__page=schedule_e07363.html",
+  "size": 18126
+ },
+ "laschool4education.com/?page=sponsors": {
+  "ok": true,
+  "timestamp": "20110609183835",
+  "original": "http://www.laschool4education.com:80/?page=sponsors",
+  "mimetype": "text/html",
+  "local": "index__page=sponsors_de7244.html",
+  "size": 8655
+ },
+ "laschool4education.com/?page=students": {
+  "ok": true,
+  "timestamp": "20110609183844",
+  "original": "http://www.laschool4education.com:80/?page=students",
+  "mimetype": "text/html",
+  "local": "index__page=students_a6ca01.html",
+  "size": 26161
+ },
+ "laschool4education.com/?q=node/1": {
+  "ok": true,
+  "timestamp": "20111017003804",
+  "original": "http://www.laschool4education.com:80/?q=node/1",
+  "mimetype": "text/html",
+  "local": "index__q=node_1_4ea25d.html",
+  "size": 10251
+ },
+ "laschool4education.com/?q=node/14": {
+  "ok": true,
+  "timestamp": "20111017003809",
+  "original": "http://www.laschool4education.com:80/?q=node/14",
+  "mimetype": "text/html",
+  "local": "index__q=node_14_7c44b2.html",
+  "size": 9018
+ },
+ "laschool4education.com/?q=node/19": {
+  "ok": true,
+  "timestamp": "20111017003838",
+  "original": "http://www.laschool4education.com:80/?q=node/19",
+  "mimetype": "text/html",
+  "local": "index__q=node_19_d917a0.html",
+  "size": 8200
+ },
+ "laschool4education.com/?q=node/22": {
+  "ok": true,
+  "timestamp": "20111015001245",
+  "original": "http://www.laschool4education.com:80/?q=node/22",
+  "mimetype": "text/html",
+  "local": "index__q=node_22_77abfb.html",
+  "size": 9441
+ },
+ "laschool4education.com/?q=panel/scientific": {
+  "ok": true,
+  "timestamp": "20111019121444",
+  "original": "http://www.laschool4education.com:80/?q=panel/scientific",
+  "mimetype": "text/html",
+  "local": "index__q=panel_scientific_00e64b.html",
+  "size": 11462
+ },
+ "laschool4education.com/?q=user/password": {
+  "ok": true,
+  "timestamp": "20111019065945",
+  "original": "http://www.laschool4education.com:80/?q=user/password",
+  "mimetype": "text/html",
+  "local": "index__q=user_password_c12cd1.html",
+  "size": 9844
+ },
+ "laschool4education.com/?q=views/sponsors": {
+  "ok": true,
+  "timestamp": "20111019065733",
+  "original": "http://www.laschool4education.com:80/?q=views/sponsors",
+  "mimetype": "text/html",
+  "local": "index__q=views_sponsors_571636.html",
+  "size": 12407
+ },
+ "laschool4education.com/index.php": {
+  "ok": true,
+  "timestamp": "20110609183932",
+  "original": "http://www.laschool4education.com:80/index.php",
+  "mimetype": "text/html",
+  "local": "index.php.html",
+  "size": 8093
+ },
+ "laschool4education.com/index.php?page=login": {
+  "ok": true,
+  "timestamp": "20110609184115",
+  "original": "http://www.laschool4education.com:80/index.php?page=login",
+  "mimetype": "text/html",
+  "local": "index__page=login_6f3114.html",
+  "size": 8827
+ },
+ "laschool4education.com/robots.txt": {
+  "ok": true,
+  "timestamp": "20111217054240",
+  "original": "http://www.laschool4education.com/robots.txt",
+  "mimetype": "application/octet-stream",
+  "local": "robots.txt",
+  "size": 1470
+ },
+ "laschool4education.com/www/imag/bg-pattern.jpg": {
+  "ok": true,
+  "timestamp": "20110206060905",
+  "original": "http://www.laschool4education.com/www/imag/bg-pattern.jpg",
+  "mimetype": "image/jpg",
+  "local": "www/imag/bg-pattern.jpg",
+  "size": 33516
+ },
+ "laschool4education.com/www/imag/logo.jpg": {
+  "ok": true,
+  "timestamp": "20110206060725",
+  "original": "http://www.laschool4education.com/www/imag/logo.jpg",
+  "mimetype": "image/jpg",
+  "local": "www/imag/logo.jpg",
+  "size": 32763
+ },
+ "laschool4education.com/www/libjs/AC_RunActiveContent.js": {
+  "ok": true,
+  "timestamp": "20110206060613",
+  "original": "http://www.laschool4education.com/www/libjs/AC_RunActiveContent.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/AC_RunActiveContent.js",
+  "size": 8321
+ },
+ "laschool4education.com/www/libjs/Function.js": {
+  "ok": true,
+  "timestamp": "20110206060806",
+  "original": "http://www.laschool4education.com/www/libjs/Function.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/Function.js",
+  "size": 16930
+ },
+ "laschool4education.com/www/libjs/Function_site.js": {
+  "ok": true,
+  "timestamp": "20110206060816",
+  "original": "http://www.laschool4education.com/www/libjs/Function_site.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/Function_site.js",
+  "size": 1345
+ },
+ "laschool4education.com/www/libjs/ie7/webfxlayout.local.js": {
+  "ok": true,
+  "timestamp": "20110206060837",
+  "original": "http://www.laschool4education.com/www/libjs/ie7/webfxlayout.local.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/ie7/webfxlayout.local.js",
+  "size": 3590
+ },
+ "laschool4education.com/www/libjs/load.js": {
+  "ok": true,
+  "timestamp": "20110206060735",
+  "original": "http://www.laschool4education.com/www/libjs/load.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/load.js",
+  "size": 1430
+ },
+ "laschool4education.com/www/libjs/md5.js": {
+  "ok": true,
+  "timestamp": "20110206060811",
+  "original": "http://www.laschool4education.com/www/libjs/md5.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/md5.js",
+  "size": 13309
+ },
+ "laschool4education.com/www/libjs/page.js": {
+  "ok": true,
+  "timestamp": "20110206060716",
+  "original": "http://www.laschool4education.com/www/libjs/page.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/page.js",
+  "size": 3466
+ },
+ "laschool4education.com/www/libjs/prototip.js": {
+  "ok": true,
+  "timestamp": "20110206060753",
+  "original": "http://www.laschool4education.com/www/libjs/prototip.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/prototip.js",
+  "size": 14336
+ },
+ "laschool4education.com/www/libjs/prototype.js": {
+  "ok": true,
+  "timestamp": "20110206060624",
+  "original": "http://www.laschool4education.com/www/libjs/prototype.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/prototype.js",
+  "size": 124136
+ },
+ "laschool4education.com/www/libjs/scriptaculous.js": {
+  "ok": true,
+  "timestamp": "20110206060742",
+  "original": "http://www.laschool4education.com/www/libjs/scriptaculous.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/scriptaculous.js",
+  "size": 2654
+ },
+ "laschool4education.com/www/libjs/track.js": {
+  "ok": true,
+  "timestamp": "20110206060749",
+  "original": "http://www.laschool4education.com/www/libjs/track.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/track.js",
+  "size": 1685
+ },
+ "laschool4education.com/www/libjs/validadores.js": {
+  "ok": true,
+  "timestamp": "20110206060840",
+  "original": "http://www.laschool4education.com/www/libjs/validadores.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/validadores.js",
+  "size": 14856
+ },
+ "laschool4education.com/www/libjs/whizzywig.js": {
+  "ok": true,
+  "timestamp": "20110206060824",
+  "original": "http://www.laschool4education.com/www/libjs/whizzywig.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/whizzywig.js",
+  "size": 25949
+ },
+ "laschool4education.com/www/libjs/wz_dragdrop.js": {
+  "ok": true,
+  "timestamp": "20110206060618",
+  "original": "http://www.laschool4education.com/www/libjs/wz_dragdrop.js",
+  "mimetype": "application/javascript",
+  "local": "www/libjs/wz_dragdrop.js",
+  "size": 37922
+ },
+ "laschool4education.com/www/Scripts/AC_RunActiveContent.js": {
+  "ok": true,
+  "timestamp": "20110206060719",
+  "original": "http://www.laschool4education.com/www/Scripts/AC_RunActiveContent.js",
+  "mimetype": "application/javascript",
+  "local": "www/Scripts/AC_RunActiveContent.js",
+  "size": 8321
+ },
+ "laschool4education.com/www/style/frame_style.css": {
+  "ok": true,
+  "timestamp": "20110206060820",
+  "original": "http://www.laschool4education.com/www/style/frame_style.css",
+  "mimetype": "text/css",
+  "local": "www/style/frame_style.css",
+  "size": 5988
+ },
+ "laschool4education.com/www/style/frame_style_schedule.css": {
+  "ok": true,
+  "timestamp": "20110206060901",
+  "original": "http://www.laschool4education.com/www/style/frame_style_schedule.css",
+  "mimetype": "text/css",
+  "local": "www/style/frame_style_schedule.css",
+  "size": 4413
+ },
+ "laschool4education.com/www/style/initial.css": {
+  "ok": true,
+  "timestamp": "20110206060745",
+  "original": "http://www.laschool4education.com/www/style/initial.css",
+  "mimetype": "text/css",
+  "local": "www/style/initial.css",
+  "size": 1020
+ },
+ "laschool4education.com/www/style/prototip_stilos/classic_toolbar.gif": {
+  "ok": true,
+  "timestamp": "20110206060846",
+  "original": "http://www.laschool4education.com/www/style/prototip_stilos/classic_toolbar.gif",
+  "mimetype": "image/gif",
+  "local": "www/style/prototip_stilos/classic_toolbar.gif",
+  "size": 2850
+ },
+ "laschool4education.com/www/style/prototip_stilos/close.gif": {
+  "ok": true,
+  "timestamp": "20110206060849",
+  "original": "http://www.laschool4education.com/www/style/prototip_stilos/close.gif",
+  "mimetype": "image/gif",
+  "local": "www/style/prototip_stilos/close.gif",
+  "size": 367
+ },
+ "laschool4education.com/www/style/prototip_stilos/close_hover.gif": {
+  "ok": true,
+  "timestamp": "20110206060854",
+  "original": "http://www.laschool4education.com/www/style/prototip_stilos/close_hover.gif",
+  "mimetype": "image/gif",
+  "local": "www/style/prototip_stilos/close_hover.gif",
+  "size": 366
+ },
+ "laschool4education.com/www/style/prototip_stilos/close_hover_red.gif": {
+  "ok": true,
+  "timestamp": "20110206060858",
+  "original": "http://www.laschool4education.com/www/style/prototip_stilos/close_hover_red.gif",
+  "mimetype": "image/gif",
+  "local": "www/style/prototip_stilos/close_hover_red.gif",
+  "size": 371
+ },
+ "laschool4education.com/www/style/prototip_stilos/prototip.css": {
+  "ok": true,
+  "timestamp": "20110206060802",
+  "original": "http://www.laschool4education.com/www/style/prototip_stilos/prototip.css",
+  "mimetype": "text/css",
+  "local": "www/style/prototip_stilos/prototip.css",
+  "size": 2813
+ },
+ "laschool4education.com/www/style/style-form.css": {
+  "ok": true,
+  "timestamp": "20110206060758",
+  "original": "http://www.laschool4education.com/www/style/style-form.css",
+  "mimetype": "text/css",
+  "local": "www/style/style-form.css",
+  "size": 5949
+ }
+}

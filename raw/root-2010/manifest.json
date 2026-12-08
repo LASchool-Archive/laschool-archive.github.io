@@ -1,0 +1,58 @@
+{
+ "laschool4education.com/": {
+  "ok": true,
+  "timestamp": "20090913071813",
+  "original": "http://www.laschool4education.com:80/",
+  "mimetype": "text/html",
+  "local": "index.html",
+  "size": 8328
+ },
+ "laschool4education.com/demonstrations/": {
+  "ok": true,
+  "timestamp": "20100122231135",
+  "original": "http://www.laschool4education.com:80/demonstrations/",
+  "mimetype": "text/html",
+  "local": "demonstrations/index.html",
+  "size": 4044
+ },
+ "laschool4education.com/forum/forum/1/": {
+  "ok": true,
+  "timestamp": "20090914082320",
+  "original": "http://www.laschool4education.com:80/forum/forum/1/",
+  "mimetype": "text/html",
+  "local": "forum/forum/1/index.html",
+  "size": 3609
+ },
+ "laschool4education.com/professors/": {
+  "ok": true,
+  "timestamp": "20100206074011",
+  "original": "http://www.laschool4education.com:80/professors/",
+  "mimetype": "text/html",
+  "local": "professors/index.html",
+  "size": 80306
+ },
+ "laschool4education.com/schedule/": {
+  "ok": true,
+  "timestamp": "20100330164109",
+  "original": "http://www.laschool4education.com:80/schedule/",
+  "mimetype": "text/html",
+  "local": "schedule/index.html",
+  "size": 77230
+ },
+ "laschool4education.com/sponsors/": {
+  "ok": true,
+  "timestamp": "20100122231231",
+  "original": "http://www.laschool4education.com:80/sponsors/",
+  "mimetype": "text/html",
+  "local": "sponsors/index.html",
+  "size": 4819
+ },
+ "laschool4education.com/students/": {
+  "ok": true,
+  "timestamp": "20100115063415",
+  "original": "http://www.laschool4education.com:80/students/",
+  "mimetype": "text/html",
+  "local": "students/index.html",
+  "size": 14610
+ }
+}

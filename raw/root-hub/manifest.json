@@ -1,0 +1,74 @@
+{
+ "laschool4education.com/": {
+  "ok": true,
+  "timestamp": "20160508153640",
+  "original": "http://www.laschool4education.com:80/",
+  "mimetype": "text/html",
+  "local": "index.html",
+  "size": 15522
+ },
+ "laschool4education.com/?q=node/1": {
+  "ok": true,
+  "timestamp": "20120107105712",
+  "original": "http://www.laschool4education.com:80/?q=node/1",
+  "mimetype": "text/html",
+  "local": "index__q=node_1_4ea25d.html",
+  "size": 10739
+ },
+ "laschool4education.com/?q=node/14": {
+  "ok": true,
+  "timestamp": "20120107105717",
+  "original": "http://www.laschool4education.com:80/?q=node/14",
+  "mimetype": "text/html",
+  "local": "index__q=node_14_7c44b2.html",
+  "size": 8626
+ },
+ "laschool4education.com/?q=node/19": {
+  "ok": true,
+  "timestamp": "20120107121947",
+  "original": "http://www.laschool4education.com:80/?q=node/19",
+  "mimetype": "text/html",
+  "local": "index__q=node_19_d917a0.html",
+  "size": 8729
+ },
+ "laschool4education.com/?q=node/36": {
+  "ok": true,
+  "timestamp": "20160504065646",
+  "original": "http://www.laschool4education.com/?q=node/36",
+  "mimetype": "text/html",
+  "local": "index__q=node_36_ca97d3.html",
+  "size": 15522
+ },
+ "laschool4education.com/?q=panel/scientific": {
+  "ok": true,
+  "timestamp": "20120107105749",
+  "original": "http://www.laschool4education.com:80/?q=panel/scientific",
+  "mimetype": "text/html",
+  "local": "index__q=panel_scientific_00e64b.html",
+  "size": 11991
+ },
+ "laschool4education.com/?q=user/password": {
+  "ok": true,
+  "timestamp": "20120107125432",
+  "original": "http://www.laschool4education.com:80/?q=user/password",
+  "mimetype": "text/html",
+  "local": "index__q=user_password_c12cd1.html",
+  "size": 10373
+ },
+ "laschool4education.com/?q=views/sponsors": {
+  "ok": true,
+  "timestamp": "20120107125438",
+  "original": "http://www.laschool4education.com:80/?q=views/sponsors",
+  "mimetype": "text/html",
+  "local": "index__q=views_sponsors_571636.html",
+  "size": 12936
+ },
+ "laschool4education.com/robots.txt": {
+  "ok": true,
+  "timestamp": "20190116213547",
+  "original": "http://www.laschool4education.com/robots.txt",
+  "mimetype": "application/octet-stream",
+  "local": "robots.txt",
+  "size": 124
+ }
+}
