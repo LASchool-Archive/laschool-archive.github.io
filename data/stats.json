@@ -1,0 +1,1256 @@
+{
+ "editions": {
+  "2011": {
+   "students": 44,
+   "students_returning_alumni_flagged": 0,
+   "faculty": 34,
+   "organizers": 0,
+   "students_with_country": 44,
+   "student_country_basis": {
+    "nationality": 44
+   },
+   "student_countries_count": 20,
+   "student_countries": [
+    "Argentina",
+    "Australia",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Finland",
+    "France",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Mexico",
+    "Philippines",
+    "Poland",
+    "Romania",
+    "South Korea",
+    "United States",
+    "Uruguay"
+   ],
+   "student_countries_strict_count": 20,
+   "student_countries_strict": [
+    "Argentina",
+    "Australia",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Finland",
+    "France",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Mexico",
+    "Philippines",
+    "Poland",
+    "Romania",
+    "South Korea",
+    "United States",
+    "Uruguay"
+   ],
+   "faculty_with_country": 31,
+   "faculty_countries_known": [
+    "Argentina",
+    "Canada",
+    "Chile",
+    "France",
+    "Italy",
+    "Spain",
+    "United States"
+   ]
+  },
+  "2012": {
+   "students": 49,
+   "students_returning_alumni_flagged": 0,
+   "faculty": 32,
+   "organizers": 0,
+   "students_with_country": 0,
+   "student_country_basis": {},
+   "student_countries_count": 0,
+   "student_countries": [],
+   "student_countries_strict_count": 0,
+   "student_countries_strict": [],
+   "faculty_with_country": 31,
+   "faculty_countries_known": [
+    "Argentina",
+    "Brazil",
+    "Chile",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Italy",
+    "Spain",
+    "United Kingdom",
+    "United States"
+   ]
+  },
+  "2013": {
+   "students": 51,
+   "students_returning_alumni_flagged": 0,
+   "faculty": 42,
+   "organizers": 0,
+   "students_with_country": 49,
+   "student_country_basis": {
+    "affiliation": 41,
+    "affiliation_institution": 8
+   },
+   "student_countries_count": 16,
+   "student_countries": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Ecuador",
+    "France",
+    "Germany",
+    "Hungary",
+    "Israel",
+    "Italy",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "South Africa",
+    "United Kingdom",
+    "United States",
+    "Uruguay"
+   ],
+   "student_countries_strict_count": 16,
+   "student_countries_strict": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Ecuador",
+    "France",
+    "Germany",
+    "Hungary",
+    "Israel",
+    "Italy",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "South Africa",
+    "United Kingdom",
+    "United States",
+    "Uruguay"
+   ],
+   "faculty_with_country": 41,
+   "faculty_countries_known": [
+    "Argentina",
+    "Brazil",
+    "Chile",
+    "France",
+    "Germany",
+    "Israel",
+    "Italy",
+    "Portugal",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom",
+    "United States",
+    "Uruguay"
+   ]
+  },
+  "2014": {
+   "students": 59,
+   "students_returning_alumni_flagged": 9,
+   "faculty": 40,
+   "organizers": 18,
+   "students_with_country": 59,
+   "student_country_basis": {
+    "country_field": 56,
+    "affiliation": 3
+   },
+   "student_countries_count": 19,
+   "student_countries": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "China",
+    "Cuba",
+    "France",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Peru",
+    "Portugal",
+    "South Africa",
+    "Spain",
+    "Switzerland",
+    "United States",
+    "Uruguay"
+   ],
+   "student_countries_strict_count": 19,
+   "student_countries_strict": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "China",
+    "Cuba",
+    "France",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Peru",
+    "Portugal",
+    "South Africa",
+    "Spain",
+    "Switzerland",
+    "United States",
+    "Uruguay"
+   ],
+   "faculty_with_country": 34,
+   "faculty_countries_known": [
+    "Argentina",
+    "Brazil",
+    "Chile",
+    "France",
+    "Israel",
+    "Italy",
+    "Spain",
+    "United States",
+    "Uruguay"
+   ]
+  },
+  "2015": {
+   "students": 51,
+   "students_returning_alumni_flagged": 0,
+   "faculty": 41,
+   "organizers": 16,
+   "students_with_country": 51,
+   "student_country_basis": {
+    "profile_country": 51
+   },
+   "student_countries_count": 21,
+   "student_countries": [
+    "Argentina",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Costa Rica",
+    "Cuba",
+    "Ecuador",
+    "France",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Peru",
+    "Serbia",
+    "Slovenia",
+    "Spain",
+    "United Kingdom",
+    "United States",
+    "Uruguay"
+   ],
+   "student_countries_strict_count": 21,
+   "student_countries_strict": [
+    "Argentina",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Costa Rica",
+    "Cuba",
+    "Ecuador",
+    "France",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Peru",
+    "Serbia",
+    "Slovenia",
+    "Spain",
+    "United Kingdom",
+    "United States",
+    "Uruguay"
+   ],
+   "faculty_with_country": 37,
+   "faculty_countries_known": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "Finland",
+    "France",
+    "Germany",
+    "Hungary",
+    "Israel",
+    "Italy",
+    "United States"
+   ]
+  },
+  "2016": {
+   "students": 50,
+   "students_returning_alumni_flagged": 0,
+   "faculty": 31,
+   "organizers": 21,
+   "students_with_country": 48,
+   "student_country_basis": {
+    "affiliation_institution": 20,
+    "affiliation": 28
+   },
+   "student_countries_count": 16,
+   "student_countries": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Cuba",
+    "Ecuador",
+    "France",
+    "Germany",
+    "Hungary",
+    "India",
+    "Israel",
+    "Italy",
+    "Portugal",
+    "Spain",
+    "United Kingdom",
+    "United States",
+    "Uruguay"
+   ],
+   "student_countries_strict_count": 13,
+   "student_countries_strict": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Cuba",
+    "Ecuador",
+    "France",
+    "Germany",
+    "India",
+    "Israel",
+    "Italy",
+    "United Kingdom",
+    "United States",
+    "Uruguay"
+   ],
+   "faculty_with_country": 31,
+   "faculty_countries_known": [
+    "Argentina",
+    "Brazil",
+    "France",
+    "Israel",
+    "Italy",
+    "United States",
+    "Uruguay"
+   ]
+  },
+  "2018": {
+   "students": 41,
+   "students_returning_alumni_flagged": 21,
+   "faculty": 24,
+   "organizers": 0,
+   "students_with_country": 41,
+   "student_country_basis": {
+    "affiliation": 41
+   },
+   "student_countries_count": 14,
+   "student_countries": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "Cuba",
+    "France",
+    "Germany",
+    "Hungary",
+    "Mexico",
+    "Netherlands",
+    "Peru",
+    "Spain",
+    "United States",
+    "Uruguay"
+   ],
+   "student_countries_strict_count": 14,
+   "student_countries_strict": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "Cuba",
+    "France",
+    "Germany",
+    "Hungary",
+    "Mexico",
+    "Netherlands",
+    "Peru",
+    "Spain",
+    "United States",
+    "Uruguay"
+   ],
+   "faculty_with_country": 19,
+   "faculty_countries_known": [
+    "Argentina",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "France",
+    "Switzerland",
+    "United States"
+   ]
+  }
+ },
+ "overall": {
+  "editions_parsed": [
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2018"
+  ],
+  "student_entries": 345,
+  "unique_students": 282,
+  "students_attending_multiple_editions": [
+   {
+    "name": "Nancy Estévez Pérez",
+    "editions": [
+     "2011",
+     "2012",
+     "2015",
+     "2016",
+     "2018"
+    ]
+   },
+   {
+    "name": "Cecilia Ines Calero",
+    "editions": [
+     "2012",
+     "2013",
+     "2014",
+     "2015"
+    ]
+   },
+   {
+    "name": "Pedro Pinheiro Chagas",
+    "editions": [
+     "2012",
+     "2014",
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Alejandro Vásquez Echeverría",
+    "editions": [
+     "2011",
+     "2013",
+     "2014"
+    ]
+   },
+   {
+    "name": "Azzurra Ruggeri",
+    "editions": [
+     "2015",
+     "2016",
+     "2018"
+    ]
+   },
+   {
+    "name": "Camilo Gouet",
+    "editions": [
+     "2014",
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Dora Kampis",
+    "editions": [
+     "2014",
+     "2015",
+     "2016"
+    ]
+   },
+   {
+    "name": "Guilherme Brockington",
+    "editions": [
+     "2011",
+     "2012",
+     "2016"
+    ]
+   },
+   {
+    "name": "Hanna Marno",
+    "editions": [
+     "2011",
+     "2016",
+     "2018"
+    ]
+   },
+   {
+    "name": "Max Freeman",
+    "editions": [
+     "2015",
+     "2016",
+     "2018"
+    ]
+   },
+   {
+    "name": "Mikolaj Hernik",
+    "editions": [
+     "2011",
+     "2012",
+     "2016"
+    ]
+   },
+   {
+    "name": "Natália Bezerra Mota",
+    "editions": [
+     "2014",
+     "2015",
+     "2016"
+    ]
+   },
+   {
+    "name": "Severin Lions",
+    "editions": [
+     "2012",
+     "2013",
+     "2014"
+    ]
+   },
+   {
+    "name": "Alejandra Carboni",
+    "editions": [
+     "2013",
+     "2014"
+    ]
+   },
+   {
+    "name": "Ana Fló",
+    "editions": [
+     "2014",
+     "2018"
+    ]
+   },
+   {
+    "name": "Andrea Goldin",
+    "editions": [
+     "2011",
+     "2014"
+    ]
+   },
+   {
+    "name": "Andreas Obersteiner",
+    "editions": [
+     "2013",
+     "2015"
+    ]
+   },
+   {
+    "name": "Angel Javier Tabullo",
+    "editions": [
+     "2011",
+     "2018"
+    ]
+   },
+   {
+    "name": "Anna Waismeyer",
+    "editions": [
+     "2013",
+     "2016"
+    ]
+   },
+   {
+    "name": "Ariel Starr",
+    "editions": [
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Audrey Kittredge",
+    "editions": [
+     "2011",
+     "2014"
+    ]
+   },
+   {
+    "name": "Aurelie Coubart",
+    "editions": [
+     "2015",
+     "2016"
+    ]
+   },
+   {
+    "name": "Camila Zugarramurdi",
+    "editions": [
+     "2013",
+     "2015"
+    ]
+   },
+   {
+    "name": "Chrissie Ferreira de Carvalho",
+    "editions": [
+     "2014",
+     "2018"
+    ]
+   },
+   {
+    "name": "Diego Fernandez Slezak",
+    "editions": [
+     "2011",
+     "2016"
+    ]
+   },
+   {
+    "name": "Fabricio Pamplona",
+    "editions": [
+     "2011",
+     "2012"
+    ]
+   },
+   {
+    "name": "Felipe Beijamini",
+    "editions": [
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Ido Davidesco",
+    "editions": [
+     "2016",
+     "2018"
+    ]
+   },
+   {
+    "name": "Julia Anne Leonard",
+    "editions": [
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Karolina Janacsek",
+    "editions": [
+     "2013",
+     "2014"
+    ]
+   },
+   {
+    "name": "Laura Edwards",
+    "editions": [
+     "2013",
+     "2018"
+    ]
+   },
+   {
+    "name": "María de los Ángeles Fernández Flecha",
+    "editions": [
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Maria Julia Hermida",
+    "editions": [
+     "2012",
+     "2018"
+    ]
+   },
+   {
+    "name": "Marina Puglisi",
+    "editions": [
+     "2012",
+     "2013"
+    ]
+   },
+   {
+    "name": "Marlieke van Kesteren",
+    "editions": [
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Matias Lopez-Rosenfeld",
+    "editions": [
+     "2014",
+     "2015"
+    ]
+   },
+   {
+    "name": "Moira Dillon",
+    "editions": [
+     "2014",
+     "2016"
+    ]
+   },
+   {
+    "name": "Muluh",
+    "editions": [
+     "2013",
+     "2014"
+    ]
+   },
+   {
+    "name": "Patricia Bado",
+    "editions": [
+     "2014",
+     "2018"
+    ]
+   },
+   {
+    "name": "Ricardo Moura",
+    "editions": [
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Seiji Isotani",
+    "editions": [
+     "2014",
+     "2016"
+    ]
+   },
+   {
+    "name": "Silvia Elena Benavides Varela",
+    "editions": [
+     "2011",
+     "2013"
+    ]
+   },
+   {
+    "name": "Sofia Mc Cabe",
+    "editions": [
+     "2011",
+     "2012"
+    ]
+   },
+   {
+    "name": "Valter da Rocha Fernandes",
+    "editions": [
+     "2013",
+     "2015"
+    ]
+   },
+   {
+    "name": "Yuniel Romero Quintana",
+    "editions": [
+     "2015",
+     "2018"
+    ]
+   },
+   {
+    "name": "Zachary Hawes",
+    "editions": [
+     "2016",
+     "2018"
+    ]
+   }
+  ],
+  "faculty_entries": 244,
+  "unique_faculty": 127,
+  "unique_people_students_faculty_organizers": 409,
+  "people_both_student_and_faculty": [
+   "Cecilia Ines Calero",
+   "Derek Lomas",
+   "Juan Valle Lisboa",
+   "Pierre Pica"
+  ],
+  "unique_student_countries": 34,
+  "student_countries": [
+   "Argentina",
+   "Australia",
+   "Brazil",
+   "Bulgaria",
+   "Canada",
+   "Chile",
+   "China",
+   "Costa Rica",
+   "Cuba",
+   "Dominican Republic",
+   "Ecuador",
+   "Finland",
+   "France",
+   "Germany",
+   "Hungary",
+   "India",
+   "Israel",
+   "Italy",
+   "Mexico",
+   "Netherlands",
+   "Peru",
+   "Philippines",
+   "Poland",
+   "Portugal",
+   "Romania",
+   "Serbia",
+   "Slovenia",
+   "South Africa",
+   "South Korea",
+   "Spain",
+   "Switzerland",
+   "United Kingdom",
+   "United States",
+   "Uruguay"
+  ],
+  "unique_student_countries_strict": 34,
+  "student_countries_strict": [
+   "Argentina",
+   "Australia",
+   "Brazil",
+   "Bulgaria",
+   "Canada",
+   "Chile",
+   "China",
+   "Costa Rica",
+   "Cuba",
+   "Dominican Republic",
+   "Ecuador",
+   "Finland",
+   "France",
+   "Germany",
+   "Hungary",
+   "India",
+   "Israel",
+   "Italy",
+   "Mexico",
+   "Netherlands",
+   "Peru",
+   "Philippines",
+   "Poland",
+   "Portugal",
+   "Romania",
+   "Serbia",
+   "Slovenia",
+   "South Africa",
+   "South Korea",
+   "Spain",
+   "Switzerland",
+   "United Kingdom",
+   "United States",
+   "Uruguay"
+  ],
+  "name_merges": {
+   "María de los Ángeles Fernández Flecha": [
+    "María Fernández Flecha",
+    "María de los Ángeles Fernández Flecha"
+   ],
+   "Silvia Elena Benavides Varela": [
+    "Silvia Benavides-Varela",
+    "Silvia Elena Benavides Varela"
+   ],
+   "Alejandro Vásquez Echeverría": [
+    "Alejandro Vasquez",
+    "Alejandro Vásquez",
+    "Alejandro Vásquez Echeverría"
+   ],
+   "Angel Javier Tabullo": [
+    "Angel Javier Tabullo",
+    "Angel Tabullo"
+   ],
+   "Cecilia Ines Calero": [
+    "Cecilia Calero",
+    "Cecilia I. Calero",
+    "Cecilia Ines Calero",
+    "Cecilia Inés Calero"
+   ],
+   "Ghislaine Dehaene-Lambertz": [
+    "Ghislaine Dehaene",
+    "Ghislaine Dehaene-Lambertz",
+    "Ghislane Dehaene Lambertz"
+   ],
+   "Juan Valle Lisboa": [
+    "Juan Valle Lisboa",
+    "Juan Valle-Lisboa"
+   ],
+   "Julia Anne Leonard": [
+    "Julia Anne Leonard",
+    "Julia Leonard"
+   ],
+   "Kathryn Hirsh-Pasek": [
+    "Kathryn Hirsh-Pasek",
+    "Kathy Hirsh Pasek",
+    "Kathy Hirsh-Pasek"
+   ],
+   "Matias Lopez-Rosenfeld": [
+    "Matias Lopez-Rosenfeld",
+    "Matías Lopez-Rosenfeld"
+   ],
+   "Nancy Estévez Pérez": [
+    "Nancy Estévez",
+    "Nancy Estévez Pérez"
+   ],
+   "Natália Bezerra Mota": [
+    "Natalia Mota",
+    "Natália Bezerra Mota",
+    "Natália Mota"
+   ],
+   "Pedro Pinheiro Chagas": [
+    "Pedro Pinheiro Chagas",
+    "Pedro Pinheiro-Chagas"
+   ],
+   "Roberta Michnick Golinkoff": [
+    "Roberta Golinkoff",
+    "Roberta Michnick Golinkoff"
+   ],
+   "Ana Fló": [
+    "Ana Flo",
+    "Ana Fló"
+   ],
+   "Andrea Goldin": [
+    "Andrea Goldin",
+    "Andrea P. Goldin"
+   ],
+   "Andreas Obersteiner": [
+    "Andreas",
+    "Andreas Obersteiner"
+   ],
+   "Diego A. Golombek": [
+    "Diego A. Golombek",
+    "Diego Golombek"
+   ],
+   "Elisabeth Spelke": [
+    "Elisabeth Spelke",
+    "Elizabeth Spelke"
+   ],
+   "Fabricio Pamplona": [
+    "Fabricio Pamplona",
+    "Fabrício Pamplona"
+   ],
+   "Frank C. Keil": [
+    "Frank C. Keil",
+    "Frank Keil"
+   ],
+   "Hanna Marno": [
+    "Hanna Marno",
+    "Hannakatalin Marno"
+   ],
+   "Janet F. Werker": [
+    "Janet F. Werker",
+    "Janet Werker"
+   ],
+   "John Bruer": [
+    "John Bruer",
+    "John T. Bruer"
+   ],
+   "Judy Deloache": [
+    "Judy Deloache",
+    "Judy S. DeLoache"
+   ],
+   "Ken Koedinger": [
+    "Ken Koedinger",
+    "Kenneth R. Koedinger"
+   ],
+   "Mark A. McDaniel": [
+    "Mark A. McDaniel",
+    "Mark McDaniel"
+   ],
+   "Mitch Nathan": [
+    "Mitch Nathan",
+    "Mitchel Nathan",
+    "Mitchell J. Nathan",
+    "Mitchell Nathan"
+   ],
+   "Nora Newcombe": [
+    "Nora Newcombe",
+    "Nora S. Newcombe"
+   ],
+   "Sebastián Lipina": [
+    "Sebastian Lipina",
+    "Sebastián Lipina"
+   ],
+   "Susan Fitzpatrick": [
+    "Susan Fitzpatrick",
+    "Susan M. Fitzpatrick"
+   ]
+  },
+  "method": "Names matched across editions by accent/case-insensitive comparison: same first name (with a small nickname map, e.g. Kathy=Kathryn, Mitch=Mitchell, Hanna=Hannakatalin) and one surname-token set contained in the other. 'strict' country sets exclude countries inferred only from the curated institution table (country_basis='affiliation_institution').",
+  "student_countries_nationality_basis": [
+   "Argentina",
+   "Australia",
+   "Brazil",
+   "Bulgaria",
+   "Canada",
+   "Chile",
+   "Costa Rica",
+   "Cuba",
+   "Dominican Republic",
+   "Ecuador",
+   "Finland",
+   "France",
+   "Germany",
+   "Hungary",
+   "Italy",
+   "Mexico",
+   "Netherlands",
+   "Peru",
+   "Philippines",
+   "Poland",
+   "Romania",
+   "Serbia",
+   "Slovenia",
+   "South Korea",
+   "Spain",
+   "United Kingdom",
+   "United States",
+   "Uruguay"
+  ],
+  "student_countries_institution_basis": [
+   "Argentina",
+   "Brazil",
+   "Canada",
+   "Chile",
+   "China",
+   "Cuba",
+   "Ecuador",
+   "France",
+   "Germany",
+   "Hungary",
+   "India",
+   "Israel",
+   "Italy",
+   "Mexico",
+   "Netherlands",
+   "Peru",
+   "Poland",
+   "Portugal",
+   "South Africa",
+   "Spain",
+   "Switzerland",
+   "United Kingdom",
+   "United States",
+   "Uruguay"
+  ]
+ },
+ "cumulative": {
+  "2011-2011": {
+   "student_entries": 44,
+   "unique_students": 44,
+   "faculty_entries": 34,
+   "unique_faculty": 34
+  },
+  "2011-2012": {
+   "student_entries": 93,
+   "unique_students": 88,
+   "faculty_entries": 66,
+   "unique_faculty": 53
+  },
+  "2011-2013": {
+   "student_entries": 144,
+   "unique_students": 134,
+   "faculty_entries": 108,
+   "unique_faculty": 76
+  },
+  "2011-2014": {
+   "student_entries": 203,
+   "unique_students": 184,
+   "faculty_entries": 148,
+   "unique_faculty": 94
+  },
+  "2011-2015": {
+   "student_entries": 254,
+   "unique_students": 225,
+   "faculty_entries": 189,
+   "unique_faculty": 108
+  },
+  "2011-2016": {
+   "student_entries": 304,
+   "unique_students": 262,
+   "faculty_entries": 220,
+   "unique_faculty": 117
+  },
+  "2011-2018": {
+   "student_entries": 345,
+   "unique_students": 282,
+   "faculty_entries": 244,
+   "unique_faculty": 127
+  }
+ },
+ "cross_check_2015_ancient_participants": {
+  "page": "2015.laschool4education.com/alumni/",
+  "alumni_entries": 175,
+  "ancient_faculty_entries": 92,
+  "alumni_not_matched_in_2011_2014_student_rosters": [
+   {
+    "name": "Izabella Edumobi",
+    "closest": "Izabella"
+   },
+   {
+    "name": "Diego Fernandez Selak",
+    "closest": "Diego Fernandez Slezak"
+   },
+   {
+    "name": "Jean Remy Hochman",
+    "closest": "Jean-Remy Hochmann"
+   },
+   {
+    "name": "Karen Miller",
+    "closest": "Karen Muller"
+   },
+   {
+    "name": "Ana Karla Monsalvo",
+    "closest": "Ana Karla Monzalvo López"
+   },
+   {
+    "name": "Andreas Oberstainer",
+    "closest": "Andrea Taverna"
+   },
+   {
+    "name": "Darlene Olivera",
+    "closest": "Darlene Godoy de Oliveira"
+   },
+   {
+    "name": "Cristovam PicanÁo Diniz",
+    "closest": "Cristovam Wanderley Picanço Diniz"
+   },
+   {
+    "name": "Esau Ticha Muluh",
+    "closest": null
+   }
+  ],
+  "roster_students_2011_2014_not_on_page": [
+   {
+    "name": "Danilka Castro Cañizares",
+    "closest": null
+   },
+   {
+    "name": "Diego Fernandez Slezak",
+    "closest": "Diego Fernandez Selak"
+   },
+   {
+    "name": "Lucy Ferrara",
+    "closest": null
+   },
+   {
+    "name": "Jean-Remy Hochmann",
+    "closest": "Jean Remy Hochman"
+   },
+   {
+    "name": "Annika Hulten",
+    "closest": null
+   },
+   {
+    "name": "Kerry Jordan",
+    "closest": null
+   },
+   {
+    "name": "Ana Karla Monzalvo López",
+    "closest": "Ana Karla Monsalvo"
+   },
+   {
+    "name": "Karen Muller",
+    "closest": "Karen Miller"
+   },
+   {
+    "name": "Angel Tabullo",
+    "closest": null
+   },
+   {
+    "name": "Cristovam Wanderley Picanço Diniz",
+    "closest": "Cristovam PicanÁo Diniz"
+   },
+   {
+    "name": "Daniel Hyde",
+    "closest": "Daniel Opazo"
+   },
+   {
+    "name": "Muluh",
+    "closest": null
+   },
+   {
+    "name": "Karolina Janacsek",
+    "closest": "Carolina Nikaedo"
+   },
+   {
+    "name": "Katarzyna Jednoróg",
+    "closest": null
+   },
+   {
+    "name": "Andreas",
+    "closest": "Andrea Frick"
+   },
+   {
+    "name": "Leyla Mariane Joaquim",
+    "closest": null
+   },
+   {
+    "name": "Izabella",
+    "closest": "Izabella Edumobi"
+   },
+   {
+    "name": "Darlene Godoy de Oliveira",
+    "closest": "Darlene Olivera"
+   },
+   {
+    "name": "John Iversen",
+    "closest": null
+   }
+  ],
+  "ancient_faculty_not_matched_in_2011_2014_faculty": [],
+  "note": "The page is a merged 2011-2014 list without years (some people appear twice under name variants). Its per-person country tooltips are not used: some are inconsistent with the edition rosters."
+ },
+ "site_claims": [
+  {
+   "edition": "2011",
+   "page": "2011.laschool4education.com/?page=students",
+   "quote": "students from fifty-two different countries who attended the LA School in San Pedro de Atacama",
+   "verified_in_local_copy": true
+  },
+  {
+   "edition": "2011",
+   "page": "2011.laschool4education.com/?page=home",
+   "quote": "Thirty five faculty presented their latest research to students",
+   "verified_in_local_copy": true
+  },
+  {
+   "edition": "2014",
+   "page": "2014.laschool4education.com/",
+   "quote": "In previous editions more than 100 researchers have experienced the School",
+   "verified_in_local_copy": true
+  },
+  {
+   "edition": "2014",
+   "page": "2014.laschool4education.com/",
+   "quote": "the LASchool provides full scholarships for 50 students and over 40 researchers",
+   "verified_in_local_copy": true
+  },
+  {
+   "edition": "2015",
+   "page": "2015.laschool4education.com/",
+   "quote": "All these experiences have brought together more than 150 researchers and 200 students",
+   "verified_in_local_copy": true
+  },
+  {
+   "edition": "2015",
+   "page": "2015.laschool4education.com/students-2015/",
+   "quote": "we selected only 52 students from 392 excellent applications from different countries",
+   "verified_in_local_copy": true
+  },
+  {
+   "edition": "2016",
+   "page": "2016.laschool4education.com/?page_id=86",
+   "quote": "All these experiences have brought together more than 150 researchers and 250 students",
+   "verified_in_local_copy": true
+  },
+  {
+   "edition": "2018",
+   "page": "2018.laschool4education.com/",
+   "quote": "All these experiences have brought together more than 240 researchers and 350 students",
+   "verified_in_local_copy": true
+  }
+ ]
+}

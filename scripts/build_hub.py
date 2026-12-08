@@ -4,56 +4,109 @@ import html
 import json
 import os
 import re
+import shutil
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "raw")
 SITE = os.path.join(ROOT, "docs")
+STATS = os.path.join(ROOT, "data", "hub_stats.json")
 
-# year, raw folder, site folder, place, country, dates, lat, lon
+# Facts below are taken from the recovered pages of each edition.
 EDITIONS = [
-    ("2011", "2011", "2011", "San Pedro de Atacama", "Chile", "7–18 March 2011", -22.91, -68.20),
-    ("2012", "2012", "2012", "El Calafate, Patagonia", "Argentina", "5–16 March 2012", -50.34, -72.26),
-    ("2013", "2013", "2013", "Itacaré, Bahia", "Brazil", "4–15 March 2013", -14.28, -38.99),
-    ("2014", "2014", "2014", "Punta del Este", "Uruguay", "10–22 March 2014", -34.96, -54.95),
-    ("2015", "2015", "2015", "San Pedro de Atacama", "Chile", "9–19 March 2015", -22.91, -68.20),
-    ("2016", "2016", "2016", "Estancia near Buenos Aires", "Argentina", "7–18 March 2016", -34.60, -58.90),
-    ("2018", "2018", "2018", "Termas El Corazón", "Chile", "17–22 June 2018", -32.83, -70.62),
+    dict(year="2011", nth="1st", place="San Pedro de Atacama", country="Chile", dates="7–18 March 2011",
+         host="Centro de Investigación Avanzada en Educación, Universidad de Chile",
+         cover="docs/image/school/10110310114628.jpg"),
+    dict(year="2012", nth="2nd", place="El Calafate, Patagonia", country="Argentina", dates="5–16 March 2012",
+         host="Laboratorio de Neurociencia Integrativa, Universidad de Buenos Aires",
+         cover=("2015", "wp-content/uploads/2014/10/argentina3-1024x768.jpg")),
+    dict(year="2013", nth="3rd", place="Itacaré, Bahia", country="Brazil", dates="4–15 March 2013",
+         host="Brain Institute of the Federal University of Rio Grande do Norte and the Brazilian Society "
+              "for Neuroscience and Behavior",
+         cover="sites/2013.laschool4education.com/files/dfslezak/Itacaré2.jpg"),
+    dict(year="2014", nth="4th", place="Punta del Este", country="Uruguay", dates="10–22 March 2014",
+         host="Centro de Investigación Básica en Psicología, Facultad de Ciencias and Núcleo Interdisciplinario "
+              "en Ciencias Cognitivas, Universidad de la República",
+         cover=("2015", "wp-content/uploads/2014/10/uruguay13-1024x684.jpg")),
+    dict(year="2015", nth="5th", place="San Pedro de Atacama", country="Chile", dates="9–19 March 2015",
+         host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
+         cover=None),
+    dict(year="2016", nth="6th", place="An estancia near Buenos Aires", country="Argentina",
+         dates="7–18 March 2016",
+         host="Neuroscience Laboratory, Universidad Torcuato Di Tella",
+         cover=None),
+    dict(year="2018", nth="7th", place="Termas El Corazón", country="Chile", dates="17–22 June 2018",
+         host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
+         cover=None),
 ]
-# Early pages from the main domain that are worth keeping.
-EARLY = [
-    ("2010", "root-2010", "2010", "The first website, announcing a school in San Pedro de Atacama for "
-     "15–26 March 2010. The school took place a year later, in March 2011."),
-    ("2011", "root-2011", "2012-announcement", "The main site in 2011, announcing the second school in "
-     "El Calafate, with a tab for the 2011 Atacama school."),
-    ("2013–19", "root-hub", "hub", "The main laschool4education.com page from the later years, "
-     "which pointed to each year's site."),
-]
+for e in EDITIONS:
+    e.setdefault("raw", e["year"])
+    e.setdefault("out", e["year"])
+
+# The 2015 website's Gallery page has one section per earlier school ("Atacama 2011",
+# "Calafate 2012", ...). Show those photos with the school they belong to.
+GALLERY_2015 = os.path.join(RAW, "2015", "files", "gallery", "index.html")
+
+
+def _borrowed_map():
+    if not os.path.exists(GALLERY_2015):
+        return {}
+    t = open(GALLERY_2015, encoding="utf-8", errors="replace").read()
+    out = {}
+    for part in re.split(r"<h2[^>]*>", t)[1:]:
+        m = re.search(r"(20\d\d)\s*$", re.sub(r"<[^>]+>", "", part.split("</h2>")[0]).strip())
+        if not m:
+            continue
+        for src in re.findall(r'(?:href|src)="([^"]+\.(?:jpe?g|png))"', part, re.I):
+            out[WP_SIZE.sub("", src.split("/")[-1]).lower()] = m.group(1)
+    return out
+
+LOGO_SRC = ("2012", "sites/2012.laschool4education.com/files/sky_logo.png")
 
 IMG = re.compile(r"\.(jpe?g|png|gif|webp)$", re.I)
 SKIP_IMG = re.compile(
     r"(/themes/|/plugins/|wp-includes|/misc/|/modules/|/libjs|/imag/|/images/(bg|icon|btn|bullet)|"
-    r"favicon|sprite|spacer|loader|loading|arrow|icon|button|logo|emoji|/_external/[^/]*(facebook|twitter))",
+    r"sponsor|favicon|sprite|spacer|loader|loading|arrow|icon|button|logo|emoji|"
+    r"/_external/[^/]*(facebook|twitter))",
     re.I,
 )
 WP_SIZE = re.compile(r"-\d{2,4}x\d{2,4}(?=\.\w+$)")
+NEW_TAB = 'target="_blank" rel="noopener"'
+EXT = '<span class="ext" aria-hidden="true"> ↗</span>'
 
 
-def photos_for(raw_key, out):
+def manifest(raw_key):
     mp = os.path.join(RAW, raw_key, "manifest.json")
-    if not os.path.exists(mp):
-        return []
-    man = json.load(open(mp))
-    locs = {r["local"]: r for r in man.values() if r.get("ok")}
+    return json.load(open(mp)) if os.path.exists(mp) else {}
+
+
+def borrowed_owner(local):
+    if "wp-content/uploads" not in local:
+        return None
+    return BORROWED.get(WP_SIZE.sub("", local.split("/")[-1]).lower())
+
+
+BORROWED = {}
+
+
+def photos_for(year):
+    """(site folder, manifest record) for every photo of this school, including borrowed ones."""
+    own = [(year, r) for r in _photos(year) if borrowed_owner(r["local"]) is None]
+    lent = [("2015", r) for r in _photos("2015") if borrowed_owner(r["local"]) == year] if year != "2015" else []
+    return own + lent
+
+
+def _photos(raw_key):
     picks = {}
-    for loc, r in locs.items():
-        if not IMG.search(loc) or SKIP_IMG.search(loc) or r.get("size", 0) < 12000:
+    for r in manifest(raw_key).values():
+        loc = r.get("local", "")
+        if not r.get("ok") or not IMG.search(loc) or SKIP_IMG.search(loc) or r.get("size", 0) < 12000:
             continue
         # Prefer the full-size WordPress upload over its resized variants.
         key = WP_SIZE.sub("", loc).lower()
-        if key not in picks or (not WP_SIZE.search(loc)) or r["size"] > picks[key]["size"]:
-            if key in picks and not WP_SIZE.search(picks[key]["local"]) and WP_SIZE.search(loc):
-                continue
+        cur = picks.get(key)
+        if cur is None or (WP_SIZE.search(cur["local"]) and not WP_SIZE.search(loc)) or (
+                bool(WP_SIZE.search(cur["local"])) == bool(WP_SIZE.search(loc)) and r["size"] > cur["size"]):
             picks[key] = r
     return sorted(picks.values(), key=lambda r: r["local"])
 
@@ -62,55 +115,8 @@ def href(*parts):
     return urllib.parse.quote("/".join(parts), safe="/=_.-~")
 
 
-LABEL_LEFT = {"2016"}  # keeps the 2014 and 2016 labels apart
-
-
-def constellation(points):
-    """SVG of the school locations, projected from lat/lon and joined in year order."""
-    lon0, lon1, lat0, lat1 = -78.0, -34.0, -54.0, -10.0
-    W, H = 440.0, 440.0 * (lat1 - lat0) / (lon1 - lon0) * 1.12
-
-    def xy(lat, lon):
-        return (lon - lon0) / (lon1 - lon0) * W, (lat1 - lat) / (lat1 - lat0) * H
-
-    pts = [(y, *xy(la, lo)) for y, la, lo in points]
-    d = f"M{pts[0][1]:.1f},{pts[0][2]:.1f}"
-    for (_, x0, y0), (_, x1, y1) in zip(pts, pts[1:]):
-        mx, my = (x0 + x1) / 2, (y0 + y1) / 2
-        # Bow each segment sideways, like a dendrite rather than a ruler line.
-        nx, ny = -(y1 - y0), (x1 - x0)
-        n = max((nx * nx + ny * ny) ** 0.5, 1)
-        bow = 0.18 * ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5
-        d += f" Q{mx + nx / n * bow:.1f},{my + ny / n * bow:.1f} {x1:.1f},{y1:.1f}"
-    nodes = []
-    seen = {}
-    for i, (year, x, y) in enumerate(pts):
-        k = (round(x / 14), round(y / 14))
-        off = seen.get(k, 0)
-        seen[k] = off + 1
-        left = x >= W * 0.62 or year in LABEL_LEFT
-        lx, anchor = (x - 12, "end") if left else (x + 12, "start")
-        nodes.append(
-            f'<a href="#y{year}" class="node" style="--i:{i}">'
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" class="halo"/>'
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.2" class="dot"/>'
-            f'<text x="{lx:.1f}" y="{y + 4 + off * 15:.1f}" text-anchor="{anchor}">{year}</text></a>'
-        )
-    grid = "".join(
-        f'<line x1="0" x2="{W:.0f}" y1="{xy(-lat, lon0)[1]:.1f}" y2="{xy(-lat, lon0)[1]:.1f}"/>'
-        f'<text x="{W:.0f}" y="{xy(-lat, lon0)[1] - 4:.1f}" text-anchor="end">{lat}°S</text>'
-        for lat in (20, 30, 40, 50)
-    )
-    return (
-        f'<svg class="constellation" viewBox="-20 -10 {W + 40:.0f} {H + 20:.0f}" role="img" '
-        f'aria-label="Map of the LASchool locations from 2011 to 2018, joined in order">'
-        f'<g class="graticule" aria-hidden="true">{grid}</g>'
-        f'<path class="route" d="{d}" pathLength="1"/>{"".join(nodes)}</svg>'
-    )
-
-
-def fmt_coord(lat, lon):
-    return f"{abs(lat):.2f}°{'S' if lat < 0 else 'N'} {abs(lon):.2f}°{'W' if lon < 0 else 'E'}"
+def esc(s):
+    return html.escape(s, quote=True)
 
 
 HEAD = """<!doctype html>
@@ -120,117 +126,277 @@ HEAD = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="Recovered websites of the Latin American School for Education, Cognitive and Neural Sciences, 2011–2018.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{css}">
+<link rel="icon" href="{root}assets/logo.png">
+<link rel="stylesheet" href="{root}assets/hub.css">
 </head>
 <body>
 """
 
 
-def build_index(stats):
-    pts = [(y, la, lo) for y, _, _, _, _, _, la, lo in EDITIONS]
-    rows = []
-    for (year, raw_key, out, place, country, dates, lat, lon) in EDITIONS:
-        n_pages, n_photos = stats[raw_key]
-        photo_link = (f'<a class="photos" href="photos/{year}.html">{n_photos} photos</a>'
-                      if n_photos else '<span class="photos none">No photos survived</span>')
-        if os.path.exists(os.path.join(SITE, out, "index.html")):
-            links = (f'\n      <a class="open" href="{href(out, "index.html")}">Open the {year} site</a>'
-                     f'\n      {photo_link}\n      <span class="count">{n_pages} pages recovered</span>')
-        else:
-            links = '\n      <span class="count">Still being recovered</span>'
-        rows.append(f"""
-  <li class="edition" id="y{year}">
-    <a class="year" href="{href(out, 'index.html') if links.count('href') else '#y' + year}">{year}</a>
-    <div class="where">
-      <p class="place">{html.escape(place)}<span class="country">{html.escape(country)}</span></p>
-      <p class="meta"><span>{html.escape(dates)}</span><span>{fmt_coord(lat, lon)}</span></p>
-    </div>
-    <div class="links">{links}
-    </div>
-  </li>""")
-    early = "".join(
-        f'<li><a href="{href(out, "index.html")}"><span class="when">{when}</span>'
-        f'<span class="what">{html.escape(desc)}</span></a></li>'
-        for when, raw_key, out, desc in EARLY if os.path.exists(os.path.join(SITE, out, "index.html"))
-    )
-    body = f"""<header class="hero">
-  <div class="intro">
-    <p class="eyebrow">Latin American School for Education, Cognitive and Neural Sciences</p>
-    <h1>LA<span>School</span></h1>
-    <p class="lede">Seven times between 2011 and 2018, students and faculty from around the world
-    met somewhere in Latin America to build bridges between education and the sciences of the mind
-    and brain. These are the websites of those schools, recovered from the Internet Archive.</p>
-  </div>
-  {constellation(pts)}
+def masthead(root, nav=True):
+    bar = ""
+    if nav:
+        bar = """
+  <nav class="bar" aria-label="Sections">
+    <a href="#editions">Editions</a><a href="#history">History</a><a href="#participants">Participants</a><a href="#archive">About the archive</a>
+  </nav>"""
+    return f"""<header class="masthead">
+  <a href="{root}index.html" class="brand">
+    <img src="{root}assets/logo.png" alt="LASchool logo" width="104" height="100">
+    <span class="name">Latin American School for Education,<br>Cognitive and Neural Sciences</span>
+    <span class="span">2011–2018</span>
+  </a>{bar}
 </header>
+"""
 
+
+def participants_section(st):
+    """Per-edition participant counts and student countries, from data/hub_stats.json."""
+    if not st:
+        return ""
+    rows = []
+    for e in EDITIONS:
+        y = st["years"].get(e["year"], {})
+
+        def cell(k):
+            v = y.get(k)
+            return "–" if v in (None, 0) else str(v)
+        rows.append(f'<tr><th scope="row">{e["year"]}</th><td>{esc(e["place"])}</td>'
+                    f'<td class="n">{cell("students")}</td><td class="n">{cell("faculty")}</td>'
+                    f'<td class="n">{cell("student_countries")}</td><td class="note">{esc(y.get("note", ""))}</td></tr>')
+    clist = "".join(f"<li>{esc(c)} <span>{n}</span></li>" for c, n in st.get("countries", []))
+    return f"""
+<section id="participants" class="section">
+  <h2>Participants</h2>
+  <p class="lead">{esc(st.get("summary", ""))}</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Year</th><th scope="col">Place</th><th scope="col" class="n">Students</th>
+    <th scope="col" class="n">Faculty</th><th scope="col" class="n">Student countries</th><th scope="col">Notes</th></tr></thead>
+    <tbody>{"".join(rows)}</tbody>
+  </table>
+  </div>
+  <p class="small">{esc(st.get("caption", ""))} <a href="people.html" {NEW_TAB}>See everyone who took part{EXT}</a></p>
+  {f'<h3>Where the students came from</h3><p class="small">{esc(st.get("countries_caption", ""))}</p><ul class="countries">{clist}</ul>' if clist else ""}
+</section>"""
+
+
+def figures(st):
+    items = [("7", "schools"), ("4", "host countries")]
+    if st:
+        items += [(str(st["unique_students"]), "students"), (str(st["unique_faculty"]), "faculty"),
+                  (str(st["countries_total"]), "student countries")]
+    lis = "".join(f"<li><strong>{n}</strong> {label}</li>" for n, label in items)
+    return f'<ul class="figures" aria-label="The series in numbers">{lis}</ul>'
+
+
+def totals_sentence(st):
+    if not st:
+        return ""
+    return (f" Across the seven schools, {st['unique_students']} students and {st['unique_faculty']} faculty "
+            f"took part.")
+
+
+def build_index(stats, st):
+    cards = []
+    for e in EDITIONS:
+        y, out = e["year"], e["out"]
+        built = os.path.exists(os.path.join(SITE, out, "index.html"))
+        n_pages, n_photos = stats[y]
+        cov = (out, e["cover"]) if isinstance(e["cover"], str) else e["cover"]
+        if cov and os.path.exists(os.path.join(SITE, *cov)):
+            cover = f'<img src="{href(*cov)}" alt="" loading="lazy">'
+        else:
+            cover = f'<span class="placeholder" aria-hidden="true"><img src="assets/logo.png" alt=""></span>'
+        if built:
+            url = href(out, "index.html")
+            links = f'<a class="visit" href="{url}" {NEW_TAB}>Visit the {y} website{EXT}</a>'
+            if st and st["years"].get(y, {}).get("students"):
+                links += f'<a href="people.html#y{y}" {NEW_TAB}>People{EXT}</a>'
+            if n_photos:
+                links += f'<a href="photos/{y}.html" {NEW_TAB}>{n_photos} photo{"s" if n_photos != 1 else ""}{EXT}</a>'
+            media = f'<a class="media" href="{url}" {NEW_TAB} tabindex="-1" aria-hidden="true">{cover}</a>'
+        else:
+            links = '<span class="pending">Website still being recovered</span>'
+            media = f'<div class="media">{cover}</div>'
+        cards.append(f"""
+    <li class="card">
+      {media}
+      <div class="body">
+        <p class="kicker">{e["nth"]} school</p>
+        <h3><span class="year">{y}</span> {esc(e["place"])}, {esc(e["country"])}</h3>
+        <p class="dates">{esc(e["dates"])}</p>
+        <p class="host">With the {esc(e["host"])}</p>
+        <p class="links">{links}</p>
+      </div>
+    </li>""")
+
+    def early(out, text):
+        if os.path.exists(os.path.join(SITE, out, "index.html")):
+            return f' <a href="{href(out, "index.html")}" {NEW_TAB}>{text}{EXT}</a>'
+        return ""
+
+    body = f"""{masthead("")}
 <main>
-  <ol class="editions" aria-label="Editions">{''.join(rows)}
+<section class="intro">
+  <p>Between 2011 and 2018, the LASchool brought students and faculty from around the world to Latin America
+  to study how research on the mind and brain can inform education. Each school combined lectures,
+  discussions and student research projects.</p>
+  <p class="small">The original websites went offline. They were rebuilt here from copies saved by the Internet Archive.</p>
+</section>
+
+{figures(st)}
+
+<section id="editions" class="section">
+  <h2>Editions</h2>
+  <p class="lead">Each website opens in a new tab, as it looked at the time.</p>
+  <ol class="cards">{"".join(cards)}
   </ol>
+</section>
 
-  <section class="early">
-    <h2>Before the yearly sites</h2>
-    <ul>{early}</ul>
-  </section>
-
-  <section class="about">
-    <h2>About this archive</h2>
-    <p>The original sites at laschool4education.com went offline, and the main domain now belongs
-    to someone else. Everything here was rebuilt from snapshots saved by the
-    <a href="https://web.archive.org/web/*/laschool4education.com*">Wayback Machine</a> between 2009 and 2020.
-    Links were rewritten to work locally, so the pages look the way they did, forms and searches excepted.</p>
-    <p>Some pages and photos were never captured. If a page is missing, its link opens the
-    Internet Archive's copy instead. If you have photos, programs or posters from any school,
-    please add them to this archive.</p>
-  </section>
+<section id="history" class="section">
+  <h2>History</h2>
+  <ol class="timeline">
+    <li><span class="when">2007</span><p>Scientists interested in the barrier between brain research and
+    education meet in Santiago de Chile. The meeting produces the Santiago Declaration, which inspires the
+    LASchool series.</p></li>
+    <li><span class="when">2010</span><p>The James S. McDonnell Foundation and the Center for Advanced Research
+    in Education of the Universidad de Chile found the school. A first school is announced for San Pedro de
+    Atacama in March 2010; it takes place a year later.{early("2010", "See the first website")}</p></li>
+    <li><span class="when">2011</span><p>The first school is held at Hotel Kunza in San Pedro de Atacama,
+    organized by Marcela Peña, Sidarta Ribeiro and Mariano Sigman. More than thirty faculty present their
+    research, and students write the first round of research project proposals.</p></li>
+    <li><span class="when">2012</span><p>The school moves to Patagonia, at Hotel Alto Calafate in El Calafate,
+    Argentina.{early("2012-announcement", "See the announcement page")}</p></li>
+    <li><span class="when">2013</span><p>Itacaré, on the coast of Bahia, hosts the third school, with the Brain
+    Institute of UFRN in Natal.</p></li>
+    <li><span class="when">2014</span><p>Punta del Este, Uruguay, hosts the fourth school, organized with the
+    Universidad de la República. The program includes an open day with Plan Ceibal.</p></li>
+    <li><span class="when">2015</span><p>The school returns to San Pedro de Atacama, at Hotel Cumbres, organized by
+    the Cognitive Neuroscience Laboratory of the Pontificia Universidad Católica de Chile.</p></li>
+    <li><span class="when">2016</span><p>The sixth school is held at a countryside estancia about 70 km from
+    Buenos Aires, organized by the Universidad Torcuato Di Tella.</p></li>
+    <li><span class="when">2018</span><p>The seventh school takes place at Termas El Corazón, in the Chilean
+    Andes.{totals_sentence(st)}</p></li>
+  </ol>
+</section>
+{participants_section(st)}
+<section id="archive" class="section">
+  <h2>About the archive</h2>
+  <p>Every page here was rebuilt from snapshots saved by the
+  <a href="https://web.archive.org/web/*/laschool4education.com*" {NEW_TAB}>Internet Archive's Wayback Machine</a>
+  between 2009 and 2020. Links were rewritten so each website works on its own. Forms, logins and
+  search no longer work.</p>
+  <p>Some pages and many photos were never saved. For 2012, only the Journal Club groups survive,
+  not the full student list. Links to
+  missing pages open the Internet Archive's copy instead. If you have photos, programs, posters or
+  project reports from any school, please
+  <a href="https://github.com/LASchool-Archive/laschool-archive.github.io/issues" {NEW_TAB}>add them to the archive</a>.</p>
+</section>
 </main>
-<footer><p>LASchool, 2011–2018. Funded by the James S. McDonnell Foundation.</p></footer>
-<script>
-  // Draw the route once, when the page opens.
-  document.documentElement.classList.add('js');
-</script>
+<footer class="foot">
+  <p>LASchool, 2011–2018. Funded by the James S. McDonnell Foundation.</p>
+</footer>
 </body>
 </html>
 """
     with open(os.path.join(SITE, "index.html"), "w") as f:
-        f.write(HEAD.format(title="LASchool archive, 2011–2018", css="assets/hub.css") + body)
+        f.write(HEAD.format(title="LASchool archive, 2011–2018", root="") + body)
 
 
-def build_gallery(year, raw_key, out, place, country, photos):
+def build_people(rosters):
+    """One section per school listing students and faculty, as recorded on that year's website."""
+    secs = []
+    for e in EDITIONS:
+        r = rosters.get(e["year"])
+        if not r:
+            continue
+
+        def plist(people):
+            items = []
+            for p in sorted(people, key=lambda p: p["name"].split()[-1].lower() if p["name"] else ""):
+                c = p.get("country")
+                c = " / ".join(c) if isinstance(c, list) else (c or "")
+                aff = p.get("affiliation") or ""
+                detail = " · ".join(x for x in (aff, c) if x)
+                items.append(f'<li><span class="pname">{esc(p["name"])}</span>'
+                             + (f'<span class="pdetail">{esc(detail)}</span>' if detail else "") + "</li>")
+            return "".join(items)
+        note = ""
+        if e["year"] == "2012":
+            note = ('<p class="small">No student list was saved for 2012. These names come from the '
+                    'Journal Club groups on the 2012 website.</p>')
+        secs.append(f"""
+<section class="section people" id="y{e["year"]}">
+  <h2><span class="year">{e["year"]}</span> {esc(e["place"])}, {esc(e["country"])}</h2>
+  {note}
+  <div class="cols">
+    <div><h3>Students <span class="count">{len(r["students"])}</span></h3><ul class="plist">{plist(r["students"])}</ul></div>
+    <div><h3>Faculty <span class="count">{len(r["faculty"])}</span></h3><ul class="plist">{plist(r["faculty"])}</ul></div>
+  </div>
+</section>""")
+    nav = "".join(f'<a href="#y{e["year"]}">{e["year"]}</a>' for e in EDITIONS if e["year"] in rosters)
+    body = f"""{masthead("", nav=False)}
+<nav class="bar" aria-label="Years">{nav}</nav>
+<main>
+<section class="intro">
+  <p>Students and faculty of each school, as listed on that year's website.</p>
+  <p class="small">Names, institutions and countries are copied from the archived pages, so some details
+  may be incomplete or out of date. To correct an entry, please
+  <a href="https://github.com/LASchool-Archive/laschool-archive.github.io/issues" {NEW_TAB}>open an issue</a>.</p>
+</section>
+{"".join(secs)}
+</main>
+<footer class="foot"><p><a href="index.html">LASchool archive</a></p></footer>
+</body>
+</html>
+"""
+    with open(os.path.join(SITE, "people.html"), "w") as f:
+        f.write(HEAD.format(title="LASchool participants, 2011–2018", root="") + body)
+
+
+def build_gallery(e, photos):
+    y, out = e["year"], e["out"]
     figs = "".join(
-        f'<figure><a href="../{href(out, p["local"])}"><img loading="lazy" src="../{href(out, p["local"])}" '
-        f'alt=""></a><figcaption>{html.escape(os.path.basename(p["local"]))}</figcaption></figure>'
-        for p in photos
+        f'<li><a href="../{href(folder, p["local"])}" {NEW_TAB}><img loading="lazy" src="../{href(folder, p["local"])}" alt=""></a></li>'
+        for folder, p in photos
     )
-    body = f"""<header class="gallery-head">
-  <p class="eyebrow"><a href="../index.html">LASchool archive</a></p>
-  <h1>{year}<span class="where-inline">{html.escape(place)}, {html.escape(country)}</span></h1>
-  <p class="lede">Every image recovered from the {year} website ({len(photos)} in total).
-  Select one to open it at full size, or <a href="../{href(out, 'index.html')}">open the {year} site</a>.</p>
-</header>
-<main class="grid">{figs}</main>
+    lent = sum(1 for folder, _ in photos if folder != out)
+    lent_note = (f" {lent} of them were found in the gallery of the 2015 website." if lent else "")
+    body = f"""{masthead("../", nav=False)}
+<main>
+<section class="gallery-head">
+  <p class="kicker">{e["nth"]} school</p>
+  <h1><span class="year">{y}</span> {esc(e["place"])}, {esc(e["country"])}</h1>
+  <p>Every photo recovered from the {y} school ({len(photos)} in total).{lent_note} Select a photo to open it at full size,
+  or <a href="../{href(out, "index.html")}" {NEW_TAB}>visit the {y} website{EXT}</a>.</p>
+</section>
+<ul class="gallery">{figs}</ul>
+</main>
 </body>
 </html>
 """
     os.makedirs(os.path.join(SITE, "photos"), exist_ok=True)
-    with open(os.path.join(SITE, "photos", f"{year}.html"), "w") as f:
-        f.write(HEAD.format(title=f"LASchool {year} photos", css="../assets/hub.css") + body)
+    with open(os.path.join(SITE, "photos", f"{y}.html"), "w") as f:
+        f.write(HEAD.format(title=f"LASchool {y} photos", root="../") + body)
 
 
 def main():
+    os.makedirs(os.path.join(SITE, "assets"), exist_ok=True)
+    shutil.copyfile(os.path.join(RAW, LOGO_SRC[0], "files", LOGO_SRC[1]), os.path.join(SITE, "assets", "logo.png"))
+    BORROWED.update(_borrowed_map())
+    st = json.load(open(STATS)) if os.path.exists(STATS) else None
     stats = {}
-    for (year, raw_key, out, place, country, *_rest) in EDITIONS:
-        photos = photos_for(raw_key, out)
-        mp = os.path.join(RAW, raw_key, "manifest.json")
-        man = json.load(open(mp)) if os.path.exists(mp) else {}
-        pages = sum(1 for r in man.values() if r.get("ok") and "html" in r.get("mimetype", ""))
-        stats[raw_key] = (pages, len(photos))
+    for e in EDITIONS:
+        photos = photos_for(e["year"])
+        pages = sum(1 for r in manifest(e["raw"]).values() if r.get("ok") and "html" in r.get("mimetype", ""))
+        stats[e["year"]] = (pages, len(photos))
         if photos:
-            build_gallery(year, raw_key, out, place, country, photos)
-    build_index(stats)
+            build_gallery(e, photos)
+    build_index(stats, st)
+    rp = os.path.join(ROOT, "data", "rosters.json")
+    if os.path.exists(rp):
+        build_people(json.load(open(rp)))
     open(os.path.join(SITE, ".nojekyll"), "w").close()
     for k, v in stats.items():
         print(k, "pages=%d photos=%d" % v)

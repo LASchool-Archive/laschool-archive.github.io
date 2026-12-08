@@ -1,0 +1,4759 @@
+{
+ "2011": {
+  "students": [
+   {
+    "name": "Irene Altarelli",
+    "affiliation": "PhD student, Laboratory of Cognitive Sciences and Psycholinguistics, Ecole Normale Supérieure, Paris, France",
+    "country": "Italy",
+    "country_basis": "nationality",
+    "nationality_raw": "Italian"
+   },
+   {
+    "name": "Joana Balardin",
+    "affiliation": "PhD student, São Paulo University in Department of Neurology",
+    "country": "Brazil",
+    "country_basis": "nationality",
+    "nationality_raw": "Brazil"
+   },
+   {
+    "name": "Pauline Baniqued",
+    "affiliation": "PhD student Psychology, University of Illinois Urbana-CHAMPAIGN",
+    "country": [
+     "Philippines",
+     "United States"
+    ],
+    "country_basis": "nationality",
+    "nationality_raw": "Philippines/USA"
+   },
+   {
+    "name": "Silvia Elena Benavides Varela",
+    "affiliation": "PhD. International School for Advanced Studies, Trieste-Italy.",
+    "country": "Costa Rica",
+    "country_basis": "nationality",
+    "nationality_raw": "Costarican"
+   },
+   {
+    "name": "Jesse Bledsoe",
+    "affiliation": "Clinical Psychology Graduate Student, Center for Neurodevelopmental Study, Michigan State University",
+    "country": "United States",
+    "country_basis": "nationality",
+    "nationality_raw": "USA"
+   },
+   {
+    "name": "Mario Bonato",
+    "affiliation": "Post doc, Dep. of General Psychology - University of Padova - Italy",
+    "country": "Italy",
+    "country_basis": "nationality",
+    "nationality_raw": "Italy"
+   },
+   {
+    "name": "Guilherme Brockington",
+    "affiliation": "Phd student in Neuroscience, University of Sao Paulo - Brazil",
+    "country": "Brazil",
+    "country_basis": "nationality",
+    "nationality_raw": "Brazil"
+   },
+   {
+    "name": "Danilka Castro Cañizares",
+    "affiliation": "- Research Associate, Brain Development Department, Cuban Neuroscience Center. - Education Department, National Center for Scientific Research, Cuba.",
+    "country": "Cuba",
+    "country_basis": "nationality",
+    "nationality_raw": "Cuban"
+   },
+   {
+    "name": "Nancy Estévez",
+    "affiliation": "Associated Researcher, Brain Development Department, Cuban Neuroscience Center",
+    "country": "Cuba",
+    "country_basis": "nationality",
+    "nationality_raw": "Cuba"
+   },
+   {
+    "name": "Diego Fernandez Slezak",
+    "affiliation": "Complex Systems Laboratory, Computer Science Department, School of Exact and Natural Sciences, University of Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "nationality",
+    "nationality_raw": "Argentina"
+   },
+   {
+    "name": "Lucy Ferrara",
+    "affiliation": "PhD student, Department of Psychology, Durham University, United Kingdom",
+    "country": "Argentina",
+    "country_basis": "nationality",
+    "nationality_raw": "Argentina"
+   },
+   {
+    "name": "Andrea Goldin",
+    "affiliation": "Ph.D.student in Neuroeducation, Lab. de Neurociencia Integrativa, Physics department of the Facultad de Ciencias Exactas y Naturales, University of Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "nationality",
+    "nationality_raw": "Argentina"
+   },
+   {
+    "name": "David Gomez",
+    "affiliation": "Dep. Mathematical Engineering, University of Chile",
+    "country": "Chile",
+    "country_basis": "nationality",
+    "nationality_raw": "Chile"
+   },
+   {
+    "name": "Mikolaj Hernik",
+    "affiliation": "Postdoc Researcher for Anna Freud Center, Developmental Neuroscience Unit & University College London",
+    "country": "Poland",
+    "country_basis": "nationality",
+    "nationality_raw": "Poland"
+   },
+   {
+    "name": "Jean-Remy Hochmann",
+    "affiliation": "PhD student at SISSA, Trieste, Italy.",
+    "country": "France",
+    "country_basis": "nationality",
+    "nationality_raw": "France"
+   },
+   {
+    "name": "Ricardo Hoffmann Bion",
+    "affiliation": "Department of Psychology Stanford University",
+    "country": [
+     "Brazil",
+     "Germany"
+    ],
+    "country_basis": "nationality",
+    "nationality_raw": "Brazil/Germany"
+   },
+   {
+    "name": "Annika Hulten",
+    "affiliation": "Brain Research Unit, Low Temperature Laboratory, Helsinki University of Technology, Finland & Department of Psychology, Åbo Akademi University, Finland",
+    "country": "Finland",
+    "country_basis": "nationality",
+    "nationality_raw": "Finland"
+   },
+   {
+    "name": "Kerry Jordan",
+    "affiliation": "Assistant Professor, Utah State University, Logan, UT, Dep. Psychology",
+    "country": "United States",
+    "country_basis": "nationality",
+    "nationality_raw": "USA"
+   },
+   {
+    "name": "Audrey Kittredge",
+    "affiliation": "PhD student, Psychology Department, University of Illinois at Urbana-Champaign & Cognitive Science group, Beckman Institute for Advanced Science and Technology",
+    "country": "United States",
+    "country_basis": "nationality",
+    "nationality_raw": "USA"
+   },
+   {
+    "name": "Myung-Jin Lee",
+    "affiliation": "Educational Psychology/Counseling & Special Education, Department of Education, Korea University, Seoul, Korea.",
+    "country": "South Korea",
+    "country_basis": "nationality",
+    "nationality_raw": "South Korea"
+   },
+   {
+    "name": "Ana Maria Marhan",
+    "affiliation": "Associated Professor Psychology, University of Ploie?ti, Romania & Institute of Philosophy and Psychology of the Romanian Academy",
+    "country": "Romania",
+    "country_basis": "nationality",
+    "nationality_raw": "Romania"
+   },
+   {
+    "name": "Hannakatalin Marno",
+    "affiliation": "PhD student, Centre for Brain and Cognitive Development, Birkbeck College, University of London",
+    "country": "Hungary",
+    "country_basis": "nationality",
+    "nationality_raw": "Hungary"
+   },
+   {
+    "name": "Sofia Mc Cabe",
+    "affiliation": "Grupo de Estudio de Insectos Sociales, IFIBYNE-CONICET, Departamento de Biodiversidad y Biología Experimental, Facultad de Ciencias Exactas y Naturales, UBA",
+    "country": "Argentina",
+    "country_basis": "nationality",
+    "nationality_raw": "Argentina"
+   },
+   {
+    "name": "Lucia Melloni",
+    "affiliation": "Group Leader, Dep. of Neurophysiology, Max Planck Institute for Brain Research, Frankfurt am Main, Germany",
+    "country": "Chile",
+    "country_basis": "nationality",
+    "nationality_raw": "Chile"
+   },
+   {
+    "name": "Ana Karla Monzalvo López",
+    "affiliation": null,
+    "country": "Mexico",
+    "country_basis": "nationality",
+    "nationality_raw": "Mexicana"
+   },
+   {
+    "name": "Karen Muller",
+    "affiliation": "Calvin College",
+    "country": "United States",
+    "country_basis": "nationality",
+    "nationality_raw": "USA"
+   },
+   {
+    "name": "Javier Nunez",
+    "affiliation": "MD student, University of Chile",
+    "country": "Chile",
+    "country_basis": "nationality",
+    "nationality_raw": "Chile"
+   },
+   {
+    "name": "Duane Nykamp",
+    "affiliation": "Associate Professor, School of Mathematics, University of Minnesota, USA",
+    "country": "United States",
+    "country_basis": "nationality",
+    "nationality_raw": "USA"
+   },
+   {
+    "name": "Daniel Opazo",
+    "affiliation": "PhD student in Ecology & Evolutive Biology, Faculty of Science, University of Chile",
+    "country": "Chile",
+    "country_basis": "nationality",
+    "nationality_raw": "Chile"
+   },
+   {
+    "name": "Fabrício Pamplona",
+    "affiliation": "PhD student, Department of Pharmacology, Universidade Federal de Santa Catarina, Brazil",
+    "country": "Brazil",
+    "country_basis": "nationality",
+    "nationality_raw": "Brazil"
+   },
+   {
+    "name": "Liuba Papeo",
+    "affiliation": "International School for Advanced Studies – SISSA, Trieste, Italy",
+    "country": "Italy",
+    "country_basis": "nationality",
+    "nationality_raw": "Italy"
+   },
+   {
+    "name": "Pierre Pica",
+    "affiliation": "Centre National de la recherche Scientifique, Paris",
+    "country": "France",
+    "country_basis": "nationality",
+    "nationality_raw": "France"
+   },
+   {
+    "name": "Franziska Preusse",
+    "affiliation": "Berlin NeuroImaging Center, Charite Universitaetsmedizin Berlin & Berlin School of Mind and Brain at Humboldt Universitaet zu Berlin & Dep. Psychology, Humboldt Universitaet zu Berlin, Germany",
+    "country": "Germany",
+    "country_basis": "nationality",
+    "nationality_raw": "Germany"
+   },
+   {
+    "name": "Michelle Sandoval",
+    "affiliation": "PhD student Psychology, Cognition and Neural Systems, University of Arizona",
+    "country": [
+     "Mexico",
+     "United States"
+    ],
+    "country_basis": "nationality",
+    "nationality_raw": "Mexico/USA"
+   },
+   {
+    "name": "Eduardo Schenberg",
+    "affiliation": "PhD student, Universidade de São Paulo & AASDAP-IEP/HSL Neuroscience Laboratory",
+    "country": "Brazil",
+    "country_basis": "nationality",
+    "nationality_raw": "Brazil"
+   },
+   {
+    "name": "Marc Schipper",
+    "affiliation": "PhD student, Dep. for Human NeurobiologyCenter for Cognitive Sciences, Bremen University, Germany",
+    "country": "Germany",
+    "country_basis": "nationality",
+    "nationality_raw": "Germany"
+   },
+   {
+    "name": "Caspar Schwiedrzik",
+    "affiliation": "Max Planck Institute for Brain Research, Dep. Neurophysiology, Germany",
+    "country": "Germany",
+    "country_basis": "nationality",
+    "nationality_raw": "Germany"
+   },
+   {
+    "name": "Peter Simor",
+    "affiliation": "PhD student, Budapest University of Technology and Economics, Cognitive Science Department",
+    "country": "Hungary",
+    "country_basis": "nationality",
+    "nationality_raw": "Hungary"
+   },
+   {
+    "name": "Yamaya Sosa M.",
+    "affiliation": "PhD Candidate, Center for Visual Neuroscience, North Dakota State University, Fargo",
+    "country": "Dominican Republic",
+    "country_basis": "nationality",
+    "nationality_raw": "Dominican Republic"
+   },
+   {
+    "name": "Angel Tabullo",
+    "affiliation": "Instituto de Biología y Medicina experimental, Facultad de Psicología, University of Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "nationality",
+    "nationality_raw": "Argentina"
+   },
+   {
+    "name": "Paula Tiba",
+    "affiliation": "Post-doc, Universidade Federal de Sao Paulo, Dep. Psychobiology",
+    "country": "Brazil",
+    "country_basis": "nationality",
+    "nationality_raw": "Brazil"
+   },
+   {
+    "name": "Anna Tirovolas",
+    "affiliation": "Ph.D. student in Applied Child Psychology, McGill University, Montreal, Quebec, Canada",
+    "country": "Canada",
+    "country_basis": "nationality",
+    "nationality_raw": "Canada"
+   },
+   {
+    "name": "Alejandro Vasquez",
+    "affiliation": "Associate Teacher. Developmental Psychology Department and Cognitive Psychology Group at University of the Republic, Uruguay",
+    "country": [
+     "Uruguay",
+     "Chile"
+    ],
+    "country_basis": "nationality",
+    "nationality_raw": "Uruguay/Chile"
+   },
+   {
+    "name": "Sonia White",
+    "affiliation": "Lecturer, School of Early Childhood, Faculty of Education, Queensland University of Technology, Australia",
+    "country": "Australia",
+    "country_basis": "nationality",
+    "nationality_raw": "Australia"
+   }
+  ],
+  "faculty": [
+   {
+    "name": "Daphne Bavelier",
+    "affiliation": "University of Rochester",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Luca Lorenzo Bonatti",
+    "affiliation": "ICREA and Universitat Pompeu Fabra",
+    "country": "Spain",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Spain"
+    ]
+   },
+   {
+    "name": "John T. Bruer",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Stanislas Dehaene",
+    "affiliation": "Collège de France / INSERM-CEA",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ghislaine Dehaene-Lambertz",
+    "affiliation": "INSERM-CEA Cognitive Neuroimaging Unit",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Judy Deloache",
+    "affiliation": "University of Virginia",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Luciano Fadiga",
+    "affiliation": "Università degli Studi di Ferrara",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Lisa Feigenson",
+    "affiliation": "Johns Hopkins University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Susan Fitzpatrick",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Albert M. Galaburda",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Charles R. Gallistel",
+    "affiliation": "Rutgers University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Isabel Gauthier",
+    "affiliation": "Vanderbilt University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Rochel Gelman",
+    "affiliation": "Rutgers University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Susan Goldin-Meadow",
+    "affiliation": "University of Chicago",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Kathryn Hirsh-Pasek",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Frank C. Keil",
+    "affiliation": "Yale University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie-Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Kenneth R. Koedinger",
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Elida Laski",
+    "affiliation": "Boston College",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Kristi Lockhart",
+    "affiliation": "Yale University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Bruce McCandliss",
+    "affiliation": "Vanderbilt University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": "Scuola Internazionale Superiore di Studi Avanzati",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Andrea Moro",
+    "affiliation": "Institute for Advanced Study IUSS - Pavia",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mitchell J. Nathan",
+    "affiliation": "University of Wisconsin-Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marina Nespor",
+    "affiliation": "Università di Milano Bicocca",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": "P. Universidad Catolica de Chile & Universidad de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Michael Posner",
+    "affiliation": "University of Oregon",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Alexandre Pouget",
+    "affiliation": "University of Rochester",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Marcus E. Raichle",
+    "affiliation": "Washington University in St. Louis",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Instituto Internacional de Neurociências de Natal Edmond e Lily Safra",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Philippe Schlenker",
+    "affiliation": "Institut Jean-Nicod (CNRS). Paris. France",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Robert Stickgold",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Janet F. Werker",
+    "affiliation": "University of British Columbia",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   }
+  ],
+  "organizers": [],
+  "sources": [
+   "2011.laschool4education.com/?page=students",
+   "2011.laschool4education.com/?page=faculty"
+  ],
+  "notes": "Students: complete table from ?page=students (Name | Affiliation | Nationality); country = stated nationality. The page says 'students from fifty-two different countries', but the table lists 44 students with 20 distinct nationalities; the claim is not supported by the archived roster. Faculty: ?page=faculty has 34 named profiles (a 35th index entry, 'Xtra_articles', is an admin placeholder and is excluded); the home page says 'Thirty five faculty presented their latest research'. Faculty country derived from affiliation text only when stated. Organizers: no organizer list page; home page message is signed by Marcela Pena, Sidarta Ribeiro and Mariano Sigman (not recorded as a roster)."
+ },
+ "2012": {
+  "students": [
+   {
+    "name": "Alejo Salles",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Amauri Bartoszeck",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Andrea Taverna",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Anna Vargane Kis",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Anne Böckler",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Antonino Vallesi",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Ariel Zylberberg",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Carlos Diuk",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Carolina Nikaedo",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Cecilia Inés Calero",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Courtney Stevens",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Cristovam Wanderley Picanço Diniz",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Daniel Hyde",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Daniela Barros",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Donna Bryce",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Eric Yttri",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Erno Teglas",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Fabricio Pamplona",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Felipe Pegado",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Gil Costa",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Guilherme Brockington",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Hamilton Haddad",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Hervé Glasel",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Jacobo Sitt",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Jairo Navarrete",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Jiaxian Zhou",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Joan Paul Pozuelos Lopez",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Jonathan Tullis",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Juan Valle-Lisboa",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Karin Moreira",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Krista Byers-Heinlein",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Laura Kaczer",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Lorena I. Pool Balam",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Maria Julia Hermida",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Marina Puglisi",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Megan Brown",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Mikolaj Hernik",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Nancy Estévez Pérez",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Neha Mahajan",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Pablo Barttfeld",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Pamela Guevara",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Patricia Agostino",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Pedro Pinheiro-Chagas",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Roberta Ekuni de Souza",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Samuel Moulton",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Severin Lions",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Sofia Mc Cabe",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Tatiana Ferreira",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Tim Novikoff",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   }
+  ],
+  "faculty": [
+   {
+    "name": "Hannah Bayer",
+    "affiliation": "Nature Neuroscience, Nature Publishing Group",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Jan Born",
+    "affiliation": "Department of Medical Psychology and Behavioral Neuroscience, University of Tübingen, Germany",
+    "country": "Germany",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Elizabeth Brannon",
+    "affiliation": "Duke University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "John T. Bruer",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": "UC Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Manuel Carreiras",
+    "affiliation": "Basque Center on Cognition, Brain and Language",
+    "country": "Spain",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Spain"
+    ]
+   },
+   {
+    "name": "Gergely Csibra",
+    "affiliation": "Department of Cognitive Science, CEU, Budapest",
+    "country": "Hungary",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ghislaine Dehaene-Lambertz",
+    "affiliation": "INSERM-CEA Cognitive Neuroimaging Unit",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Stanislas Dehaene",
+    "affiliation": "Collège de France / INSERM-CEA",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Susan Fitzpatrick",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Diego A. Golombek",
+    "affiliation": "National University of Quilmes (UNQ) National Research Council (CONICET)",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Usha Goswami",
+    "affiliation": "University of Cambridge",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Kathryn Hirsh-Pasek",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie-Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Ágnes Melinda Kovács",
+    "affiliation": "Department of Cognitive Science, CEU, Budapest",
+    "country": "Hungary",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": "Scuola Internazionale Superiore di Studi Avanzati",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Jorge Moll",
+    "affiliation": "Rio de Janeiro, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Andrea Moro",
+    "affiliation": "Institute for Advanced Study IUSS - Pavia",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mitchell J. Nathan",
+    "affiliation": "University of Wisconsin-Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marina Nespor",
+    "affiliation": "SISSA Trieste",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Nora S. Newcombe",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Hal Pashler",
+    "affiliation": "Univ of California, San Diego",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": "P. Universidad Catolica de Chile & Universidad de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Pierre Pica",
+    "affiliation": "UMR 7023, Centre National de la Recherche Scientifique",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Brain Institute, Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Rebecca Saxe",
+    "affiliation": "Department of Brain and Cognitive Sciences - MIT",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Constance Scharff",
+    "affiliation": "Freie Universität Berlin, Department of Animal Behavior, Germany",
+    "country": "Germany",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Michael Shadlen",
+    "affiliation": "Howard Hughes Medical Institute University of Washington Medical School",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Joshua Tenenbaum",
+    "affiliation": "MIT",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Stella Vosniadou",
+    "affiliation": "University of Athens",
+    "country": "Greece",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "David Yaron",
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   }
+  ],
+  "organizers": [],
+  "sources": [
+   "2012.laschool4education.com/?q=views/faculty",
+   "2012.laschool4education.com/?q=node/37"
+  ],
+  "notes": "Students: no student roster page was archived. Names are the union of the Journal Club group assignments (?q=node/37, 'Please check to which Journal Club were you assigned EACH day'); 49 distinct names. No affiliation/country on that page, so country is null for all 2012 students. Faculty: ?q=views/faculty (32 profiles)."
+ },
+ "2013": {
+  "students": [
+   {
+    "name": "Fabio Moraes Gois",
+    "affiliation": "Master student at the Department of Physiology at the University of São Paulo and undergraduate student in Social Science at the same university.",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Jennifer Chang Damonte",
+    "affiliation": "University of Delaware",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Muluh",
+    "affiliation": "Cape Peninsula University of Cape Town (CPUT) and a visiting Academic at the University of Cape Town (UCT), South Africa",
+    "country": "South Africa",
+    "country_basis": "affiliation",
+    "name_incomplete": true
+   },
+   {
+    "name": "Evelyn Moncayo",
+    "affiliation": "Fitness Cerebral Guayaquil - Ecuador",
+    "country": "Ecuador",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Hannah Pincham",
+    "affiliation": "Postdoctoral Research Fellow Developmental Neuroscience Unit Anna Freud Centre University College London",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Laura vuillier",
+    "affiliation": "University of Cambridge",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Maria Juliana Leone",
+    "affiliation": "Laboratorio de Neurociencia Integrativa, FCEN, UBA",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Severin Lions",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Karolina Janacsek",
+    "affiliation": "Eotvos Lorand University, Budapest, Hungary",
+    "country": "Hungary",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Cecilia Inés Calero",
+    "affiliation": "Laboratorio de Neurociencia Integrativa - FCEN - UBA",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Khanh-Phuong (KP) Thai",
+    "affiliation": "Human Perception Lab, University of California Los Angeles (kellmanlab.psych.ucla.edu) Advanced Quantitative Methods Program in Education Research (http://gseis.ucla.edu/about/academic-programs/education/aqm) Insight Learning Technology, Inc (www.insightlt.com)",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Salomi S. Asaridou",
+    "affiliation": "Donders Institute for Brain, Cognition and Behaviour Max Planck Institute for Psycholinguistics Nijmegen, The Netherlands",
+    "country": "Netherlands",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Frederico Horie Silva",
+    "affiliation": "Federal University of Rio Grande do Norte (UFRN), Natal, Rio Grande do Norte, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Cesar Augusto de Oliveira Coelho",
+    "affiliation": "Universidade Federal de São Paulo (UNIFESP), São Paulo, Brasil.",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Karina Possa Abrahao",
+    "affiliation": "Dep. de Farmacologia - Universidade de Sao Paulo (USP)",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Alejandro Vásquez Echeverría",
+    "affiliation": "University of Porto & University of the Republic",
+    "country": [
+     "Portugal",
+     "Uruguay"
+    ],
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Belen Guerra-Carrillo",
+    "affiliation": "UC Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Vitor Geraldi Haase",
+    "affiliation": "Professor titular, Departamento de Psicologia, Universidade Federal de Minas Gerais, Belo Horizonte, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marina Puglisi",
+    "affiliation": "University of Oxford",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Gustavo Marcelino Siquara",
+    "affiliation": "Psychology Institute - Federal University of Bahia",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Clare Killikelly",
+    "affiliation": "University of Cambridge, Department of Psychiatry",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Silvia Benavides-Varela",
+    "affiliation": "IRCCS Fondazione Ospedale San Camillo",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Máximo Trench",
+    "affiliation": "National University of Comahue, Argentina National Council for Scientific Research (CONICET)",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Patrícia M.A. Correia",
+    "affiliation": "Champalimaud Neuroscience Programme, Lisbon, Portugal",
+    "country": "Portugal",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Tyler Marghetis",
+    "affiliation": "Department of Cognitive Science University of California, San Diego",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mahdi Mahmoudzadeh",
+    "affiliation": "Institut National de la Santé et de la Recherche Médicale (INSERM) U1105, GRAMFC, Université de Picardie, F80000 Amiens, France.",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Camila Zugarramurdi",
+    "affiliation": "Facultad de Psicología, Universidad de la República, Uruguay",
+    "country": "Uruguay",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Alejandra Carboni",
+    "affiliation": "Center for Basic Research in Psychology, University of the Republic, Uruguay",
+    "country": "Uruguay",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Alan Langus",
+    "affiliation": "SISSA - International School for Advanced Studies, Trieste, Italy",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Anna Matejko",
+    "affiliation": "Department of Psychology The University of Western Ontario London, Ontario, Canada",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Melanie STRAUSS",
+    "affiliation": "CEA/DSV/I2BM / NeuroSpin INSERM U992 - Cognitive Neuroimaging Unit Gif sur Yvette F-91191 FRANCE",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Lia Rejane Muller Bevilaqua",
+    "affiliation": "Brain Institute Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Florence Gabriel",
+    "affiliation": "Centre for Neuroscience in Education University of Cambridge",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Laura Edwards",
+    "affiliation": "Harvard Graduate School of Education",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Austin Bennett",
+    "affiliation": "Department of Cognitive Science Case Western Reserve University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Ignacio Rebollo",
+    "affiliation": "Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Joana Rato",
+    "affiliation": "Institute of Health Sciences, Catholic University of Portugal",
+    "country": "Portugal",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Angel Elgier",
+    "affiliation": "Unidad de Neurobiología Aplicada (UNA, CEMIC-CONICET)",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Alba Tuninetti",
+    "affiliation": "University of Pittsburgh Center for the Neural Basis of Cognition",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Anna Waismeyer",
+    "affiliation": "Institute for Learning & Brain Sciences, University of Washington",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Thiago Baptistella Cabral",
+    "affiliation": "Universidade Federal do Rio Grande do Norte (UFRN) - Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Gary Scott",
+    "affiliation": "University of Southern California - Rossier School of Education - USC",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Valter da Rocha Fernandes",
+    "affiliation": "Universidade Estácio de Sá. Rio de Janeiro - Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "María Eugenia López",
+    "affiliation": "Facultad de Ciencias Exactas y Naturales - Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Amelia J. Dietrich",
+    "affiliation": "Penn State University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Katarzyna Jednoróg",
+    "affiliation": "Laboratory of Psychophysiology, Nencki Institute of Experimental Biology, Poland",
+    "country": "Poland",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Andreas",
+    "affiliation": "TUM School of Education, Technische Universität München",
+    "country": "Germany",
+    "country_basis": "affiliation",
+    "name_incomplete": true
+   },
+   {
+    "name": "Tali R. Marron",
+    "affiliation": "PhD student in Clinical Psychology and Brain Science, Bar-Ilan University, Israel.",
+    "country": "Israel",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Douglas Senna Engelke",
+    "affiliation": "Universidade Federal de São Paulo (UNIFESP)",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Leyla Mariane Joaquim",
+    "affiliation": "Universidade Federal da Bahia UFBA",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Izabella",
+    "affiliation": "Edumobi",
+    "country": null,
+    "country_basis": null,
+    "name_incomplete": true
+   }
+  ],
+  "faculty": [
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": "Facultad de Psicología- UdelaR",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Andrew N. Meltzoff",
+    "affiliation": "Institute for Learning & Brain Sciences University of Washington",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Anna Christina Nobre",
+    "affiliation": "Oxford Centre for Human Brain Activity and Department of Experimental Psychology, University of Oxford",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Bruce McCandliss",
+    "affiliation": "Vanderbilt University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Cecília Hedin-Pereira",
+    "affiliation": "Universidade Federal do Rio de Janeiro Programa Avançado de Neurociências",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Charbel El-Hani",
+    "affiliation": "Federal University of Bahia",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie-Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Elisabeth Spelke",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Elizabeth Phelps",
+    "affiliation": "New York University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Facundo Manes",
+    "affiliation": "Institute of Cognitive Neurology (INECO) & Favaloro University",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Frank Keil",
+    "affiliation": "Yale University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Gabriel Mindlin",
+    "affiliation": "Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ghislaine Dehaene-Lambertz",
+    "affiliation": "INSERM-CEA Cognitive Neuroimaging Unit",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Isabel Martins",
+    "affiliation": "Universidade Federal do Rio de Janeiro",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": "Scuola Internazionale Superiore di Studi Avanzati",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Jan Born",
+    "affiliation": "Department of Medical Psychology and Behavioral Neuroscience, University of Tübingen, Germany",
+    "country": "Germany",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "John T. Bruer",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Joselina da Silva",
+    "affiliation": "Universidade Federal do Ceará/ Campus Cariri",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Juan Valle Lisboa",
+    "affiliation": "Facultad de Ciencias and Centro de Investigación Básica en Psicología, Universidad de la República, Uruguay.",
+    "country": "Uruguay",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Judy S. DeLoache",
+    "affiliation": "Department of Psychology University of Virginia Charlottesville, VA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Julie Bugg",
+    "affiliation": "Washington University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Kathryn Hirsh-Pasek",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Klaus Zuberbühler",
+    "affiliation": "University of St Andrews & University of Neuchatel",
+    "country": [
+     "United Kingdom",
+     "Switzerland"
+    ],
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Luca Lorenzo Bonatti",
+    "affiliation": "ICREA and Universitat Pompeu Fabra",
+    "country": "Spain",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Spain"
+    ]
+   },
+   {
+    "name": "Luciano Floridi",
+    "affiliation": "University of Hertfordshire",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": "P. Universidad Catolica de Chile & Universidad de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Maria Pilar Jimenez-Aleixandre",
+    "affiliation": "Universidade de Santiago de Compostela, Spain",
+    "country": "Spain",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marina Nespor",
+    "affiliation": "SISSA Trieste",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mark A. McDaniel",
+    "affiliation": "Washington University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mitchell J. Nathan",
+    "affiliation": "University of Wisconsin-Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Robert Goldstone",
+    "affiliation": "Indiana University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Roberta Golinkoff",
+    "affiliation": "University of Delaware",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Brain Institute, Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidney Strauss",
+    "affiliation": "Center for Academic Studies, Or Yehuda, Israel; Tel Aviv University, Tel Aviv, Israel",
+    "country": "Israel",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": "UC Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Stanislas Dehaene",
+    "affiliation": "Collège de France / INSERM-CEA",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Susan Fitzpatrick",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Susan Goldin-Meadow",
+    "affiliation": "University of Chicago",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Tom Wyman",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Torkel Klingberg",
+    "affiliation": "Developmental Cognitive Neuroscience, Dept. Neuroscience, Karolinska Institutet, Stockholm, Sweden",
+    "country": "Sweden",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Zachary Mainen",
+    "affiliation": "Champalimaud Neuroscience Programme",
+    "country": "Portugal",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Portugal"
+    ]
+   }
+  ],
+  "organizers": [],
+  "sources": [
+   "2013.laschool4education.com/?q=views/alumni",
+   "2013.laschool4education.com/?q=views/faculty"
+  ],
+  "notes": "Students: from the 2013 site's 'Alumni' view (?q=views/alumni), 51 named profiles (+1 empty row). The view is not explicitly labelled '2013 students'; it is the only participant list on the 2013 site and its members largely do not overlap with the 2011/2012 rosters, so it is treated as the 2013 student cohort. A few names (Severin Lions, Cecilia Calero, Marina Puglisi, Alejandro Vasquez, Silvia Benavides-Varela) also attended 2011/2012. Some names are incomplete on the page ('Muluh', 'Andreas' at TUM, 'Izabella' at Edumobi); kept as written and flagged name_incomplete. The 2015 'Ancient Participants' page lists them as 'Esau Ticha Muluh', 'Andreas Oberstainer' [sic] and 'Izabella Edumobi'; 'Andreas' (TUM School of Education) is merged with 2015 student Andreas Obersteiner (TUM School of Education) for cross-edition counts. No nationality field: country derived from affiliation text where stated. Faculty: ?q=views/faculty (42 profiles)."
+ },
+ "2014": {
+  "students": [
+   {
+    "name": "Alejandra Carboni",
+    "affiliation": null,
+    "country": "Uruguay",
+    "country_basis": "country_field",
+    "country_raw": "Uruguay",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Alejandro Vásquez",
+    "affiliation": "Universidad de la República, Uruguay & Universidade do Porto, Portugal",
+    "country": [
+     "Portugal",
+     "Uruguay"
+    ],
+    "country_basis": "affiliation",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Andrea Goldin",
+    "affiliation": "Laboratorio de Neurociencia Integrativa, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Audrey Kittredge",
+    "affiliation": "Program for Interdisciplinary Education Research, Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Cecilia Calero",
+    "affiliation": "Laboratorio de Neurociencia Integrativa",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Karolina Janacsek",
+    "affiliation": "Eotvos Lorand University, Budapest",
+    "country": "Hungary",
+    "country_basis": "country_field",
+    "country_raw": "Hungary",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Muluh",
+    "affiliation": "University of Cape Town and Cape Peninsula University of Technology",
+    "country": "South Africa",
+    "country_basis": "country_field",
+    "country_raw": "South Africa",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Pedro Pinheiro Chagas",
+    "affiliation": "Inserm-CEA Cognitive Neuroimaging Unit - NeuroSpin Center, France",
+    "country": "France",
+    "country_basis": "country_field",
+    "country_raw": "France",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Severin Lions",
+    "affiliation": "Universidad de Valparaíso / Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "country_field",
+    "country_raw": "Chile",
+    "role": "alumni (returning participant)"
+   },
+   {
+    "name": "Álvaro Cabana",
+    "affiliation": "Facultad de Ciencias, Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "country_field",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Alvaro Mailhos",
+    "affiliation": "Facultad de Psicología, Udelar",
+    "country": "Uruguay",
+    "country_basis": "country_field",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Ana Fló",
+    "affiliation": "SISSA/ISAS - International School for Advanced Studies, Trieste, Italy",
+    "country": "Italy",
+    "country_basis": "country_field",
+    "country_raw": "Italy"
+   },
+   {
+    "name": "Ana Pires",
+    "affiliation": "Cibpsi, Udelar, Uruguay and UAB, Spain",
+    "country": "Uruguay",
+    "country_basis": "country_field",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Andrea Frick",
+    "affiliation": "University of Bern",
+    "country": "Switzerland",
+    "country_basis": "country_field",
+    "country_raw": "Switzerland"
+   },
+   {
+    "name": "Andrea Junyent",
+    "affiliation": "Pontificia Universidad Católica del Perú",
+    "country": "Peru",
+    "country_basis": "country_field",
+    "country_raw": "Peru"
+   },
+   {
+    "name": "Camilo Gouet",
+    "affiliation": "Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "country_field",
+    "country_raw": "Chile"
+   },
+   {
+    "name": "Cecilia de la Paz",
+    "affiliation": "Global Partnership of New Pedagogies for Deep Learning",
+    "country": "Uruguay",
+    "country_basis": "country_field",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Chrissie Ferreira de Carvalho",
+    "affiliation": "Research Laboratory of Clinical and Cognitive Neuropsychology. Institute of Psychology, Federal University of Bahia.",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Darlene Godoy de Oliveira",
+    "affiliation": "Social and Cognitive Neuroscience Laboratory - Developmental Disorders Graduate Program - Mackenzie Presbyterian University - São Paulo",
+    "country": "Brazil",
+    "country_basis": "country_field",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Dora Kampis",
+    "affiliation": "Cognitive Development Center, Central European University, Budapest",
+    "country": "Hungary",
+    "country_basis": "country_field",
+    "country_raw": "Hungary"
+   },
+   {
+    "name": "Edgardo Vega",
+    "affiliation": "Universidad de Concepción, Región del Biobío, Chile",
+    "country": "Chile",
+    "country_basis": "country_field",
+    "country_raw": "Chile"
+   },
+   {
+    "name": "Eduardo González-Alemañy",
+    "affiliation": "Department of Developmental Cognitive Neuroscience, Cuban Center for Neuroscience",
+    "country": "Cuba",
+    "country_basis": "country_field",
+    "country_raw": "Cuba"
+   },
+   {
+    "name": "Elizabeth Manrique",
+    "affiliation": "Language & Cognition Department, Max Planck Institute for Psycholinguistics",
+    "country": "Netherlands",
+    "country_basis": "country_field",
+    "country_raw": "The Netherlands"
+   },
+   {
+    "name": "Enrique Germany Morrison",
+    "affiliation": "Universidad de Concepción",
+    "country": "Chile",
+    "country_basis": "country_field",
+    "country_raw": "Chile"
+   },
+   {
+    "name": "Eszter Szabó",
+    "affiliation": "Central European University",
+    "country": "Hungary",
+    "country_basis": "country_field",
+    "country_raw": "Hungary"
+   },
+   {
+    "name": "Fernando Gonzalez Perilli",
+    "affiliation": "Center for Basic Research in Psychology (CIBPsi) at the Universidad de la Republica (UdelaR)",
+    "country": "Uruguay",
+    "country_basis": "country_field",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Florencia Alam",
+    "affiliation": "National Council of Scientific and Technical Research (CONICET Argentina)",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Florencia Stelzer",
+    "affiliation": "Centro de Investigación en Procesos Básicos, Metodología y Educación - Facultad de Psicología (UNMdP), Centro de Investigación en Neurociencias de Rosario (CINR) - Facultad de Psicología (UNR)",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Francesco Sella",
+    "affiliation": "Department of General Psychology, University of Padova, Italy",
+    "country": "Italy",
+    "country_basis": "country_field",
+    "country_raw": "Italy"
+   },
+   {
+    "name": "Gerardo Ramirez",
+    "affiliation": "Department of Psychology, University of California, Los Angeles",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Hernando Santamaría - García",
+    "affiliation": "Center for Brain and Cognition University Pompeu Fabra",
+    "country": "Spain",
+    "country_basis": "country_field",
+    "country_raw": "Spain"
+   },
+   {
+    "name": "Ileana Quiñones González",
+    "affiliation": "Basque Center on Cognition, Brain and Language",
+    "country": "Spain",
+    "country_basis": "country_field",
+    "country_raw": "Spain"
+   },
+   {
+    "name": "Janaina Weissheimer",
+    "affiliation": "Federal University of Rio Grande do Norte - Brain Institute",
+    "country": "Brazil",
+    "country_basis": "country_field",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "John Iversen",
+    "affiliation": "Center for Human Development, Institute for Neural Computation, University of California San Diego",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Kevin Holmes",
+    "affiliation": "University of California, Berkeley",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Laura Malinverni",
+    "affiliation": "University Pompeu Fabra, Barcelona, Spain",
+    "country": "Spain",
+    "country_basis": "country_field",
+    "country_raw": "Spain"
+   },
+   {
+    "name": "Laura Manoiloff",
+    "affiliation": "Equipo de Investigación de Psicología Cognitiva del Lenguaje y Psicolingüística. Laboratorio de Psicología Cognitiva, Facultad de Psicología, Universidad Nacional de Córdoba. Argentina.",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Laura Varner",
+    "affiliation": "Learning Sciences Institute, Department of Psychology, Arizona State University",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "United States"
+   },
+   {
+    "name": "Leandro Pablo Casiraghi",
+    "affiliation": "Universidad Nacional de Quilmes",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Luciano Grüdtner Buratto",
+    "affiliation": null,
+    "country": "Brazil",
+    "country_basis": "country_field",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Marcela Perrone-Bertolotti",
+    "affiliation": "Grenoble Alpes University, CNRS, LPNC UMR 5105, F‐38040, Grenoble",
+    "country": "France",
+    "country_basis": "country_field",
+    "country_raw": "France"
+   },
+   {
+    "name": "María Josefina D'Alessio",
+    "affiliation": "Facultad de Filosofía y Letras and Instituto de Lingüística - Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Marie Lallier",
+    "affiliation": "Basque center on Cognition Brain and Language",
+    "country": "Spain",
+    "country_basis": "country_field",
+    "country_raw": "Spain"
+   },
+   {
+    "name": "Matías Lopez-Rosenfeld",
+    "affiliation": "Laboratorio de Inteligencia Artificial Aplicada (LIAA) - Laboratorio de Neurociencia Integrativa (LNI) - FCEN - UBA",
+    "country": "Argentina",
+    "country_basis": "country_field",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Melissa Lehman",
+    "affiliation": "Purdue University",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "United States"
+   },
+   {
+    "name": "Moira Dillon",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Muhsin Menekse",
+    "affiliation": "University of Pittsburgh - Learning Research and Development Center",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Natalia Arias-Trejo",
+    "affiliation": "Universidad Nacional Autónoma de México, UNAM",
+    "country": "Mexico",
+    "country_basis": "country_field",
+    "country_raw": "Mexico"
+   },
+   {
+    "name": "Natalia Mota",
+    "affiliation": "Brain Institute - Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "country_field",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Natalie Emmons",
+    "affiliation": "Boston University",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Neil Albert",
+    "affiliation": "Colgate University",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Patricia Bado",
+    "affiliation": "Universidade Federal do Rio de Janeiro, D'Or Institute for Research and Education",
+    "country": "Brazil",
+    "country_basis": "country_field",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Ran Liu",
+    "affiliation": "Psychology Department, Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "United States"
+   },
+   {
+    "name": "Seiji Isotani",
+    "affiliation": "University of Sao Paulo",
+    "country": "Brazil",
+    "country_basis": "country_field",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Shana Cohen",
+    "affiliation": "University of California, Riverside",
+    "country": "United States",
+    "country_basis": "country_field",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Stephanie Bugden",
+    "affiliation": "The Numerical Cognition Laboratory, The Department of Psychology, Brain and Mind Institute, The University of Western Ontario, Canada",
+    "country": "Canada",
+    "country_basis": "country_field",
+    "country_raw": "Canada"
+   },
+   {
+    "name": "Thomas Dresler",
+    "affiliation": "1. LEAD Graduate School (University of Tuebingen, Tuebingen, Germany), 2. Department of Psychiatry and Psychotherapy (University of Tuebingen, Tuebingen, Germany)",
+    "country": "Germany",
+    "country_basis": "country_field",
+    "country_raw": "Germany"
+   },
+   {
+    "name": "Yliana Rodríguez",
+    "affiliation": "Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "country_field",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Yunqi Wang",
+    "affiliation": "Zhejiang University",
+    "country": "China",
+    "country_basis": "country_field",
+    "country_raw": "China"
+   }
+  ],
+  "faculty": [
+   {
+    "name": "Warren H. Meck",
+    "affiliation": "Duke University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Tom Wyman",
+    "affiliation": "Mary Institute and St. Louis Country Day School",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Susan M. Fitzpatrick",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Steve Barnett",
+    "affiliation": "National Institute for Early Education Research",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Stanislas Dehaene",
+    "affiliation": "Collège de France / INSERM-CEA",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": "UC Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidney Strauss",
+    "affiliation": "Center for Academic Studies, Or Yehuda, Israel;, Tel Aviv University, Tel Aviv, Israel",
+    "country": "Israel",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Brain Institute, Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Shawn Green",
+    "affiliation": "University of Wisconsin-Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sebastian Lipina",
+    "affiliation": "Unidad de Neurobiología Aplicada (UNA, CEMIC-CONICET)",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Nora Newcombe",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Mitch Nathan",
+    "affiliation": "University of Wisconsin-Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marisa Carrasco",
+    "affiliation": "Psychology and Neural Science, New York University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marina Nespor",
+    "affiliation": "SISSA Trieste",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Maria Cristina Dal Pian",
+    "affiliation": "Institute of Bioinformatics and Biotechnology (2Bio)",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": "Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Manuel Carreiras",
+    "affiliation": "Basque Center on Cognition, Brain and Language",
+    "country": "Spain",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Spain"
+    ]
+   },
+   {
+    "name": "Lisa Feigenson",
+    "affiliation": "Johns Hopkins University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Leonel Gómez-Sena",
+    "affiliation": "Facultad de Ciencias, Laboratorio de Neurociencias - Udelar",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Kathryn Hirsh-Pasek",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Justin Halberda",
+    "affiliation": "The Johns Hopkins University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Juan Valle Lisboa",
+    "affiliation": "Centro de Investigación Básica en Psicología, Facultad de Psicología & Facultad de Ciencias",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "José A. Valente",
+    "affiliation": "Universidade Estadual de Campinas - UNICAMP",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "John T. Bruer",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Janice Gobert",
+    "affiliation": "Worcester Polytechnic Institute",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "James L. McClelland",
+    "affiliation": "Stanford University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": "Scuola Internazionale Superiore di Studi Avanzati",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Heidi M Feldman",
+    "affiliation": "Stanford University School of Medicine",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Ghislaine Dehaene-Lambertz",
+    "affiliation": "INSERM-CEA Cognitive Neuroimaging Unit",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Frank Keil",
+    "affiliation": "Yale University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Florencia Reali",
+    "affiliation": "Universidad de los Andes",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Ellen Frede",
+    "affiliation": "Acelero Learning",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Elizabeth Spelke",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Derek Lomas",
+    "affiliation": "Human-Computer Interactions Institute at Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Deb Kelemen",
+    "affiliation": "Boston University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie-Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Danielle S. McNamara",
+    "affiliation": "Arizona State University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Antonio Battro",
+    "affiliation": "One Laptop per Child",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": "Centro de Investigación Básica en Psicología, Facultad de Psicología",
+    "country": null,
+    "country_basis": null
+   }
+  ],
+  "organizers": [
+   {
+    "name": "John T. Bruer",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "role": "Steering Comitee",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Susan M. Fitzpatrick",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "role": "Steering Comitee",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Kathryn Hirsh-Pasek",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "role": "Steering Comitee",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Kenneth R. Koedinger",
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "role": "Steering Comitee",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Roediger Roddy",
+    "affiliation": "Washington University in St. Louis",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "role": "Steering Comitee"
+   },
+   {
+    "name": "Mark McDaniel",
+    "affiliation": "Washington University in St. Louis",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "role": "Steering Comitee"
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": "Scuola Internazionale Superiore di Studi Avanzati",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "role": "Steering Comitee",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie-Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "role": "Steering Comitee",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": "Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation",
+    "role": "Steering Comitee"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation",
+    "role": "Steering Comitee"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Brain Institute , Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation",
+    "role": "Steering Comitee"
+   },
+   {
+    "name": "Mitch Nathan",
+    "affiliation": "University of Wisconsin",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "role": "Steering Comitee"
+   },
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": "Centro de Investigación Básica en Psicología , Facultad de Psicología - Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "role": "Organizing Staff 2014",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Juan Valle Lisboa",
+    "affiliation": "Centro de Investigación Básica en Psicología , Facultad de Psicología & Facultad de Ciencias - Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "role": "Organizing Staff 2014",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Camila Zugarramurdi",
+    "affiliation": "Centro de Investigación Básica en Psicología , Facultad de Psicología , Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "role": "Organizing Staff 2014",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Helena Gonzalez",
+    "affiliation": "Núcleo Interdisciplinario de Ciencias Cognitivas & Facultad de Ciencias , Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "role": "Organizing Staff 2014",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Gabriela Fernández",
+    "affiliation": "Centro de Investigación Básica en Psicología , Facultad de Psicología , Universidad de la República",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "role": "Organizing Staff 2014",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Leticia Barros Martinet",
+    "affiliation": "Communication Consultant, web and graphic designer",
+    "country": null,
+    "country_basis": null,
+    "role": "Organizing Staff 2014"
+   }
+  ],
+  "sources": [
+   "2014.laschool4education.com/?q=students",
+   "2014.laschool4education.com/?q=faculty",
+   "2014.laschool4education.com/?q=organizers"
+  ],
+  "notes": "Students: ?q=students has two blocks: 'Alumni' (9), 'Students' (50). Both are recorded; returning alumni carry role='alumni (returning participant)'. The sidebar 'Confirmed speakers' list is faculty and is ignored. Country = the profile 'Country:' field, which appears to be the country of the current institution, not nationality (e.g. Pedro Pinheiro Chagas -> France). Where the field is empty, country is derived from affiliation text if stated. The 50 entries in the 'Students' block match the home page statement 'full scholarships for 50 students and over 40 researchers'. Faculty: ?q=faculty main list (40). Organizers: ?q=organizers (Steering Committee + Organizing Staff 2014)."
+ },
+ "2015": {
+  "students": [
+   {
+    "name": "Roberto Aguirre",
+    "affiliation": "Center for Research on Basic Psychology. Universidad de la Republica. Uruguay.",
+    "country": [
+     "Mexico",
+     "Uruguay"
+    ],
+    "country_basis": "profile_country",
+    "country_raw": "Mexico & Uruguay"
+   },
+   {
+    "name": "Roberto A. Abreu-Mendoza",
+    "affiliation": "Instituto de Neurociencias, Universidad de Guadalajara",
+    "country": "Mexico",
+    "country_basis": "profile_country",
+    "country_raw": "Mexico"
+   },
+   {
+    "name": "Eneko Antón",
+    "affiliation": "Basque Center on Cognition Brain and Language",
+    "country": "Spain",
+    "country_basis": "profile_country",
+    "country_raw": "Spain"
+   },
+   {
+    "name": "Diana Arias Ernst",
+    "affiliation": "Pontificia Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "profile_country",
+    "country_raw": "Chile"
+   },
+   {
+    "name": "Katarina Begus",
+    "affiliation": "Centre for Brain and Cognitive Development, Birkbeck College, University of London, UK",
+    "country": "Slovenia",
+    "country_basis": "profile_country",
+    "country_raw": "Slovenia"
+   },
+   {
+    "name": "Felipe Beijamini",
+    "affiliation": "University of Tuebingen",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Natália Bezerra Mota",
+    "affiliation": "Brain Institute - UFRN - Natal/Brazil",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Ana Manhani Cáceres Assenço",
+    "affiliation": "University of São Paulo",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Cecilia Ines Calero",
+    "affiliation": "Laboratorio de Neurociencia - Universidad Torcuato Di Tella",
+    "country": "Argentina",
+    "country_basis": "profile_country",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Carlos Cevallos",
+    "affiliation": "Université Libre de Bruxelles, Belgium",
+    "country": "Ecuador",
+    "country_basis": "profile_country",
+    "country_raw": "Ecuador"
+   },
+   {
+    "name": "Aurelie Coubart",
+    "affiliation": "France",
+    "country": "France",
+    "country_basis": "profile_country",
+    "country_raw": "France"
+   },
+   {
+    "name": "Valter da Rocha Fernandes",
+    "affiliation": "School of Physical Education and Sport, Universidade Federal do Rio de Janeiro (UFRJ), Neuroscience Exercise Laboratory – LaNEx/UFRJ",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Leonardo da Silva Barbosa",
+    "affiliation": "École Normale Superieure - LSCP",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Sylvia Galvão de Vasconcelos Pinheiro",
+    "affiliation": "Brain Institute - Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Nancy Estévez Pérez",
+    "affiliation": "Brain Development Laboratory, Cuban Neurosciences Centre",
+    "country": "Cuba",
+    "country_basis": "profile_country",
+    "country_raw": "Cuba"
+   },
+   {
+    "name": "Yana Fandakova",
+    "affiliation": "University of California, Davis, USA",
+    "country": "Bulgaria",
+    "country_basis": "profile_country",
+    "country_raw": "Bulgaria"
+   },
+   {
+    "name": "María de los Ángeles Fernández Flecha",
+    "affiliation": "Pontifical Catholic University of Peru",
+    "country": "Peru",
+    "country_basis": "profile_country",
+    "country_raw": "Perú"
+   },
+   {
+    "name": "Alissa Ferry",
+    "affiliation": "International School for Advanced Studies (SISSA)",
+    "country": "United States",
+    "country_basis": "profile_country",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Luca Filippin",
+    "affiliation": "NPI (Paris) / Sissa (Trieste)",
+    "country": "Italy",
+    "country_basis": "profile_country",
+    "country_raw": "Italy"
+   },
+   {
+    "name": "Carolina Soledad Fracchia",
+    "affiliation": "Universidad Nacional de Córdoba",
+    "country": "Argentina",
+    "country_basis": "profile_country",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Max Freeman",
+    "affiliation": "Northwestern University",
+    "country": "United States",
+    "country_basis": "profile_country",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Emily R. Fyfe",
+    "affiliation": "Vanderbilt University",
+    "country": "United States",
+    "country_basis": "profile_country",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Magdalena Gonzalez Olivera",
+    "affiliation": "Private and Public schools and at PSIESTE Neuropsychology Clinic, Uruguay",
+    "country": "Uruguay",
+    "country_basis": "profile_country",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Helena Gonzalez",
+    "affiliation": "Lab. of Neuroscience. Center for Basic Research in Psychology. Interdisciplinary Nucleus in Cognitive Science, Uruguay",
+    "country": "Uruguay",
+    "country_basis": "profile_country",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Camilo Gouet",
+    "affiliation": "Pontificia Universidad Catolica de Chile",
+    "country": "Chile",
+    "country_basis": "profile_country",
+    "country_raw": "Chile"
+   },
+   {
+    "name": "Katarina Gvozdic",
+    "affiliation": "Paragraphe Laboratory - Understanding, Reasoning and Knowledge Acquisition research group; Université Paris 8",
+    "country": "Serbia",
+    "country_basis": "profile_country",
+    "country_raw": "Serbia"
+   },
+   {
+    "name": "Annelise Júlio Costa",
+    "affiliation": "Federal University of Minas Gerais",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Dora Kampis",
+    "affiliation": "Central European University, Budapest",
+    "country": "Hungary",
+    "country_basis": "profile_country",
+    "country_raw": "Hungary"
+   },
+   {
+    "name": "Julia Anne Leonard",
+    "affiliation": "Massachusetts Institute of Technology",
+    "country": "United States",
+    "country_basis": "profile_country",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Suzi Lima",
+    "affiliation": "Universidade Federal do Rio de Janeiro",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Matias Lopez-Rosenfeld",
+    "affiliation": "Argentina",
+    "country": "Argentina",
+    "country_basis": "profile_country",
+    "country_raw": "Argentine"
+   },
+   {
+    "name": "Florencia Mareovich",
+    "affiliation": null,
+    "country": "Argentina",
+    "country_basis": "profile_country",
+    "country_raw": "Argentina"
+   },
+   {
+    "name": "Karen Moreira",
+    "affiliation": "National University of Córdoba, Uruguay",
+    "country": "Uruguay",
+    "country_basis": "profile_country",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Raysil Mosquera Suárez",
+    "affiliation": "Brain Development Laboratory, Cuban Neurosciences",
+    "country": "Cuba",
+    "country_basis": "profile_country",
+    "country_raw": "Cuba"
+   },
+   {
+    "name": "Ricardo Moura",
+    "affiliation": "Federal University of Minas Gerais",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Andreas Obersteiner",
+    "affiliation": "TUM School of Education, Munich, Germany",
+    "country": "Germany",
+    "country_basis": "profile_country",
+    "country_raw": "Germany"
+   },
+   {
+    "name": "Darko Odic",
+    "affiliation": "University of British Columbia",
+    "country": "Canada",
+    "country_basis": "profile_country",
+    "country_raw": "Canada"
+   },
+   {
+    "name": "Carlos Oyanedel Salmerón",
+    "affiliation": "Institute of Medical Psychology and Behavioral Neurobiology, University of Tübingen",
+    "country": "Chile",
+    "country_basis": "profile_country",
+    "country_raw": "Chile"
+   },
+   {
+    "name": "Pedro Pinheiro Chagas",
+    "affiliation": "INSERM-CEA Cognitive Neuroimaging Unit, France",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Francisco Robles Aguirre",
+    "affiliation": "University of Guadalajara",
+    "country": "Mexico",
+    "country_basis": "profile_country",
+    "country_raw": "Mexico"
+   },
+   {
+    "name": "Sinead Rocha",
+    "affiliation": "Centre for Brain and Cognitive Development, Birkbeck College, University of London",
+    "country": "United Kingdom",
+    "country_basis": "profile_country",
+    "country_raw": "United Kingdom"
+   },
+   {
+    "name": "Yuniel Romero Quintana",
+    "affiliation": "Brain Development Laboratory, Cuban Neuroscience Center",
+    "country": "Cuba",
+    "country_basis": "profile_country",
+    "country_raw": "Cuba"
+   },
+   {
+    "name": "Roberta Roque Baradel",
+    "affiliation": "Federal do ABC University",
+    "country": "Brazil",
+    "country_basis": "profile_country",
+    "country_raw": "Brazil"
+   },
+   {
+    "name": "Azzurra Ruggeri",
+    "affiliation": "UC Berkeley / Max Planck Institute for Human Development, Berlin",
+    "country": "Italy",
+    "country_basis": "profile_country",
+    "country_raw": "Italy"
+   },
+   {
+    "name": "Ana Martín Salguero",
+    "affiliation": "CIBPsi and Engineering School, Universidda de la Republica, Uruguay",
+    "country": "Spain",
+    "country_basis": "profile_country",
+    "country_raw": "Spain"
+   },
+   {
+    "name": "Ariel Starr",
+    "affiliation": "Duke University",
+    "country": "United States",
+    "country_basis": "profile_country",
+    "country_raw": "USA"
+   },
+   {
+    "name": "Caitlin Tenison",
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "profile_country",
+    "country_raw": "USA"
+   },
+   {
+    "name": "David Torres Fernández",
+    "affiliation": "Universidad de Iberomérica",
+    "country": "Costa Rica",
+    "country_basis": "profile_country",
+    "country_raw": "Costa Rica"
+   },
+   {
+    "name": "Marlieke van Kesteren",
+    "affiliation": "Stanford University, Stanford, CA",
+    "country": "Netherlands",
+    "country_basis": "profile_country",
+    "country_raw": "Dutch"
+   },
+   {
+    "name": "Camila Zugarramurdi",
+    "affiliation": "BCBL-CIBPsi",
+    "country": "Uruguay",
+    "country_basis": "profile_country",
+    "country_raw": "Uruguay"
+   },
+   {
+    "name": "Gabriela Mariel Zunino",
+    "affiliation": "Instituto de Lingüística- Facultad de Filosofía y Letras - Universidad de Buenos Aires, Argentina",
+    "country": "Argentina",
+    "country_basis": "profile_country",
+    "country_raw": "Argentina"
+   }
+  ],
+  "faculty": [
+   {
+    "name": "Karen Adolph",
+    "affiliation": "New York University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Martha Alibali",
+    "affiliation": "University of Wisconsin Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Steve Barnett",
+    "affiliation": "National Institute for Early Education Research",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Jan Born",
+    "affiliation": "University of Tübingen, Germany",
+    "country": "Germany",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "John Bruer",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Elizabeth Brannon",
+    "affiliation": "Duke University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": "UC Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Susan Carey",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Ghislaine Dehaene",
+    "affiliation": "INSERM-CEA Cognitive Neuroimaging Unit",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Stanislas Dehaene",
+    "affiliation": "Collège de France / INSERM-CEA",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Esther Duflo",
+    "affiliation": "MIT, Department of economics",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Lisa Feigenson",
+    "affiliation": "Johns Hopkins University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Susan Fitzpatrick",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Ellen Frede",
+    "affiliation": "Acelero Learning",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Gyorgy Gergely",
+    "affiliation": "Central European University",
+    "country": "Hungary",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Hungary"
+    ]
+   },
+   {
+    "name": "Justin Halberda",
+    "affiliation": "The Johns Hopkins University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Takao Hensch",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Kathy Hirsh Pasek",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Frank Keil",
+    "affiliation": "Yale University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie-Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Heikki Lyytinen",
+    "affiliation": "University of Jyväskylä",
+    "country": "Finland",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": "Centro de Investigación Básica en Psicología, Facultad de Psicología",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Roberta Michnick Golinkoff",
+    "affiliation": "University of Delaware",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Orsolya Koos",
+    "affiliation": "Hungarian Academy of Sciences",
+    "country": "Hungary",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": "Scuola Internazionale Superiore di Studi Avanzati",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Mitchel Nathan",
+    "affiliation": "University of Wisconsin-Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marina Nespor",
+    "affiliation": "SISSA Trieste",
+    "country": "Italy",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Amy Ogan",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": "Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Steven Petersen",
+    "affiliation": "Washington University in St. Louis",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Brain Institute, Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Bethany Rittle-Johnson",
+    "affiliation": "Vanderbilt University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Neuroscience Laboratory, Universidad Torcuato Di Tella",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Elizabeth Spelke",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Sidney Strauss",
+    "affiliation": "Center for Academic Studies, Or Yehuda, Israel;, Tel Aviv University, Tel Aviv, Israel",
+    "country": "Israel",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sergei Soares",
+    "affiliation": "Instituto de Investigación Económica Aplicada de Brasil (IPEA)",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ricardo Uauy",
+    "affiliation": "Universidad de Chile & Pontificia Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Juan Valle Lisboa",
+    "affiliation": "Centro de Investigación Básica en Psicología, Facultad de Psicología & Facultad de Ciencias",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Janet Werker",
+    "affiliation": "The University of British Columbia",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Tom Wyman",
+    "affiliation": "Mary Institute and St. Louis Country Day School",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Fei Xu",
+    "affiliation": "UC Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   }
+  ],
+  "organizers": [
+   {
+    "name": "John T. Bruer",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Susan M. Fitzpatrick",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Kathryn Hirsh-Pasek",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Frank Keil",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Kenneth R. Koedinger",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Mark McDaniel",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Mitch Nathan",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Roddy Roediger",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Juan Valle Lisboa",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   }
+  ],
+  "sources": [
+   "2015.laschool4education.com/students-2015/",
+   "2015.laschool4education.com/faculty/",
+   "2015.laschool4education.com/faculty/alejandro-maiche/",
+   "2015.laschool4education.com/faculty/amy-ogan/",
+   "2015.laschool4education.com/faculty/bethany-rittle-johnson/",
+   "2015.laschool4education.com/faculty/david-klahr/",
+   "2015.laschool4education.com/faculty/elizabeth-brannon-2/",
+   "2015.laschool4education.com/faculty/elizabeth-spelke/",
+   "2015.laschool4education.com/faculty/ellen-frede/",
+   "2015.laschool4education.com/faculty/esther-duflo/",
+   "2015.laschool4education.com/faculty/fei-xu/",
+   "2015.laschool4education.com/faculty/frank-keil/",
+   "2015.laschool4education.com/faculty/ghislaine-dehaene/",
+   "2015.laschool4education.com/faculty/gyorgy-gergely/",
+   "2015.laschool4education.com/faculty/heikki-lyytinen/",
+   "2015.laschool4education.com/faculty/jacques-mehler/",
+   "2015.laschool4education.com/faculty/jan-born/",
+   "2015.laschool4education.com/faculty/janet-werker/",
+   "2015.laschool4education.com/faculty/john-bruer/",
+   "2015.laschool4education.com/faculty/juan-valle-lisboa/",
+   "2015.laschool4education.com/faculty/justin-halberda/",
+   "2015.laschool4education.com/faculty/karen-adolph/",
+   "2015.laschool4education.com/faculty/karhy-hirsh-pasek/",
+   "2015.laschool4education.com/faculty/lisa-feigenson/",
+   "2015.laschool4education.com/faculty/marcela-pena/",
+   "2015.laschool4education.com/faculty/mariano-sigman/",
+   "2015.laschool4education.com/faculty/marina-nespor/",
+   "2015.laschool4education.com/faculty/martha-alibali/",
+   "2015.laschool4education.com/faculty/mitchel-nathan/",
+   "2015.laschool4education.com/faculty/orsolya-koos/",
+   "2015.laschool4education.com/faculty/ricardo-uauy/",
+   "2015.laschool4education.com/faculty/roberta-michnick-golinkoff/",
+   "2015.laschool4education.com/faculty/sergei-suarez/",
+   "2015.laschool4education.com/faculty/sidarta-ribeiro/",
+   "2015.laschool4education.com/faculty/sidney-strauss/",
+   "2015.laschool4education.com/faculty/silvia-bunge/",
+   "2015.laschool4education.com/faculty/stanislas-dehaene/",
+   "2015.laschool4education.com/faculty/steve-barnett/",
+   "2015.laschool4education.com/faculty/steve-peteren/",
+   "2015.laschool4education.com/faculty/susan-carey/",
+   "2015.laschool4education.com/faculty/susan-fitzpatrick/",
+   "2015.laschool4education.com/faculty/takao-hensch/",
+   "2015.laschool4education.com/faculty/tom-wyman/",
+   "2015.laschool4education.com/index.html?p=1348.html",
+   "2015.laschool4education.com/index.html?p=1354.html",
+   "2015.laschool4education.com/index.html?p=1356.html",
+   "2015.laschool4education.com/index.html?p=1358.html",
+   "2015.laschool4education.com/index.html?p=1361.html",
+   "2015.laschool4education.com/index.html?p=1363.html",
+   "2015.laschool4education.com/index.html?p=1368.html",
+   "2015.laschool4education.com/index.html?p=1373.html",
+   "2015.laschool4education.com/index.html?p=1375.html",
+   "2015.laschool4education.com/index.html?p=1379.html",
+   "2015.laschool4education.com/index.html?p=1387.html",
+   "2015.laschool4education.com/index.html?p=1389.html",
+   "2015.laschool4education.com/index.html?p=1391.html",
+   "2015.laschool4education.com/index.html?p=1393.html",
+   "2015.laschool4education.com/index.html?p=1395.html",
+   "2015.laschool4education.com/index.html?p=1398.html",
+   "2015.laschool4education.com/index.html?p=1409.html",
+   "2015.laschool4education.com/index.html?p=1411.html",
+   "2015.laschool4education.com/index.html?p=1413.html",
+   "2015.laschool4education.com/index.html?p=1415.html",
+   "2015.laschool4education.com/index.html?p=1417.html",
+   "2015.laschool4education.com/index.html?p=1419.html",
+   "2015.laschool4education.com/index.html?p=1421.html",
+   "2015.laschool4education.com/index.html?p=1427.html",
+   "2015.laschool4education.com/index.html?p=1429.html",
+   "2015.laschool4education.com/index.html?p=1437.html",
+   "2015.laschool4education.com/index.html?p=1439.html",
+   "2015.laschool4education.com/index.html?p=1441.html",
+   "2015.laschool4education.com/index.html?p=1443.html",
+   "2015.laschool4education.com/index.html?p=1445.html",
+   "2015.laschool4education.com/index.html?p=1449.html",
+   "2015.laschool4education.com/index.html?p=1451.html",
+   "2015.laschool4education.com/index.html?p=1786.html",
+   "2015.laschool4education.com/student2015post/alissa-ferry/",
+   "2015.laschool4education.com/student2015post/andreas-obersteiner/",
+   "2015.laschool4education.com/student2015post/caitlin-tenison/",
+   "2015.laschool4education.com/student2015post/cecilia-ines-calero/",
+   "2015.laschool4education.com/student2015post/darko-odic/",
+   "2015.laschool4education.com/student2015post/diana-arias-ernst/",
+   "2015.laschool4education.com/student2015post/emily-r-fyfe/",
+   "2015.laschool4education.com/student2015post/felipe-beijamini/index.html",
+   "2015.laschool4education.com/student2015post/florencia-mareovich/index.html",
+   "2015.laschool4education.com/student2015post/francisco-abelardo-robles-aguirre/index.html",
+   "2015.laschool4education.com/student2015post/gabriela-mariel-zunino/index.html",
+   "2015.laschool4education.com/student2015post/leonardo-da-silva-barbosa/",
+   "2015.laschool4education.com/student2015post/marlieke-van-kesteren/",
+   "2015.laschool4education.com/student2015post/max-freeman/",
+   "2015.laschool4education.com/student2015post/pedro-pinheiro-chagas/",
+   "2015.laschool4education.com/student2015post/raysil-mosquera-suarezcenter/",
+   "2015.laschool4education.com/student2015post/sylvia-galvao-de-vasconcelos-pinheiro/",
+   "2015.laschool4education.com/student2015post/yuniel-romero-quintana/",
+   "2015.laschool4education.com/organizers/"
+  ],
+  "notes": "Students: students-2015/ lists 51 names although its text says 'we selected only 52 students from 392 excellent applications' (one selected student is not listed, or the text was not updated). Country: 51 of 51 students have an archived profile page (student2015post/<slug>/ or ?p=<id>) ending with a bare country line (e.g. Yana Fandakova, UC Davis -> Bulgaria), which looks like nationality/origin; others derive from affiliation if stated. Faculty: faculty/ list (41). Profile pages also exist for Andrew N. Meltzoff and Patricia Kuhl, who are NOT on the faculty list page and are excluded. Organizers: organizers/ shows only the Steering Committee (no local staff names). The map icons on that page are not used for country. alumni/ ('Ancient Participants') is a merged 2011-2014 list without years; used only for cross-checks, not as a roster."
+ },
+ "2016": {
+  "students": [
+   {
+    "name": "Felipe Aedo Jury",
+    "affiliation": "Centre de Recherche Cerveau & Cognition – CNRS",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Marcus Vinicius Alves",
+    "affiliation": "Universidade Federal de Sao Paulo (UNIFESP)/ Universidade Ibirapuera (UNIB)",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Valeska Amor",
+    "affiliation": "Cuban Neuroscience Center",
+    "country": "Cuba",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Valentina Borghesani",
+    "affiliation": "UPMC – Université Pierre et Marie Curie; UNICOG – Cognitive Neuroimaging Unit, INSERM; CIMeC – Center for Mind/Brain Sciences, University of Trento",
+    "country": [
+     "Italy",
+     "France"
+    ],
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Guilherme Brockington",
+    "affiliation": "Federal University of São Paulo",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Geiser Chalco Challco",
+    "affiliation": "ICMC/USP",
+    "country": "Brazil",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Brazil"
+    ]
+   },
+   {
+    "name": "Caron Clark",
+    "affiliation": "University of ARizona",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Eliza Congdon",
+    "affiliation": "University of Chicago",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Aurelie Coubart",
+    "affiliation": "Paragraphe Laboratory – University Paris 8",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ido Davidesco",
+    "affiliation": "New York University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Hernán Delgado",
+    "affiliation": "Facultad de Psicología y Facultad de Ciencias, Universidad de la República, Uruguay.",
+    "country": "Uruguay",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Moira Dillon",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Brianna Doherty",
+    "affiliation": "University of Oxford",
+    "country": "United Kingdom",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Milad Ekramnia",
+    "affiliation": "PhD Student",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Nancy Estévez Pérez",
+    "affiliation": "Cuban Neurosciences Center",
+    "country": "Cuba",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Diego Fernandez Slezak",
+    "affiliation": "Universidad de Buenos Aires",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Max Freeman",
+    "affiliation": "Northwestern University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Renata Fujii",
+    "affiliation": "Brain Institute of Federal University of Rio Grande do Norte UFRN",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Carolina Gattei",
+    "affiliation": "CONICET – Universidad Torcuato Di Tella",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Federico Giovannetti",
+    "affiliation": "UNA (Unidad de Neurobiología Aplicada – Applied Neurobiology Unit)",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Maria Luz Gonzalez Gadea",
+    "affiliation": "Institute of Cognitive Neurology (INECO) & National Scientific and Technical Research Council (CONICET).",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "José González-Brenes",
+    "affiliation": "Pearson",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Zachary Hawes",
+    "affiliation": "University of Western Ontario",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mikolaj Hernik",
+    "affiliation": "Central European University",
+    "country": "Hungary",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Hungary"
+    ]
+   },
+   {
+    "name": "Seiji Isotani",
+    "affiliation": "University of São Paulo",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Nishant K Narayanan",
+    "affiliation": "Dept. of Germanic Studies, School of European Languages, English and Foreign Languages University, Hyderabad",
+    "country": "India",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "India"
+    ]
+   },
+   {
+    "name": "Claire Kabdebon",
+    "affiliation": "Cognitive Neuroimaging Unit, CEA DSV/I2BM, INSERM, Université Paris-Saclay, NeuroSpin Center",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Dora Kampis",
+    "affiliation": "Central European University",
+    "country": "Hungary",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Hungary"
+    ]
+   },
+   {
+    "name": "Naama Katzin",
+    "affiliation": "Ben-Gurion University",
+    "country": "Israel",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Israel"
+    ]
+   },
+   {
+    "name": "Azizuddin Khan",
+    "affiliation": "Department of Psychology, University of Cuenca, Ecuador. AND Indian Institute of Technology Bombay, India",
+    "country": [
+     "India",
+     "Ecuador"
+    ],
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Nimrod Levin",
+    "affiliation": "Hebrew University of Jerusalem",
+    "country": "Israel",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Derek Lomas",
+    "affiliation": "UC San Diego",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Luciana Lucchina",
+    "affiliation": "Argentinian Ministry of Education",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Katerina Lukasova",
+    "affiliation": "Medicine Faculty, University of São Paulo and Psychology Faculty, University Cruzeiro do Sul, Sao Paulo, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ian Lyons",
+    "affiliation": "University of Western Ontario",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Hanna Marno",
+    "affiliation": "International School for Advanced Studies – SISSA",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Emanuel Cristian Mora Macías",
+    "affiliation": "Havana University",
+    "country": "Cuba",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Cuba"
+    ]
+   },
+   {
+    "name": "Natália Mota",
+    "affiliation": "Brain Institute – UFRN",
+    "country": "Brazil",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Brazil"
+    ]
+   },
+   {
+    "name": "Luis Munoz-Rubke",
+    "affiliation": "1. Cognitive Science Program, 2. Program in Neuroscience, 3. Department of Statistics. Indiana University Bloomington",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Veronica Nin",
+    "affiliation": "CIBPsi-Facultad de Psicología-UdelaR",
+    "country": "Uruguay",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Uruguay"
+    ]
+   },
+   {
+    "name": "Cassandra Potier Watkins",
+    "affiliation": "Unicog, Cognitive Neuroimaging Unit, CEA, INSERM, Université Paris-Sud, Université Paris-Saclay, NeuroSpin, Under the direction of Stanislas Dehaene",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Jessica Rodrigues",
+    "affiliation": "University of Delaware",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Azzurra Ruggeri",
+    "affiliation": "UC Berkeley and Max Planck Institute for Human Development, Berlin",
+    "country": [
+     "United States",
+     "Germany"
+    ],
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Larissa Salvador",
+    "affiliation": "Federal University of Minas Gerais",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Emmanuel Trouche",
+    "affiliation": "CNRS – L2C2",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Ana Mafalda Vicente",
+    "affiliation": "Champalimaud Neuroscience Programme",
+    "country": "Portugal",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Portugal"
+    ]
+   },
+   {
+    "name": "Sophia Vinci-Booher",
+    "affiliation": "Indiana University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Romina Vivaldi",
+    "affiliation": "Consejo Nacional de Investigaciones Científicas y Técnicas – CONICET",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Anna Waismeyer",
+    "affiliation": "Institute for Learning & Brain Sciences, University of Washington",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Asier Zarraga",
+    "affiliation": "BCBL",
+    "country": "Spain",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Spain"
+    ]
+   }
+  ],
+  "faculty": [
+   {
+    "name": "Paulo Blikstein",
+    "affiliation": "Stanford University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "John Bruer",
+    "affiliation": "Consultant, McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": "University of California at Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Stanislas Dehaene",
+    "affiliation": "Collège de France/INSERM/CEA",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ghislaine Dehaene-Lambertz",
+    "affiliation": "CNRS",
+    "country": "France",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "France"
+    ]
+   },
+   {
+    "name": "Anna Fisher",
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Susan Fitzpatrick",
+    "affiliation": "James S McDonnell Fdn",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Simona Ghetti",
+    "affiliation": "University of California, Davis",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Roberta Golinkoff",
+    "affiliation": "University of Delaware",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Diego Golombek",
+    "affiliation": "Universidad Nacional de Quilmes / CONICET",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Diane Halpern",
+    "affiliation": "Claremont McKenna College, Emerita",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Kathy Hirsh-Pasek",
+    "affiliation": "Temple University and Brookings Institution",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Susanne Jaeggi",
+    "affiliation": "University of California, Irvine",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Frank Keil",
+    "affiliation": "Yale University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Ken Koedinger",
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Sebastián Lipina",
+    "affiliation": "Unidad de Neurobiología Aplicada (UNA, CEMIC-CONICET)",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Soo-Siang Lim",
+    "affiliation": "US National Science Foundation",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": "CIBPsi, Centro de Investigación Básica en Psicología-Uruguay",
+    "country": "Uruguay",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": "ERC – PASCAL – SISSA",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Mitchell Nathan",
+    "affiliation": "University of Wisconsin, Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marina Nespor",
+    "affiliation": "ERC PASCAL – SISSA",
+    "country": "Italy",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Italy"
+    ]
+   },
+   {
+    "name": "Elena Pasquinelli",
+    "affiliation": "Fondation la main à la pâte, Paris, France & Institut jean Nicod-Département d’études cognitives, ENS, Paris France",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Instituto do Cérebro, Universidade Federal do Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Universidad Torcuato Di Tella",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Elizabeth Spelke",
+    "affiliation": "Harvard University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Sidney Strauss",
+    "affiliation": "Tel Aviv Iniversity",
+    "country": "Israel",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Kimberly Tanner",
+    "affiliation": "San Francisco State University",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Juan Valle-Lisboa",
+    "affiliation": "Universidad de la República, Uruguay",
+    "country": "Uruguay",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Tom Wyman",
+    "affiliation": "Mary Institute and Saint Louis Country Day School (MICDS)",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Orit Zaslavsky",
+    "affiliation": "New York University and the Technion-Israel Institute of Technology",
+    "country": [
+     "United States",
+     "Israel"
+    ],
+    "country_basis": "affiliation"
+   }
+  ],
+  "organizers": [
+   {
+    "name": "Andrea P. Goldin",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Local Organizers"
+   },
+   {
+    "name": "Cecilia I. Calero",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Local Organizers"
+   },
+   {
+    "name": "Diego de la Hera",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Local Team Members"
+   },
+   {
+    "name": "Matías Lopez-Rosenfeld",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Local Team Members"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Local Team Members"
+   },
+   {
+    "name": "John T. Bruer",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Susan M. Fitzpatrick",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Kathryn Hirsh-Pasek",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Frank Keil",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Kenneth R. Koedinger",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Mark McDaniel",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Jacques Mehler",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Mitch Nathan",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Roddy Roediger",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   },
+   {
+    "name": "Juan Valle Lisboa",
+    "affiliation": null,
+    "country": null,
+    "country_basis": null,
+    "role": "Steering Committee"
+   }
+  ],
+  "sources": [
+   "2016.laschool4education.com/?page_id=619",
+   "2016.laschool4education.com/?page_id=459",
+   "2016.laschool4education.com/?page_id=67"
+  ],
+  "notes": "Students: ?page_id=619 (50). Affiliation only; country derived from affiliation text where stated, else null. Faculty: ?page_id=459 (31). Organizers: ?page_id=67 (local organizers, local team, steering committee). The 2018 site's students-2/ and faculty/ pages are copies of these 2016 pages (WordPress migration, dated 2016-02) and are not 2018 data."
+ },
+ "2018": {
+  "students": [
+   {
+    "name": "Marie Amalric",
+    "affiliation": "University of Rochester, USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Maria Mercedes Arredondo",
+    "affiliation": "University of British Columbia, Canada",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Patricia Bado",
+    "affiliation": "Universidade Federal do Rio de Janeiro, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Silmara Batistela",
+    "affiliation": "Universidade Federal de São Paulo, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Felipe Beijamini",
+    "affiliation": "Federal University of Fronteira Sul, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Lorie-Marlène Brault",
+    "affiliation": "University of Quebec in Montreal, Canada",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Garvin Brod",
+    "affiliation": "German Institute for International Educational Research, Germany",
+    "country": "Germany",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Andres S. Bustamante",
+    "affiliation": "Temple University, USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ido Davidesco",
+    "affiliation": "New York University, USA",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Diego de la Hera",
+    "affiliation": "Universidad Torcuato Di Tella, Argentina",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Laura Edwards",
+    "affiliation": "USA",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Nancy Estévez Pérez",
+    "affiliation": "Centro de Neurociencias de Cuba",
+    "country": "Cuba",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Chrissie Ferreira de Carvalho",
+    "affiliation": "Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "María Fernández Flecha",
+    "affiliation": "Pontificia Universidad Católica del Perú",
+    "country": "Peru",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Clément François",
+    "affiliation": "University of Barcelona, Spain",
+    "country": "Spain",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ana Flo",
+    "affiliation": "NeuroSpin, France",
+    "country": "France",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Max Freeman",
+    "affiliation": "Northwestern University, USA",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Lucas Gago",
+    "affiliation": "Universidad de Buenos Aires, Argentina",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mahayana Godoy",
+    "affiliation": "Federal University of Rio Grande do Norte, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Camilo Gouet",
+    "affiliation": "Pontificia Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Zeus Gracia Tabuenca",
+    "affiliation": "Universidad Nacional Autónoma de México",
+    "country": "Mexico",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Zachary Hawes",
+    "affiliation": "Western University, Canada",
+    "country": "Canada",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Maria Julia Hermida",
+    "affiliation": "CEMIC-CONICET, Argentina",
+    "country": "Argentina",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Julia Leonard",
+    "affiliation": "Massachusetts Institute of Technology, USA",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Júlia Lopes Silva",
+    "affiliation": "Universidade Federal de Minas Gerais, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Hanna Marno",
+    "affiliation": "Central European University, Hungary",
+    "country": "Hungary",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Cindy Mels",
+    "affiliation": "National Institute of Educational Evaluation, Uruguay",
+    "country": "Uruguay",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Rebecca Merkley",
+    "affiliation": "Western University, Canada",
+    "country": "Canada",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Rodrigo Montefusco",
+    "affiliation": "Universidad Austral de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ricardo Moura",
+    "affiliation": "University of Brasilia, Brazil",
+    "country": "Brazil",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Pedro Pinheiro-Chagas",
+    "affiliation": "Stanford University, USA",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Rodrigo Riveros",
+    "affiliation": "University of Southern California, USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Yuniel Romero Quintana",
+    "affiliation": "Centro de Neurociencias de Cuba",
+    "country": "Cuba",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Azzurra Ruggeri",
+    "affiliation": "Max-Planck Institute for Human Development, Germany",
+    "country": "Germany",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Ariel Starr",
+    "affiliation": "UC Berkeley, USA",
+    "country": "United States",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Angel Javier Tabullo",
+    "affiliation": "INCIHUSA, CONICET, Argentina",
+    "country": "Argentina",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Marlieke van Kesteren",
+    "affiliation": "Vrije Universiteit Amsterdam, The Netherlands",
+    "country": "Netherlands",
+    "country_basis": "affiliation",
+    "alumni": true
+   },
+   {
+    "name": "Natalia Vélez",
+    "affiliation": "Stanford University, USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Santiago Vernucci",
+    "affiliation": "Universidad Nacional de Mar del Plata, Argentina",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Xiao-Fei Yang",
+    "affiliation": "University of Southern California, USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Darren Yeo",
+    "affiliation": "Vanderbilt University, USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   }
+  ],
+  "faculty": [
+   {
+    "name": "Pooja K. Agarwal",
+    "affiliation": "Assistant Professor, Cognitive Scientist, & Founder of RetrievalPractice.org",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Daniel Ansari",
+    "affiliation": "Western University",
+    "country": "Canada",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Canada"
+    ]
+   },
+   {
+    "name": "John Bruer",
+    "affiliation": "James S. McDonnell Foundation",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Silvia Bunge",
+    "affiliation": "UC Berkeley",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Cecilia Calero",
+    "affiliation": "Universidad Torcuato di Tella. Argentina",
+    "country": "Argentina",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Ghislane Dehaene Lambertz",
+    "affiliation": "Cognitive Neuroimaging Lab",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Stanislas Dehaene",
+    "affiliation": "Cognitive Neuroimaging Lab",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Kathy Hirsh-Pasek",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Mary Helen Immordino-Yang",
+    "affiliation": "University of Southern California",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Celeste Kidd",
+    "affiliation": "University of Rochester, USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "David Klahr",
+    "affiliation": "Carnegie-Mellon University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Alejandro Maiche",
+    "affiliation": "Centro de Investigación Básica en Psicología, Facultad de Psicología & Facultad de Ciencias",
+    "country": null,
+    "country_basis": null
+   },
+   {
+    "name": "Bruce McCandliss",
+    "affiliation": "Stanford University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Mitchell Nathan",
+    "affiliation": "University of Wisconsin-Madison",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Nora Newcombe",
+    "affiliation": "Temple University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Christophe Pallier",
+    "affiliation": "INSERM-CEA, France",
+    "country": "France",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Josh Pasek",
+    "affiliation": "University of Michigan",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Marcela Peña",
+    "affiliation": "Universidad Católica de Chile",
+    "country": "Chile",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Steven T. Piantadosi",
+    "affiliation": "University of Rochester USA",
+    "country": "United States",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Sidarta Ribeiro",
+    "affiliation": "Federal University of Rio Grande do Norte",
+    "country": "Brazil",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Mariano Sigman",
+    "affiliation": "Universidad Torcuato Di Tella",
+    "country": "Argentina",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "Argentina"
+    ]
+   },
+   {
+    "name": "Simon Sommer",
+    "affiliation": "Jacobs Foundation, Switzerland",
+    "country": "Switzerland",
+    "country_basis": "affiliation"
+   },
+   {
+    "name": "Nick Turk-Browne",
+    "affiliation": "Yale University",
+    "country": "United States",
+    "country_basis": "affiliation_institution",
+    "country_from_institution_table": [
+     "United States"
+    ]
+   },
+   {
+    "name": "Juan Valle Lisboa",
+    "affiliation": "Centro de Investigación Básica en Psicología, Facultad de Psicología & Facultad de Ciencias",
+    "country": null,
+    "country_basis": null
+   }
+  ],
+  "organizers": [],
+  "sources": [
+   "2018.laschool4education.com/students-2018/",
+   "2018.laschool4education.com/faculty-2/",
+   "2018.laschool4education.com/organizers-2/"
+  ],
+  "notes": "Students: students-2018/ (41; 21 marked 'ALUMNI' = attended an earlier edition). Country derived from affiliation text (most entries end with a country). Faculty: faculty-2/ ('Faculty Members', posted 2018-04-09) (24). The 2018 site's faculty/ and students-2/ pages are 2016 copies and are ignored. Organizers: organizers-2/ lists only institutions (logos), no names."
+ }
+}

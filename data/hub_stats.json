@@ -1,0 +1,190 @@
+{
+ "unique_students": 282,
+ "unique_faculty": 127,
+ "countries_total": 34,
+ "summary": "282 students and 127 faculty took part across the seven schools. 46 students came to more than one school.",
+ "caption": "Counts come from the student and faculty lists on each website. Most years record the country of the student's institution rather than nationality, so country counts are approximate.",
+ "countries_caption": "Number of students per country, counting each person once (34 countries).",
+ "years": {
+  "2011": {
+   "students": 44,
+   "faculty": 34,
+   "student_countries": 20,
+   "note": "Nationality, as listed on the site"
+  },
+  "2012": {
+   "students": 49,
+   "faculty": 32,
+   "student_countries": null,
+   "note": "Names from the Journal Club groups; no countries recorded"
+  },
+  "2013": {
+   "students": 51,
+   "faculty": 42,
+   "student_countries": 16,
+   "note": "Country of each student's institution"
+  },
+  "2014": {
+   "students": 59,
+   "faculty": 40,
+   "student_countries": 19,
+   "note": "Includes 9 returning students; country as listed"
+  },
+  "2015": {
+   "students": 51,
+   "faculty": 41,
+   "student_countries": 21,
+   "note": "Country as listed on each profile"
+  },
+  "2016": {
+   "students": 50,
+   "faculty": 31,
+   "student_countries": 16,
+   "note": "Country of each student's institution"
+  },
+  "2018": {
+   "students": 41,
+   "faculty": 24,
+   "student_countries": 14,
+   "note": "Country of each student's institution"
+  }
+ },
+ "countries": [
+  [
+   "United States",
+   49
+  ],
+  [
+   "Brazil",
+   41
+  ],
+  [
+   "Argentina",
+   28
+  ],
+  [
+   "Uruguay",
+   17
+  ],
+  [
+   "France",
+   13
+  ],
+  [
+   "Chile",
+   12
+  ],
+  [
+   "Italy",
+   11
+  ],
+  [
+   "Canada",
+   9
+  ],
+  [
+   "Germany",
+   8
+  ],
+  [
+   "Spain",
+   8
+  ],
+  [
+   "Cuba",
+   7
+  ],
+  [
+   "Mexico",
+   7
+  ],
+  [
+   "United Kingdom",
+   7
+  ],
+  [
+   "Hungary",
+   6
+  ],
+  [
+   "Portugal",
+   4
+  ],
+  [
+   "Ecuador",
+   3
+  ],
+  [
+   "Israel",
+   3
+  ],
+  [
+   "Netherlands",
+   3
+  ],
+  [
+   "Costa Rica",
+   2
+  ],
+  [
+   "India",
+   2
+  ],
+  [
+   "Peru",
+   2
+  ],
+  [
+   "Poland",
+   2
+  ],
+  [
+   "Australia",
+   1
+  ],
+  [
+   "Bulgaria",
+   1
+  ],
+  [
+   "China",
+   1
+  ],
+  [
+   "Dominican Republic",
+   1
+  ],
+  [
+   "Finland",
+   1
+  ],
+  [
+   "Philippines",
+   1
+  ],
+  [
+   "Romania",
+   1
+  ],
+  [
+   "Serbia",
+   1
+  ],
+  [
+   "Slovenia",
+   1
+  ],
+  [
+   "South Africa",
+   1
+  ],
+  [
+   "South Korea",
+   1
+  ],
+  [
+   "Switzerland",
+   1
+  ]
+ ]
+}

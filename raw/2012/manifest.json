@@ -41,11 +41,13 @@
  },
  "2012.laschool4education.com/?q=panel/scientific": {
   "ok": true,
-  "timestamp": "20190716045236",
+  "timestamp": "20120107105749",
   "original": "http://2012.laschool4education.com/?q=panel/scientific",
   "mimetype": "text/html",
   "local": "index__q=panel_scientific_00e64b.html",
-  "size": 8735
+  "size": 11991,
+  "supplement": true,
+  "source": "http://www.laschool4education.com:80/?q=panel/scientific"
  },
  "2012.laschool4education.com/?q=user": {
   "ok": true,
@@ -974,5 +976,15 @@
   "mimetype": "text/css",
   "local": "sites/all/themes/sky/style.css",
   "size": 35408
+ },
+ "2012.laschool4education.com/?q=node/14": {
+  "ok": true,
+  "timestamp": "20120107105717",
+  "original": "http://2012.laschool4education.com/?q=node/14",
+  "mimetype": "text/html",
+  "local": "index__q=node_14_7c44b2.html",
+  "size": 8626,
+  "supplement": true,
+  "source": "http://www.laschool4education.com:80/?q=node/14"
  }
 }

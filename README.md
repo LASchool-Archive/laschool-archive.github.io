@@ -30,7 +30,9 @@ send them to one of the organizers.
 ```sh
 ./scripts/fetch_all.sh            # download every capture into raw/<edition>/ (slow: archive.org rate limits)
 python3 scripts/build_site.py --fetch-missing   # rewrite links into docs/<edition>/, recover referenced files
-python3 scripts/build_hub.py      # landing page and photo galleries
+python3 scripts/supplement_2012.py               # add early-2012 main-domain pages to the 2012 edition
+python3 scripts/extract_rosters.py && python3 scripts/make_hub_stats.py   # students and faculty -> data/
+python3 scripts/build_hub.py      # landing page, people page and photo galleries
 ```
 
 - `scripts/fetch_wayback.py` takes the newest good capture of every URL, skipping parking and spam pages.
