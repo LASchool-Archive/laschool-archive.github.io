@@ -16,28 +16,28 @@ STATS = os.path.join(ROOT, "data", "hub_stats.json")
 EDITIONS = [
     dict(year="2011", nth="1st", place="San Pedro de Atacama", country="Chile", dates="7–18 March 2011",
          host="Centro de Investigación Avanzada en Educación, Universidad de Chile",
-         cover="docs/image/school/10110310114628.jpg"),
+         logo="www/imag/logo.jpg", logo_bg="#ffffff"),
     dict(year="2012", nth="2nd", place="El Calafate, Patagonia", country="Argentina", dates="5–16 March 2012",
          host="Laboratorio de Neurociencia Integrativa, Universidad de Buenos Aires",
-         cover=("2015", "wp-content/uploads/2014/10/argentina3-1024x768.jpg")),
+         logo="sites/2012.laschool4education.com/files/sky_logo.png", logo_bg="#c01818"),
     dict(year="2013", nth="3rd", place="Itacaré, Bahia", country="Brazil", dates="4–15 March 2013",
          host="Brain Institute of the Federal University of Rio Grande do Norte and the Brazilian Society "
               "for Neuroscience and Behavior",
-         cover="sites/2013.laschool4education.com/files/dfslezak/Itacaré2.jpg"),
+         logo="sites/2013.laschool4education.com/files/sky_logo.png", logo_bg="#2b8a30"),
     dict(year="2014", nth="4th", place="Punta del Este", country="Uruguay", dates="10–22 March 2014",
          host="Centro de Investigación Básica en Psicología, Facultad de Ciencias and Núcleo Interdisciplinario "
               "en Ciencias Cognitivas, Universidad de la República",
-         cover=("2015", "wp-content/uploads/2014/10/uruguay13-1024x684.jpg")),
+         logo="sites/all/themes/laschooll2014/logo.png", logo_bg="#259b6b"),
     dict(year="2015", nth="5th", place="San Pedro de Atacama", country="Chile", dates="9–19 March 2015",
          host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
-         cover=None),
-    dict(year="2016", nth="6th", place="An estancia near Buenos Aires", country="Argentina",
+         logo="_external/192.185.168.249/~laschool/wp-content/uploads/2014/10/logo1.png", logo_bg="#f4f4f4"),
+    dict(year="2016", nth="6th", place="Near Buenos Aires", country="Argentina",
          dates="7–18 March 2016",
          host="Neuroscience Laboratory, Universidad Torcuato Di Tella",
-         cover=None),
+         logo="wp-content/uploads/2015/07/rect6425.png", logo_bg="#333333"),
     dict(year="2018", nth="7th", place="Termas El Corazón", country="Chile", dates="17–22 June 2018",
          host="Cognitive Neuroscience Laboratory, Pontificia Universidad Católica de Chile",
-         cover=None),
+         logo="wp-content/uploads/2017/09/laschool_logo.png", logo_bg="#f4f4f4"),
 ]
 for e in EDITIONS:
     e.setdefault("raw", e["year"])
@@ -142,9 +142,9 @@ def masthead(root, nav=True):
   </nav>"""
     return f"""<header class="masthead">
   <a href="{root}index.html" class="brand">
-    <img src="{root}assets/logo.png" alt="LASchool logo" width="104" height="100">
-    <span class="name">Latin American School for Education,<br>Cognitive and Neural Sciences</span>
-    <span class="span">2011–2018</span>
+    <img src="{root}assets/logo.png" alt="" width="58" height="56">
+    <span class="words"><span class="name">LASchool archive</span>
+    <span class="span">Latin American School for Education, Cognitive and Neural Sciences · 2011–2018</span></span>
   </a>{bar}
 </header>
 """
@@ -203,30 +203,29 @@ def build_index(stats, st):
         y, out = e["year"], e["out"]
         built = os.path.exists(os.path.join(SITE, out, "index.html"))
         n_pages, n_photos = stats[y]
-        cov = (out, e["cover"]) if isinstance(e["cover"], str) else e["cover"]
-        if cov and os.path.exists(os.path.join(SITE, *cov)):
-            cover = f'<img src="{href(*cov)}" alt="" loading="lazy">'
+        # Each card shows the logo that year's website used.
+        if os.path.exists(os.path.join(SITE, out, e["logo"])):
+            cover = f'<img src="{href(out, e["logo"])}" alt="Logo of the {y} website" loading="lazy">'
         else:
-            cover = f'<span class="placeholder" aria-hidden="true"><img src="assets/logo.png" alt=""></span>'
+            cover = '<img src="assets/logo.png" alt="" class="fallback">'
         if built:
             url = href(out, "index.html")
-            links = f'<a class="visit" href="{url}" {NEW_TAB}>Visit the {y} website{EXT}</a>'
+            links = f'<a class="visit" href="{url}" {NEW_TAB}>Website{EXT}</a>'
             if st and st["years"].get(y, {}).get("students"):
                 links += f'<a href="people.html#y{y}" {NEW_TAB}>People{EXT}</a>'
             if n_photos:
-                links += f'<a href="photos/{y}.html" {NEW_TAB}>{n_photos} photo{"s" if n_photos != 1 else ""}{EXT}</a>'
-            media = f'<a class="media" href="{url}" {NEW_TAB} tabindex="-1" aria-hidden="true">{cover}</a>'
+                links += f'<a href="photos/{y}.html" {NEW_TAB} title="{n_photos} photo{"s" if n_photos != 1 else ""}">Photos{EXT}</a>'
+            media = f'<a class="media" style="background:{e["logo_bg"]}" href="{url}" {NEW_TAB} tabindex="-1">{cover}</a>'
         else:
-            links = '<span class="pending">Website still being recovered</span>'
-            media = f'<div class="media">{cover}</div>'
+            links = '<span class="pending">Still being recovered</span>'
+            media = f'<div class="media" style="background:{e["logo_bg"]}">{cover}</div>'
         cards.append(f"""
     <li class="card">
       {media}
       <div class="body">
-        <p class="kicker">{e["nth"]} school</p>
-        <h3><span class="year">{y}</span> {esc(e["place"])}, {esc(e["country"])}</h3>
+        <h3><span class="year">{y}</span><span class="kicker">{e["nth"]} school</span></h3>
+        <p class="place">{esc(e["place"])}, {esc(e["country"])}</p>
         <p class="dates">{esc(e["dates"])}</p>
-        <p class="host">With the {esc(e["host"])}</p>
         <p class="links">{links}</p>
       </div>
     </li>""")
@@ -238,21 +237,14 @@ def build_index(stats, st):
 
     body = f"""{masthead("")}
 <main>
-<section class="intro">
-  <p>Between 2011 and 2018, the LASchool brought students and faculty from around the world to Latin America
-  to study how research on the mind and brain can inform education. Each school combined lectures,
-  discussions and student research projects.</p>
-  <p class="small">The original websites went offline. They were rebuilt here from copies saved by the Internet Archive.</p>
-</section>
-
-{figures(st)}
-
-<section id="editions" class="section">
-  <h2>Editions</h2>
-  <p class="lead">Each website opens in a new tab, as it looked at the time.</p>
+<section id="editions" class="editions">
+  <p class="intro">Seven schools in Latin America on research about the mind, the brain and education.
+  The original websites, rebuilt from the Internet Archive, open in a new tab.</p>
   <ol class="cards">{"".join(cards)}
   </ol>
 </section>
+
+{figures(st)}
 
 <section id="history" class="section">
   <h2>History</h2>
@@ -267,9 +259,10 @@ def build_index(stats, st):
     organized by Marcela Peña, Sidarta Ribeiro and Mariano Sigman. More than thirty faculty present their
     research, and students write the first round of research project proposals.</p></li>
     <li><span class="when">2012</span><p>The school moves to Patagonia, at Hotel Alto Calafate in El Calafate,
-    Argentina.{early("2012-announcement", "See the announcement page")}</p></li>
-    <li><span class="when">2013</span><p>Itacaré, on the coast of Bahia, hosts the third school, with the Brain
-    Institute of UFRN in Natal.</p></li>
+    Argentina, organized with the Laboratorio de Neurociencia Integrativa of the Universidad de Buenos Aires.{early("2012-announcement", "See the announcement page")}</p></li>
+    <li><span class="when">2013</span><p>Itacaré, on the coast of Bahia, hosts the third school, organized with the Brain
+    Institute of the Federal University of Rio Grande do Norte and the Brazilian Society for Neuroscience
+    and Behavior.</p></li>
     <li><span class="when">2014</span><p>Punta del Este, Uruguay, hosts the fourth school, organized with the
     Universidad de la República. The program includes an open day with Plan Ceibal.</p></li>
     <li><span class="when">2015</span><p>The school returns to San Pedro de Atacama, at Hotel Cumbres, organized by

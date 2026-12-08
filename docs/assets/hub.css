@@ -25,20 +25,23 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .ext { font-size: 0.85em; }
 
 /* ---- Masthead: logo, name, coral menu bar ---- */
-.masthead { text-align: center; padding-top: 2.5rem; }
-.brand { display: inline-flex; flex-direction: column; align-items: center; color: var(--ink); }
-.brand:hover { text-decoration: none; }
-.brand img { width: 104px; height: auto; }
-.brand .name {
-  margin-top: 1rem;
-  font-size: clamp(1.25rem, 3vw, 1.6rem);
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.01em;
+.masthead { padding-top: 1.25rem; }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  color: var(--ink);
 }
-.brand .span { margin-top: 0.4rem; color: var(--muted); font-size: 0.95rem; letter-spacing: 0.08em; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 58px; height: auto; flex: none; }
+.brand .words { display: flex; flex-direction: column; }
+.brand .name { font-size: 1.35rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
+.brand .span { color: var(--muted); font-size: 0.88rem; line-height: 1.35; }
 .bar {
-  margin-top: 2rem;
+  margin-top: 1rem;
   background: var(--coral);
   display: flex;
   justify-content: center;
@@ -46,11 +49,11 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 }
 .bar a {
   color: #fff;
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  padding: 0.9rem 1.1rem;
+  padding: 0.65rem 1.1rem;
   border-left: 1px solid rgb(255 255 255 / 0.35);
 }
 .bar a:last-child { border-right: 1px solid rgb(255 255 255 / 0.35); }
@@ -72,13 +75,14 @@ h3 { font-size: 1.1rem; margin: 0; line-height: 1.35; }
 .small { font-size: 0.85rem; color: var(--muted); }
 .center { text-align: center; }
 
-.intro { max-width: 42rem; margin: 3rem auto 0; text-align: center; font-size: 1.15rem; }
+.intro { max-width: 46rem; margin: 1.5rem auto 1.5rem; text-align: center; font-size: 1.05rem; }
 .intro p { margin: 0 0 0.8rem; }
+.editions { scroll-margin-top: 1rem; }
 
 /* ---- Figures ---- */
 .figures {
   list-style: none;
-  margin: 2.5rem auto 0.25rem;
+  margin: 3rem auto 0;
   padding: 1.5rem 0;
   max-width: 56rem;
   display: grid;
@@ -91,35 +95,44 @@ h3 { font-size: 1.1rem; margin: 0; line-height: 1.35; }
 }
 .figures strong { display: block; color: var(--ink); font-size: 2rem; line-height: 1.2; font-weight: 300; }
 
-/* ---- Edition cards ---- */
+/* ---- Edition cards: four per row, each with its website's logo ---- */
 .cards {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
-  gap: 2rem 1.75rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 1.25rem;
 }
 .card { display: flex; flex-direction: column; }
-.media { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--tint); }
-.media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.placeholder { display: flex; height: 100%; align-items: center; justify-content: center; }
-.placeholder img { width: 22%; height: auto; opacity: 0.35; filter: grayscale(1); }
-.body { padding-top: 0.9rem; }
+.media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  padding: 0.9rem;
+  background: var(--tint);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+.media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.media img.fallback { width: 30%; opacity: 0.3; filter: grayscale(1); }
+a.media:hover { border-color: var(--coral); }
+.body { padding-top: 0.6rem; }
+.card h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; font-size: 1.25rem; }
+.year { font-weight: 700; }
 .kicker {
-  margin: 0 0 0.2rem;
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--coral);
 }
-.year { font-weight: 300; margin-right: 0.15rem; }
-.dates { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.9rem; }
-.host { margin: 0.4rem 0 0; font-size: 0.9rem; line-height: 1.45; }
-.links { margin: 0.7rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; font-size: 0.95rem; }
+.place { margin: 0.1rem 0 0; font-size: 0.95rem; line-height: 1.35; }
+.dates { margin: 0.1rem 0 0; color: var(--muted); font-size: 0.85rem; }
+.links { margin: 0.45rem 0 0; display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; font-size: 0.9rem; }
 .visit { font-weight: 700; }
-.pending { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+.pending { color: var(--muted); font-size: 0.85rem; font-style: italic; }
 
 /* ---- Timeline ---- */
 .timeline { list-style: none; margin: 1.5rem 0 0; padding: 0; max-width: 46rem; }
@@ -181,7 +194,8 @@ h3 + .small { margin-top: 0.2rem; }
 .foot { margin-top: 4rem; padding: 1.5rem; border-top: 4px solid var(--coral); text-align: center; color: var(--muted); font-size: 0.85rem; }
 
 /* ---- Gallery pages ---- */
-.gallery-head { max-width: 46rem; margin: 2.5rem auto 0; text-align: center; }
+.gallery-head { max-width: 46rem; margin: 2rem auto 0; text-align: center; }
+.gallery-head .kicker { display: block; margin-bottom: 0.3rem; }
 .gallery-head h1 { font-size: 1.8rem; margin: 0 0 0.75rem; }
 .gallery {
   list-style: none;
@@ -194,6 +208,9 @@ h3 + .small { margin-top: 0.2rem; }
 .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--tint); }
 .gallery a:hover img { opacity: 0.85; }
 
+@media (max-width: 60rem) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 40rem) {
   .figures { grid-template-columns: repeat(2, 1fr); gap: 1rem 0; }
   .bar a { padding: 0.75rem 0.7rem; font-size: 0.72rem; }

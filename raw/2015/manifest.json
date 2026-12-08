@@ -3090,5 +3090,14 @@
   "mimetype": "application/xml",
   "local": "wp-includes/wlwmanifest.xml",
   "size": 1045
+ },
+ "192.185.168.249/~laschool/wp-content/uploads/2014/10/logo1.png": {
+  "ok": true,
+  "timestamp": "20150301000000",
+  "original": "http://192.185.168.249/~laschool/wp-content/uploads/2014/10/logo1.png",
+  "mimetype": "image/png",
+  "local": "_external/192.185.168.249/~laschool/wp-content/uploads/2014/10/logo1.png",
+  "size": 19300,
+  "extra": true
  }
 }
