@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the landing page (docs/index.html) and per-edition photo galleries (docs/photos/)."""
+import hashlib
 import html
 import json
 import os
@@ -120,7 +121,7 @@ HEAD = """<!doctype html>
 <title>{title}</title>
 <meta name="description" content="Recovered websites of the Latin American School for Education, Cognitive and Neural Sciences, 2011–2018.">
 <link rel="icon" href="{root}assets/logo.png">
-<link rel="stylesheet" href="{root}assets/hub.css">
+<link rel="stylesheet" href="{root}assets/hub.css?v={css_version}">
 </head>
 <body>
 """
@@ -142,6 +143,11 @@ document.addEventListener('keydown', function (ev) {
   if (ev.key === 'Escape') document.querySelectorAll('.menu details[open]').forEach(function (d) { d.open = false; });
 });
 </script>"""
+
+
+def css_version():
+    """Fingerprint of the stylesheet, so browsers fetch it again whenever it changes."""
+    return hashlib.md5(open(os.path.join(SITE, "assets", "hub.css"), "rb").read()).hexdigest()[:8]
 
 
 def masthead(root, current="home"):
@@ -323,7 +329,7 @@ def build_index(stats, st):
 </html>
 """
     with open(os.path.join(SITE, "index.html"), "w") as f:
-        f.write(HEAD.format(title="LASchool archive, 2011–2018", root="") + body)
+        f.write(HEAD.format(css_version=css_version(), title="LASchool archive, 2011–2018", root="") + body)
 
 
 def build_people(rosters):
@@ -375,7 +381,7 @@ def build_people(rosters):
 </html>
 """
     with open(os.path.join(SITE, "people.html"), "w") as f:
-        f.write(HEAD.format(title="LASchool participants, 2011–2018", root="") + body)
+        f.write(HEAD.format(css_version=css_version(), title="LASchool participants, 2011–2018", root="") + body)
 
 
 def build_gallery(e, photos, gallery_years):
@@ -406,7 +412,7 @@ def build_gallery(e, photos, gallery_years):
 """
     os.makedirs(os.path.join(SITE, "photos"), exist_ok=True)
     with open(os.path.join(SITE, "photos", f"{y}.html"), "w") as f:
-        f.write(HEAD.format(title=f"LASchool {y} photos", root="../") + body)
+        f.write(HEAD.format(css_version=css_version(), title=f"LASchool {y} photos", root="../") + body)
 
 
 def main():
