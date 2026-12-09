@@ -22,8 +22,8 @@ so only captures from before that are used (2009–2019).
 ## Contributing photos and documents
 
 Many photos and attachments were never captured by the Wayback Machine. If you have photos,
-programs, posters or project reports from any school, open an issue or a pull request, or
-send them to one of the organizers.
+programs, posters or project reports from any school, see [CONTRIBUTING.md](CONTRIBUTING.md):
+upload photos to `contributions/<year>/` from the GitHub website (no setup needed), or open an issue.
 
 ## How it was built
 

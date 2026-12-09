@@ -83,11 +83,29 @@ def borrowed_owner(local):
 BORROWED = {}
 
 
+CONTRIB = os.path.join(ROOT, "contributions")  # contributions/<year>/<photo>, added by participants
+
+
+def contributed(year):
+    """Copy photos from contributions/<year>/ into docs/contributed/<year>/."""
+    src = os.path.join(CONTRIB, year)
+    if not os.path.isdir(src):
+        return []
+    dst = os.path.join(SITE, "contributed", year)
+    os.makedirs(dst, exist_ok=True)
+    out = []
+    for name in sorted(os.listdir(src)):
+        if IMG.search(name):
+            shutil.copyfile(os.path.join(src, name), os.path.join(dst, name))
+            out.append(("contributed", {"local": f"{year}/{name}"}))
+    return out
+
+
 def photos_for(year):
-    """(site folder, manifest record) for every photo of this school, including borrowed ones."""
+    """(site folder, record) for every photo of this school: contributed, own and borrowed."""
     own = [(year, r) for r in _photos(year) if borrowed_owner(r["local"]) is None]
     lent = [("2015", r) for r in _photos("2015") if borrowed_owner(r["local"]) == year] if year != "2015" else []
-    return own + lent
+    return contributed(year) + own + lent
 
 
 def _photos(raw_key):
@@ -318,7 +336,7 @@ def build_index(stats, st):
   not the full student list. Links to
   missing pages open the Internet Archive's copy instead. If you have photos, programs, posters or
   project reports from any school, please
-  <a href="https://github.com/LASchool-Archive/laschool-archive.github.io/issues" {NEW_TAB}>add them to the archive</a>.</p>
+  <a href="https://github.com/LASchool-Archive/laschool-archive.github.io/blob/main/CONTRIBUTING.md" {NEW_TAB}>add them to the archive</a>.</p>
 </section>
 </main>
 <footer class="foot">
@@ -390,8 +408,11 @@ def build_gallery(e, photos, gallery_years):
         f'<li><a href="../{href(folder, p["local"])}" {NEW_TAB}><img loading="lazy" src="../{href(folder, p["local"])}" alt=""></a></li>'
         for folder, p in photos
     )
-    lent = sum(1 for folder, _ in photos if folder != out)
+    lent = sum(1 for folder, _ in photos if folder == "2015" and out != "2015")
+    shared = sum(1 for folder, _ in photos if folder == "contributed")
     lent_note = (f" {lent} of them were found in the gallery of the 2015 website." if lent else "")
+    if shared:
+        lent_note += f" {shared} {'were' if shared != 1 else 'was'} shared by participants."
     others = "".join(
         f'<a href="{g}.html"{" aria-current=\"page\"" if g == y else ""}>{g}</a>' for g in gallery_years)
     body = f"""{masthead("../", current="photos")}
@@ -417,6 +438,7 @@ def build_gallery(e, photos, gallery_years):
 
 def main():
     os.makedirs(os.path.join(SITE, "assets"), exist_ok=True)
+    shutil.rmtree(os.path.join(SITE, "contributed"), ignore_errors=True)  # rebuilt from contributions/
     shutil.copyfile(os.path.join(RAW, LOGO_SRC[0], "files", LOGO_SRC[1]), os.path.join(SITE, "assets", "logo.png"))
     BORROWED.update(_borrowed_map())
     st = json.load(open(STATS)) if os.path.exists(STATS) else None
