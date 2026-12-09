@@ -126,26 +126,62 @@ HEAD = """<!doctype html>
 """
 
 
+GALLERY_YEARS = []  # filled in main(): years that have a photo gallery
+
+MENU_SCRIPT = """<script>
+// Menu dropdowns: only one open at a time; close on outside click or Escape.
+document.querySelectorAll('.menu details').forEach(function (d) {
+  d.addEventListener('toggle', function () {
+    if (d.open) document.querySelectorAll('.menu details[open]').forEach(function (o) { if (o !== d) o.open = false; });
+  });
+});
+document.addEventListener('click', function (ev) {
+  document.querySelectorAll('.menu details[open]').forEach(function (d) { if (!d.contains(ev.target)) d.open = false; });
+});
+document.addEventListener('keydown', function (ev) {
+  if (ev.key === 'Escape') document.querySelectorAll('.menu details[open]').forEach(function (d) { d.open = false; });
+});
+</script>"""
+
+
 def masthead(root, current="home"):
-    """Logo and name, then the coral menu bar, which stays at the top while scrolling."""
-    home = "" if current == "home" else f"{root}index.html"
-    items = [("Editions", f"{home}#editions"), ("History", f"{home}#history"),
-             ("Participants", f"{home}#participants"), ("People", f"{root}people.html"),
-             ("About the archive", f"{home}#archive")]
-    links = "".join(
-        f'<a href="{url}"{" aria-current=\"page\"" if label.lower() == current else ""}>{label}</a>'
-        for label, url in items)
+    """The coral bar: logo and name, then the menus. It stays at the top while scrolling."""
+    home = f"{root}index.html"
+
+    def cur(name):
+        return ' aria-current="page"' if name == current else ""
+
+    def drop(label, items):
+        lis = "".join(f"<li>{a}</li>" for a in items)
+        return (f'<li><details><summary{cur(label.lower())}>{label}</summary>'
+                f'<ul class="drop">{lis}</ul></details></li>')
+
+    editions = [f'<a href="{home}#editions"><strong>All editions</strong></a>'] + [
+        f'<a href="{root}{href(e["out"], "index.html")}" {NEW_TAB}><span class="y">{e["year"]}</span> '
+        f'{esc(e["place"].partition(", ")[0])}{EXT}</a>' for e in EDITIONS]
+    people = [f'<a href="{root}people.html"><strong>Everyone</strong></a>'] + [
+        f'<a href="{root}people.html#y{e["year"]}"><span class="y">{e["year"]}</span> '
+        f'{esc(e["place"].partition(", ")[0])}</a>' for e in EDITIONS] + [
+        f'<a href="{home}#participants">Numbers and countries</a>']
+    photos = [f'<a href="{root}photos/{y}.html"><span class="y">{y}</span> '
+              f'{esc(next(e["place"] for e in EDITIONS if e["year"] == y).partition(", ")[0])}</a>'
+              for y in GALLERY_YEARS]
+    menu = (drop("Editions", editions) + drop("People", people) + drop("Photos", photos)
+            + f'<li><a href="{home}#history">History</a></li>'
+            + f'<li><a href="{home}#archive">About</a></li>')
     back = ""
     if current != "home":
-        back = f'\n<p class="crumb"><a href="{root}index.html">← Back to all editions</a></p>'
-    return f"""<header class="masthead">
-  <a href="{root}index.html" class="brand">
-    <img src="{root}assets/logo.png" alt="" width="58" height="56">
-    <span class="words"><span class="name">LASchool archive</span>
-    <span class="span">Latin American School for Education, Cognitive and Neural Sciences · 2011–2018</span></span>
-  </a>
-</header>
-<nav class="bar" aria-label="Archive">{links}</nav>{back}
+        back = f'\n<p class="crumb"><a href="{home}">← Back to all editions</a></p>'
+    return f"""<nav class="bar" aria-label="LASchool archive">
+  <div class="bar-in">
+    <a href="{home}" class="brand">
+      <img src="{root}assets/logo.png" alt="" width="42" height="40">
+      <span class="words"><span class="name">LASchool archive</span>
+      <span class="span">Latin American School for Education, Cognitive and Neural Sciences · 2011–2018</span></span>
+    </a>
+    <ul class="menu">{menu}</ul>
+  </div>
+</nav>{back}
 """
 
 
@@ -282,6 +318,7 @@ def build_index(stats, st):
 <footer class="foot">
   <p>LASchool, 2011–2018. Funded by the James S. McDonnell Foundation.</p>
 </footer>
+{MENU_SCRIPT}
 </body>
 </html>
 """
@@ -333,6 +370,7 @@ def build_people(rosters):
 {"".join(secs)}
 </main>
 <footer class="foot"><p><a href="index.html">← Back to all editions</a></p></footer>
+{MENU_SCRIPT}
 </body>
 </html>
 """
@@ -362,6 +400,7 @@ def build_gallery(e, photos, gallery_years):
 <ul class="gallery">{figs}</ul>
 </main>
 <footer class="foot"><p><a href="../index.html">← Back to all editions</a></p></footer>
+{MENU_SCRIPT}
 </body>
 </html>
 """
@@ -381,6 +420,7 @@ def main():
         pages = sum(1 for r in manifest(e["raw"]).values() if r.get("ok") and "html" in r.get("mimetype", ""))
         stats[e["year"]] = (pages, len(photos[e["year"]]))
     gallery_years = [y for y, ph in photos.items() if ph]
+    GALLERY_YEARS[:] = gallery_years
     for e in EDITIONS:
         if photos[e["year"]]:
             build_gallery(e, photos[e["year"]], gallery_years)

@@ -9,14 +9,16 @@
 <link rel="stylesheet" href="../assets/hub.css">
 </head>
 <body>
-<header class="masthead">
-  <a href="../index.html" class="brand">
-    <img src="../assets/logo.png" alt="" width="58" height="56">
-    <span class="words"><span class="name">LASchool archive</span>
-    <span class="span">Latin American School for Education, Cognitive and Neural Sciences · 2011–2018</span></span>
-  </a>
-</header>
-<nav class="bar" aria-label="Archive"><a href="../index.html#editions">Editions</a><a href="../index.html#history">History</a><a href="../index.html#participants">Participants</a><a href="../people.html">People</a><a href="../index.html#archive">About the archive</a></nav>
+<nav class="bar" aria-label="LASchool archive">
+  <div class="bar-in">
+    <a href="../index.html" class="brand">
+      <img src="../assets/logo.png" alt="" width="42" height="40">
+      <span class="words"><span class="name">LASchool archive</span>
+      <span class="span">Latin American School for Education, Cognitive and Neural Sciences · 2011–2018</span></span>
+    </a>
+    <ul class="menu"><li><details><summary>Editions</summary><ul class="drop"><li><a href="../index.html#editions"><strong>All editions</strong></a></li><li><a href="../2011/index.html" target="_blank" rel="noopener"><span class="y">2011</span> San Pedro de Atacama<span class="ext" aria-hidden="true"> ↗</span></a></li><li><a href="../2012/index.html" target="_blank" rel="noopener"><span class="y">2012</span> El Calafate<span class="ext" aria-hidden="true"> ↗</span></a></li><li><a href="../2013/index.html" target="_blank" rel="noopener"><span class="y">2013</span> Itacaré<span class="ext" aria-hidden="true"> ↗</span></a></li><li><a href="../2014/index.html" target="_blank" rel="noopener"><span class="y">2014</span> Punta del Este<span class="ext" aria-hidden="true"> ↗</span></a></li><li><a href="../2015/index.html" target="_blank" rel="noopener"><span class="y">2015</span> San Pedro de Atacama<span class="ext" aria-hidden="true"> ↗</span></a></li><li><a href="../2016/index.html" target="_blank" rel="noopener"><span class="y">2016</span> Buenos Aires<span class="ext" aria-hidden="true"> ↗</span></a></li><li><a href="../2018/index.html" target="_blank" rel="noopener"><span class="y">2018</span> Termas El Corazón<span class="ext" aria-hidden="true"> ↗</span></a></li></ul></details></li><li><details><summary>People</summary><ul class="drop"><li><a href="../people.html"><strong>Everyone</strong></a></li><li><a href="../people.html#y2011"><span class="y">2011</span> San Pedro de Atacama</a></li><li><a href="../people.html#y2012"><span class="y">2012</span> El Calafate</a></li><li><a href="../people.html#y2013"><span class="y">2013</span> Itacaré</a></li><li><a href="../people.html#y2014"><span class="y">2014</span> Punta del Este</a></li><li><a href="../people.html#y2015"><span class="y">2015</span> San Pedro de Atacama</a></li><li><a href="../people.html#y2016"><span class="y">2016</span> Buenos Aires</a></li><li><a href="../people.html#y2018"><span class="y">2018</span> Termas El Corazón</a></li><li><a href="../index.html#participants">Numbers and countries</a></li></ul></details></li><li><details><summary aria-current="page">Photos</summary><ul class="drop"><li><a href="../photos/2011.html"><span class="y">2011</span> San Pedro de Atacama</a></li><li><a href="../photos/2012.html"><span class="y">2012</span> El Calafate</a></li><li><a href="../photos/2013.html"><span class="y">2013</span> Itacaré</a></li><li><a href="../photos/2014.html"><span class="y">2014</span> Punta del Este</a></li><li><a href="../photos/2015.html"><span class="y">2015</span> San Pedro de Atacama</a></li><li><a href="../photos/2016.html"><span class="y">2016</span> Buenos Aires</a></li><li><a href="../photos/2018.html"><span class="y">2018</span> Termas El Corazón</a></li></ul></details></li><li><a href="../index.html#history">History</a></li><li><a href="../index.html#archive">About</a></li></ul>
+  </div>
+</nav>
 <p class="crumb"><a href="../index.html">← Back to all editions</a></p>
 
 <main>
@@ -30,5 +32,19 @@
 <ul class="gallery"><li><a href="../2015/wp-content/uploads/2014/10/san-pedro.png" target="_blank" rel="noopener"><img loading="lazy" src="../2015/wp-content/uploads/2014/10/san-pedro.png" alt=""></a></li></ul>
 </main>
 <footer class="foot"><p><a href="../index.html">← Back to all editions</a></p></footer>
+<script>
+// Menu dropdowns: only one open at a time; close on outside click or Escape.
+document.querySelectorAll('.menu details').forEach(function (d) {
+  d.addEventListener('toggle', function () {
+    if (d.open) document.querySelectorAll('.menu details[open]').forEach(function (o) { if (o !== d) o.open = false; });
+  });
+});
+document.addEventListener('click', function (ev) {
+  document.querySelectorAll('.menu details[open]').forEach(function (d) { if (!d.contains(ev.target)) d.open = false; });
+});
+document.addEventListener('keydown', function (ev) {
+  if (ev.key === 'Escape') document.querySelectorAll('.menu details[open]').forEach(function (d) { d.open = false; });
+});
+</script>
 </body>
 </html>
